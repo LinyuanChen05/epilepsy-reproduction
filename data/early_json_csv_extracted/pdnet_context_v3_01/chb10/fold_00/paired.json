@@ -1,0 +1,124 @@
+{
+  "V2": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.420555555555556,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb10_12.npy",
+        "onset_sec": 6313.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_08.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_22.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.28416412714987355
+  },
+  "current": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 1,
+    "inter_hours": 4.420555555555556,
+    "far_h": 0.22621591051903983,
+    "active_inter": 0.00025135101168782207,
+    "active_all": 0.0009715475364330327,
+    "details": [
+      {
+        "file": "chb10_12.npy",
+        "onset_sec": 6313.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_12.npy",
+        "seconds": [
+          6334
+        ]
+      },
+      {
+        "file": "chb10_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_08.npy",
+        "seconds": [
+          2484
+        ]
+      },
+      {
+        "file": "chb10_22.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.3132824670860911
+  },
+  "history": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 1,
+    "inter_hours": 4.420555555555556,
+    "far_h": 0.22621591051903983,
+    "active_inter": 0.004649993716224708,
+    "active_all": 0.0033310201249132547,
+    "details": [
+      {
+        "file": "chb10_12.npy",
+        "onset_sec": 6313.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_12.npy",
+        "seconds": [
+          6350
+        ]
+      },
+      {
+        "file": "chb10_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_08.npy",
+        "seconds": [
+          2492
+        ]
+      },
+      {
+        "file": "chb10_22.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.2109121764382887
+  }
+}

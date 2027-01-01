@@ -1,0 +1,1767 @@
+{
+  "created": "2026-12-29 09:50:17",
+  "sim_root": "/home/xchen/simulation/epilepsy_repro_full",
+  "out_dir": "/home/xchen/simulation/epilepsy_fix_20261229/p02_p03_p06_p08_offline_review",
+  "alignment_and_input_errors": [],
+  "pdnet_P0_2_and_dedup": {
+    "input_root": "/home/xchen/simulation/epilepsy_repro_full/pdnet_runs",
+    "exists": true,
+    "patient_json_count": 20,
+    "verification_against_stored": {
+      "stored_file": "/home/xchen/simulation/epilepsy_repro_full/pdnet_detection_far.json",
+      "exists": true,
+      "stored_overall": {
+        "folds": 101,
+        "event_sn": 0.9702970297029703,
+        "event_far": 2.5052426833501436,
+        "event_latency": 3.9489795918367347,
+        "event_false": 10842
+      },
+      "recomputed_legacy_overall": {
+        "folds": 101,
+        "event_sn": 0.9702970297029703,
+        "event_far": 2.5052426833501436,
+        "event_latency": 3.9489795918367347,
+        "event_false": 10842
+      },
+      "matches_stored": true,
+      "legacy_prediction_far_exact_match_folds": "101/101"
+    },
+    "legacy_full_stream_reported_metrics": {
+      "folds": 101,
+      "event_false": 10842,
+      "nonictal_hours": 4327.72444444444,
+      "event_far": 2.5052426833501436,
+      "event_sn": 0.9702970297029703,
+      "event_latency": 3.9489795918367347
+    },
+    "prediction_far_bridge_note": "legacy mean per-patient FAR (ratio of summed false counts / summed label0 hours) vs event-dedup on EXACT same legacy label0 numerator/denominator/SOP",
+    "prediction_mean_legacy_far": 5.326284969262046,
+    "prediction_mean_far_after_event_dedup_same_label0_domain": 0.3684276821376063,
+    "complete_patients_used_in_primary": 20,
+    "complete_patient_names": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb04",
+      "chb05",
+      "chb06",
+      "chb07",
+      "chb08",
+      "chb09",
+      "chb10",
+      "chb11",
+      "chb14",
+      "chb16",
+      "chb17",
+      "chb18",
+      "chb19",
+      "chb20",
+      "chb21",
+      "chb22",
+      "chb23"
+    ],
+    "partial_or_skipped_patients": [],
+    "detection_bridge": {
+      "A_legacy_full_stream_reproduced": {
+        "folds": 101,
+        "event_false": 10842,
+        "nonictal_hours": 4327.72444444444,
+        "event_far": 2.5052426833501436,
+        "event_sn": 0.9702970297029703,
+        "event_latency": 3.9489795918367347
+      },
+      "B_full_stream_clean_event_rule_and_file_resets_complete_patients": {
+        "patients": 20,
+        "folds": 101,
+        "sn_patient_macro": 0.7423809523809524,
+        "sn_fold_micro": 0.7326732673267327,
+        "far_patient_macro": 3.611992944712931,
+        "far_pooled_fold_domains": 2.569945770750094,
+        "latency_patient_macro": 105.16511904761906,
+        "latency_fold_micro": 32.24324324324324,
+        "total_hits": 74,
+        "total_false_events": 11122,
+        "total_false_hours": 4327.71777777778
+      },
+      "C_unseen_fold_domain_clean_event_rule_paper_macro_and_pooled_complete_patients": {
+        "patients": 20,
+        "folds": 101,
+        "sn_patient_macro": 0.9,
+        "sn_fold_micro": 0.900990099009901,
+        "far_patient_macro": 5.336474765223156,
+        "far_pooled_fold_domains": 5.64743535344964,
+        "latency_patient_macro": 115.0,
+        "latency_fold_micro": 99.16483516483517,
+        "total_hits": 91,
+        "total_false_events": 1941,
+        "total_false_hours": 343.695833333333
+      },
+      "D_unseen_fold_clean_rule_excluding_chb08": {
+        "patients": 19,
+        "folds": 96,
+        "sn_patient_macro": 0.8947368421052632,
+        "sn_fold_micro": 0.8958333333333334,
+        "far_patient_macro": 4.959538482867429,
+        "far_pooled_fold_domains": 5.224084888375909,
+        "latency_patient_macro": 121.58823529411765,
+        "latency_fold_micro": 104.75581395348837,
+        "total_hits": 86,
+        "total_false_events": 1691,
+        "total_false_hours": 323.6930555555553
+      }
+    },
+    "detection_clean_unseen_per_patient": {
+      "chb01": {
+        "folds": 7,
+        "hits": 7,
+        "sn": 1.0,
+        "fa": 364,
+        "fh": 27.998055555555553,
+        "far": 13.000902840475034,
+        "latency": 4.0
+      },
+      "chb02": {
+        "folds": 3,
+        "hits": 3,
+        "sn": 1.0,
+        "fa": 9,
+        "fh": 12.000833333333333,
+        "far": 0.7499479202833137,
+        "latency": 1.0
+      },
+      "chb03": {
+        "folds": 7,
+        "hits": 7,
+        "sn": 1.0,
+        "fa": 49,
+        "fh": 27.78611111111111,
+        "far": 1.7634709587123862,
+        "latency": 3.0
+      },
+      "chb04": {
+        "folds": 4,
+        "hits": 4,
+        "sn": 1.0,
+        "fa": 12,
+        "fh": 15.886666666666667,
+        "far": 0.7553503986571548,
+        "latency": 16.0
+      },
+      "chb05": {
+        "folds": 5,
+        "hits": 5,
+        "sn": 1.0,
+        "fa": 50,
+        "fh": 20.00138888888889,
+        "far": 2.4998264009443787,
+        "latency": 0.0
+      },
+      "chb06": {
+        "folds": 10,
+        "hits": 10,
+        "sn": 1.0,
+        "fa": 80,
+        "fh": 33.883333333333326,
+        "far": 2.3610427939006398,
+        "latency": 1.0
+      },
+      "chb07": {
+        "folds": 3,
+        "hits": 3,
+        "sn": 1.0,
+        "fa": 18,
+        "fh": 6.4825,
+        "far": 2.7767065175472427,
+        "latency": 4.0
+      },
+      "chb08": {
+        "folds": 5,
+        "hits": 5,
+        "sn": 1.0,
+        "fa": 250,
+        "fh": 20.00277777777778,
+        "far": 12.498264129981946,
+        "latency": 3.0
+      },
+      "chb09": {
+        "folds": 4,
+        "hits": 4,
+        "sn": 1.0,
+        "fa": 64,
+        "fh": 8.377777777777778,
+        "far": 7.639257294429708,
+        "latency": 3.0
+      },
+      "chb10": {
+        "folds": 7,
+        "hits": 7,
+        "sn": 1.0,
+        "fa": 21,
+        "fh": 25.03472222222222,
+        "far": 0.8388349514563107,
+        "latency": 1.0
+      },
+      "chb11": {
+        "folds": 3,
+        "hits": 3,
+        "sn": 1.0,
+        "fa": 3,
+        "fh": 6.516666666666666,
+        "far": 0.4603580562659847,
+        "latency": 640.0
+      },
+      "chb14": {
+        "folds": 7,
+        "hits": 7,
+        "sn": 1.0,
+        "fa": 252,
+        "fh": 28.003888888888895,
+        "far": 8.998750173587,
+        "latency": 5.0
+      },
+      "chb16": {
+        "folds": 6,
+        "hits": 6,
+        "sn": 1.0,
+        "fa": 30,
+        "fh": 15.68,
+        "far": 1.913265306122449,
+        "latency": 3.0
+      },
+      "chb17": {
+        "folds": 3,
+        "hits": 3,
+        "sn": 1.0,
+        "fa": 162,
+        "fh": 12.0,
+        "far": 13.5,
+        "latency": 12.0
+      },
+      "chb18": {
+        "folds": 6,
+        "hits": 6,
+        "sn": 1.0,
+        "fa": 300,
+        "fh": 17.04,
+        "far": 17.605633802816904,
+        "latency": 1.0
+      },
+      "chb19": {
+        "folds": 3,
+        "hits": 3,
+        "sn": 1.0,
+        "fa": 3,
+        "fh": 6.015,
+        "far": 0.49875311720698257,
+        "latency": 3.0
+      },
+      "chb20": {
+        "folds": 6,
+        "hits": 0,
+        "sn": 0.0,
+        "fa": 150,
+        "fh": 13.224999999999998,
+        "far": 11.342155009451798,
+        "latency": null
+      },
+      "chb21": {
+        "folds": 4,
+        "hits": 0,
+        "sn": 0.0,
+        "fa": 16,
+        "fh": 15.856666666666667,
+        "far": 1.0090393104898046,
+        "latency": null
+      },
+      "chb22": {
+        "folds": 3,
+        "hits": 3,
+        "sn": 1.0,
+        "fa": 33,
+        "fh": 12.001666666666667,
+        "far": 2.749618108596028,
+        "latency": 11.0
+      },
+      "chb23": {
+        "folds": 5,
+        "hits": 5,
+        "sn": 1.0,
+        "fa": 75,
+        "fh": 19.90277777777778,
+        "far": 3.768318213538032,
+        "latency": 1359.0
+      }
+    },
+    "paper_pdnet_reference_only": {
+      "detector_alone_macro": {
+        "sn_pct": 99.0,
+        "far_per_h": 3.01,
+        "td_sec": 2.34
+      },
+      "two_stage_macro": {
+        "sn_pct": 99.0,
+        "far_per_h": 0.43,
+        "td_sec": 3.52
+      },
+      "note": "Compare C far_patient_macro / sn_patient_macro / latency_patient_macro to these macro paper values, NOT far_pooled."
+    },
+    "prediction_on_unseen_domain_event_dedup": {
+      "fixed_threshold_sop_from_other_folds_oof": {
+        "patients": 20,
+        "folds": 101,
+        "total_hits": 32,
+        "sn_patient_macro": 0.2723809523809524,
+        "sn_fold_micro": 0.31683168316831684,
+        "far_patient_macro": 2.615783001667226,
+        "far_pooled_fold_domains": 2.865727099262267,
+        "mean_lead_sec_over_hits": 1954.46875,
+        "median_lead_sec_over_hits": 2125.5,
+        "total_false_events": 907,
+        "total_false_hours": 316.4990833333334
+      },
+      "oof_calibrated_threshold_sop_from_other_folds": {
+        "patients": 20,
+        "folds": 101,
+        "total_hits": 4,
+        "sn_patient_macro": 0.04666666666666667,
+        "sn_fold_micro": 0.039603960396039604,
+        "far_patient_macro": 0.2862341596857427,
+        "far_pooled_fold_domains": 0.16745704108147758,
+        "mean_lead_sec_over_hits": 1468.0,
+        "median_lead_sec_over_hits": 1913.0,
+        "total_false_events": 53,
+        "total_false_hours": 316.4990833333334
+      },
+      "clean_interictal_auc_note": "Not computed on legacy models because all outside-2h label0 windows were in training pool; clean OOF AUC requires new training script fix_pdnet_paper_20261229.py."
+    }
+  },
+  "repnet_P0_8_by_run": {
+    "orig_repnet": {
+      "label": "orig_repnet",
+      "input_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs",
+      "exists": true,
+      "patient_json_count": 18,
+      "legacy_sweep_repro_fpr_mean_over_patients": 0.03525148631714892,
+      "complete_patient_count": 18,
+      "partial_patients_excluded_from_primary": [],
+      "primary_subset_note": "complete patients only (all expected folds present)",
+      "paper_convention_metrics": {
+        "all_used_patients": {
+          "saved_mmcd": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 50,
+            "sn_micro_paper_convention": 0.5376344086021505,
+            "fpr_pooled_paper_convention_per_h": 0.006481318948406002,
+            "fpr_patient_macro_reference_per_h": 0.006862597207721836,
+            "auc_patient_macro_paper_convention": 0.9603104790811263,
+            "total_assigned_false_events": 2,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "base_eval": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 52,
+            "sn_micro_paper_convention": 0.5591397849462365,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9529536588414794,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 49,
+            "sn_micro_paper_convention": 0.5268817204301075,
+            "fpr_pooled_paper_convention_per_h": 0.006481318948406002,
+            "fpr_patient_macro_reference_per_h": 0.006862597207721836,
+            "auc_patient_macro_paper_convention": 0.9601730222374366,
+            "total_assigned_false_events": 2,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 50,
+            "sn_micro_paper_convention": 0.5376344086021505,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9604330806984512,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.5791666666666
+          }
+        },
+        "excluding_chb08_sensitivity": {
+          "saved_mmcd": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 49,
+            "sn_micro_paper_convention": 0.5568181818181818,
+            "fpr_pooled_paper_convention_per_h": 0.006488678607637717,
+            "fpr_patient_macro_reference_per_h": 0.007266279396411356,
+            "auc_patient_macro_paper_convention": 0.9633289493506139,
+            "total_assigned_false_events": 2,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "base_eval": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 51,
+            "sn_micro_paper_convention": 0.5795454545454546,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9560222862645424,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 48,
+            "sn_micro_paper_convention": 0.5454545454545454,
+            "fpr_pooled_paper_convention_per_h": 0.006488678607637717,
+            "fpr_patient_macro_reference_per_h": 0.007266279396411356,
+            "auc_patient_macro_paper_convention": 0.9631834068102366,
+            "total_assigned_false_events": 2,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 49,
+            "sn_micro_paper_convention": 0.5568181818181818,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9633389162314245,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.2291666666666
+          }
+        }
+      },
+      "legacy_sweep_macro_fpr_over_same_patients": 0.03525148631714892,
+      "paper_repnet_reference_only": {
+        "sn_pct_reported_avg": 93.1,
+        "fpr_per_h_reported_avg": 0.033,
+        "auc_reported_avg": 0.95,
+        "n_seizures_sum": 87,
+        "interictal_hours_sum": 337.2
+      },
+      "aggregation_convention_proof": {
+        "sn": "Verified directly from Table IV (p.186): sum N = 87, 6 patients each miss 1 seizure (chb02 66.7%, chb09 75.0%, chb10 85.7%, chb14 85.7%, chb16 83.3%, chb22 66.7%), so total hits = 81 -> micro 81/87 = 93.103% matches Average 93.1. Macro mean of the 18 Sn percentages is 92.39%. Our sn_micro_paper_convention uses this same micro definition.",
+        "fpr": "NOT internally consistent in paper Table IV: nonzero printed FPR rows imply 2(chb09, 0.043*46.3h)+2(chb13, 0.143*14h)+1(chb14, 0.200*5h)+3(chb22, 0.231*13h)+1(chb23, 0.078*12.9h) = 9 false alarms. Over sum interictal hours 337.2 h this gives 9/337.2 = 0.02669/h (macro mean of printed FPR = 0.03861/h), neither equals the printed Average 0.033/h. Report our pooled FPR (total FA / evaluated interictal hours) and patient-macro FPR explicitly as separate definitions rather than claiming they reproduce 0.033.",
+        "auc": "Mean of the 18 printed per-patient AUCs in Table IV is 0.95206, whereas printed Average AUC is 0.950 (difference 0.00206 exceeds max rounding error 0.0005). Average AUC 0.950 therefore cannot be the simple mean of the printed 18 AUCs (likely pooled/micro AUC across samples or pre-rounding internal aggregation). Our auc_patient_macro_paper_convention is explicitly patient-macro AUC and should be labeled as macro when compared to paper Average."
+      }
+    },
+    "strict_v2_repnet": {
+      "label": "strict_v2_repnet",
+      "input_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2",
+      "exists": true,
+      "patient_json_count": 18,
+      "stored_sweep_file": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2/repnet_threshold_0.10.json",
+      "legacy_sweep_repro_fpr_mean_over_patients": 1.1542850928893333,
+      "stored_sweep_overall": {
+        "folds": 93,
+        "predicted": 83,
+        "sensitivity": 0.8924731182795699,
+        "fpr_mean": 1.1542850928893333,
+        "auc_mean": 0.919614807763732
+      },
+      "legacy_sweep_repro_matches_stored": true,
+      "complete_patient_count": 18,
+      "partial_patients_excluded_from_primary": [],
+      "primary_subset_note": "complete patients only (all expected folds present)",
+      "paper_convention_metrics": {
+        "all_used_patients": {
+          "saved_mmcd": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.20633256447892637,
+            "fpr_patient_macro_reference_per_h": 0.3995530922004826,
+            "auc_patient_macro_paper_convention": 0.9144108507022999,
+            "total_assigned_false_events": 41,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "base_eval": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 48,
+            "sn_micro_paper_convention": 0.5161290322580645,
+            "fpr_pooled_paper_convention_per_h": 0.12078003774376177,
+            "fpr_patient_macro_reference_per_h": 0.2741521301348777,
+            "auc_patient_macro_paper_convention": 0.9086261818577479,
+            "total_assigned_false_events": 24,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 46,
+            "sn_micro_paper_convention": 0.4946236559139785,
+            "fpr_pooled_paper_convention_per_h": 0.2214300691968966,
+            "fpr_patient_macro_reference_per_h": 0.41813772647964614,
+            "auc_patient_macro_paper_convention": 0.9148953740848036,
+            "total_assigned_false_events": 44,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.20633256447892637,
+            "fpr_patient_macro_reference_per_h": 0.3995530922004826,
+            "auc_patient_macro_paper_convention": 0.9144227055390322,
+            "total_assigned_false_events": 41,
+            "assigned_interictal_hours": 198.70833333333337
+          }
+        },
+        "excluding_chb08_sensitivity": {
+          "saved_mmcd": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 43,
+            "sn_micro_paper_convention": 0.48863636363636365,
+            "fpr_pooled_paper_convention_per_h": 0.20657079878240786,
+            "fpr_patient_macro_reference_per_h": 0.4230562152710992,
+            "auc_patient_macro_paper_convention": 0.910722065729435,
+            "total_assigned_false_events": 41,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "base_eval": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5340909090909091,
+            "fpr_pooled_paper_convention_per_h": 0.12091949197018997,
+            "fpr_patient_macro_reference_per_h": 0.2902787260251647,
+            "auc_patient_macro_paper_convention": 0.9049201312553308,
+            "total_assigned_false_events": 24,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.5,
+            "fpr_pooled_paper_convention_per_h": 0.22168573527868163,
+            "fpr_patient_macro_reference_per_h": 0.4427340633313901,
+            "auc_patient_macro_paper_convention": 0.9109659163137449,
+            "total_assigned_false_events": 44,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 43,
+            "sn_micro_paper_convention": 0.48863636363636365,
+            "fpr_pooled_paper_convention_per_h": 0.20657079878240786,
+            "fpr_patient_macro_reference_per_h": 0.4230562152710992,
+            "auc_patient_macro_paper_convention": 0.9106861665582501,
+            "total_assigned_false_events": 41,
+            "assigned_interictal_hours": 198.47916666666669
+          }
+        }
+      },
+      "legacy_sweep_macro_fpr_over_same_patients": 1.1542850928893333,
+      "paper_repnet_reference_only": {
+        "sn_pct_reported_avg": 93.1,
+        "fpr_per_h_reported_avg": 0.033,
+        "auc_reported_avg": 0.95,
+        "n_seizures_sum": 87,
+        "interictal_hours_sum": 337.2
+      },
+      "aggregation_convention_proof": {
+        "sn": "Verified directly from Table IV (p.186): sum N = 87, 6 patients each miss 1 seizure (chb02 66.7%, chb09 75.0%, chb10 85.7%, chb14 85.7%, chb16 83.3%, chb22 66.7%), so total hits = 81 -> micro 81/87 = 93.103% matches Average 93.1. Macro mean of the 18 Sn percentages is 92.39%. Our sn_micro_paper_convention uses this same micro definition.",
+        "fpr": "NOT internally consistent in paper Table IV: nonzero printed FPR rows imply 2(chb09, 0.043*46.3h)+2(chb13, 0.143*14h)+1(chb14, 0.200*5h)+3(chb22, 0.231*13h)+1(chb23, 0.078*12.9h) = 9 false alarms. Over sum interictal hours 337.2 h this gives 9/337.2 = 0.02669/h (macro mean of printed FPR = 0.03861/h), neither equals the printed Average 0.033/h. Report our pooled FPR (total FA / evaluated interictal hours) and patient-macro FPR explicitly as separate definitions rather than claiming they reproduce 0.033.",
+        "auc": "Mean of the 18 printed per-patient AUCs in Table IV is 0.95206, whereas printed Average AUC is 0.950 (difference 0.00206 exceeds max rounding error 0.0005). Average AUC 0.950 therefore cannot be the simple mean of the printed 18 AUCs (likely pooled/micro AUC across samples or pre-rounding internal aggregation). Our auc_patient_macro_paper_convention is explicitly patient-macro AUC and should be labeled as macro when compared to paper Average."
+      }
+    },
+    "repnet_patient_runs_w32": {
+      "label": "repnet_patient_runs_w32",
+      "input_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_w32",
+      "exists": true,
+      "patient_json_count": 18,
+      "stored_sweep_file": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_w32/repnet_threshold_0.10.json",
+      "legacy_sweep_repro_fpr_mean_over_patients": 0.0006417661404184315,
+      "stored_sweep_overall": {
+        "folds": 93,
+        "predicted": 80,
+        "sensitivity": 0.8602150537634409,
+        "fpr_mean": 0.0006417661404184315,
+        "auc_mean": 0.9489820079306279
+      },
+      "legacy_sweep_repro_matches_stored": true,
+      "complete_patient_count": 18,
+      "partial_patients_excluded_from_primary": [],
+      "primary_subset_note": "complete patients only (all expected folds present)",
+      "paper_convention_metrics": {
+        "all_used_patients": {
+          "saved_mmcd": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5053763440860215,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9458084037468257,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "base_eval": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 51,
+            "sn_micro_paper_convention": 0.5483870967741935,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9394943131209854,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5053763440860215,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9460040692208833,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5053763440860215,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9451144550274366,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.5791666666666
+          }
+        },
+        "excluding_chb08_sensitivity": {
+          "saved_mmcd": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.5113636363636364,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9532200367685357,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "base_eval": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 50,
+            "sn_micro_paper_convention": 0.5681818181818182,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.947534425649994,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.5113636363636364,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9534272119763612,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.5113636363636364,
+            "fpr_pooled_paper_convention_per_h": 0.0,
+            "fpr_patient_macro_reference_per_h": 0.0,
+            "auc_patient_macro_paper_convention": 0.9527108611293833,
+            "total_assigned_false_events": 0,
+            "assigned_interictal_hours": 308.2291666666666
+          }
+        }
+      },
+      "legacy_sweep_macro_fpr_over_same_patients": 0.0006417661404184315,
+      "paper_repnet_reference_only": {
+        "sn_pct_reported_avg": 93.1,
+        "fpr_per_h_reported_avg": 0.033,
+        "auc_reported_avg": 0.95,
+        "n_seizures_sum": 87,
+        "interictal_hours_sum": 337.2
+      },
+      "aggregation_convention_proof": {
+        "sn": "Verified directly from Table IV (p.186): sum N = 87, 6 patients each miss 1 seizure (chb02 66.7%, chb09 75.0%, chb10 85.7%, chb14 85.7%, chb16 83.3%, chb22 66.7%), so total hits = 81 -> micro 81/87 = 93.103% matches Average 93.1. Macro mean of the 18 Sn percentages is 92.39%. Our sn_micro_paper_convention uses this same micro definition.",
+        "fpr": "NOT internally consistent in paper Table IV: nonzero printed FPR rows imply 2(chb09, 0.043*46.3h)+2(chb13, 0.143*14h)+1(chb14, 0.200*5h)+3(chb22, 0.231*13h)+1(chb23, 0.078*12.9h) = 9 false alarms. Over sum interictal hours 337.2 h this gives 9/337.2 = 0.02669/h (macro mean of printed FPR = 0.03861/h), neither equals the printed Average 0.033/h. Report our pooled FPR (total FA / evaluated interictal hours) and patient-macro FPR explicitly as separate definitions rather than claiming they reproduce 0.033.",
+        "auc": "Mean of the 18 printed per-patient AUCs in Table IV is 0.95206, whereas printed Average AUC is 0.950 (difference 0.00206 exceeds max rounding error 0.0005). Average AUC 0.950 therefore cannot be the simple mean of the printed 18 AUCs (likely pooled/micro AUC across samples or pre-rounding internal aggregation). Our auc_patient_macro_paper_convention is explicitly patient-macro AUC and should be labeled as macro when compared to paper Average."
+      }
+    },
+    "repnet_patient_runs_w8": {
+      "label": "repnet_patient_runs_w8",
+      "input_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_w8",
+      "exists": true,
+      "patient_json_count": 18,
+      "stored_sweep_file": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_w8/repnet_threshold_0.10.json",
+      "legacy_sweep_repro_fpr_mean_over_patients": 0.01002290950744559,
+      "stored_sweep_overall": {
+        "folds": 93,
+        "predicted": 82,
+        "sensitivity": 0.8817204301075269,
+        "fpr_mean": 0.01002290950744559,
+        "auc_mean": 0.9511283209401495
+      },
+      "legacy_sweep_repro_matches_stored": true,
+      "complete_patient_count": 18,
+      "partial_patients_excluded_from_primary": [],
+      "primary_subset_note": "complete patients only (all expected folds present)",
+      "paper_convention_metrics": {
+        "all_used_patients": {
+          "saved_mmcd": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.012962637896812004,
+            "fpr_patient_macro_reference_per_h": 0.01718213058419244,
+            "auc_patient_macro_paper_convention": 0.9447993781297153,
+            "total_assigned_false_events": 4,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "base_eval": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 50,
+            "sn_micro_paper_convention": 0.5376344086021505,
+            "fpr_pooled_paper_convention_per_h": 0.016203297371015005,
+            "fpr_patient_macro_reference_per_h": 0.02147766323024055,
+            "auc_patient_macro_paper_convention": 0.9393900813829931,
+            "total_assigned_false_events": 5,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.012962637896812004,
+            "fpr_patient_macro_reference_per_h": 0.01718213058419244,
+            "auc_patient_macro_paper_convention": 0.9449832356938013,
+            "total_assigned_false_events": 4,
+            "assigned_interictal_hours": 308.5791666666666
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5053763440860215,
+            "fpr_pooled_paper_convention_per_h": 0.012962637896812004,
+            "fpr_patient_macro_reference_per_h": 0.01718213058419244,
+            "auc_patient_macro_paper_convention": 0.9444589796179107,
+            "total_assigned_false_events": 4,
+            "assigned_interictal_hours": 308.5791666666666
+          }
+        },
+        "excluding_chb08_sensitivity": {
+          "saved_mmcd": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.5,
+            "fpr_pooled_paper_convention_per_h": 0.012977357215275435,
+            "fpr_patient_macro_reference_per_h": 0.018192844147968467,
+            "auc_patient_macro_paper_convention": 0.9470017779599162,
+            "total_assigned_false_events": 4,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "base_eval": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 48,
+            "sn_micro_paper_convention": 0.5454545454545454,
+            "fpr_pooled_paper_convention_per_h": 0.016221696519094293,
+            "fpr_patient_macro_reference_per_h": 0.022741055184960585,
+            "auc_patient_macro_paper_convention": 0.9415962281437961,
+            "total_assigned_false_events": 5,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.5,
+            "fpr_pooled_paper_convention_per_h": 0.012977357215275435,
+            "fpr_patient_macro_reference_per_h": 0.018192844147968467,
+            "auc_patient_macro_paper_convention": 0.9471964506748307,
+            "total_assigned_false_events": 4,
+            "assigned_interictal_hours": 308.2291666666666
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 46,
+            "sn_micro_paper_convention": 0.5227272727272727,
+            "fpr_pooled_paper_convention_per_h": 0.012977357215275435,
+            "fpr_patient_macro_reference_per_h": 0.018192844147968467,
+            "auc_patient_macro_paper_convention": 0.9466907046047406,
+            "total_assigned_false_events": 4,
+            "assigned_interictal_hours": 308.2291666666666
+          }
+        }
+      },
+      "legacy_sweep_macro_fpr_over_same_patients": 0.01002290950744559,
+      "paper_repnet_reference_only": {
+        "sn_pct_reported_avg": 93.1,
+        "fpr_per_h_reported_avg": 0.033,
+        "auc_reported_avg": 0.95,
+        "n_seizures_sum": 87,
+        "interictal_hours_sum": 337.2
+      },
+      "aggregation_convention_proof": {
+        "sn": "Verified directly from Table IV (p.186): sum N = 87, 6 patients each miss 1 seizure (chb02 66.7%, chb09 75.0%, chb10 85.7%, chb14 85.7%, chb16 83.3%, chb22 66.7%), so total hits = 81 -> micro 81/87 = 93.103% matches Average 93.1. Macro mean of the 18 Sn percentages is 92.39%. Our sn_micro_paper_convention uses this same micro definition.",
+        "fpr": "NOT internally consistent in paper Table IV: nonzero printed FPR rows imply 2(chb09, 0.043*46.3h)+2(chb13, 0.143*14h)+1(chb14, 0.200*5h)+3(chb22, 0.231*13h)+1(chb23, 0.078*12.9h) = 9 false alarms. Over sum interictal hours 337.2 h this gives 9/337.2 = 0.02669/h (macro mean of printed FPR = 0.03861/h), neither equals the printed Average 0.033/h. Report our pooled FPR (total FA / evaluated interictal hours) and patient-macro FPR explicitly as separate definitions rather than claiming they reproduce 0.033.",
+        "auc": "Mean of the 18 printed per-patient AUCs in Table IV is 0.95206, whereas printed Average AUC is 0.950 (difference 0.00206 exceeds max rounding error 0.0005). Average AUC 0.950 therefore cannot be the simple mean of the printed 18 AUCs (likely pooled/micro AUC across samples or pre-rounding internal aggregation). Our auc_patient_macro_paper_convention is explicitly patient-macro AUC and should be labeled as macro when compared to paper Average."
+      }
+    },
+    "repnet_patient_runs_strict_w32": {
+      "label": "repnet_patient_runs_strict_w32",
+      "input_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_w32",
+      "exists": true,
+      "patient_json_count": 18,
+      "stored_sweep_file": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_w32/repnet_threshold_0.10.json",
+      "legacy_sweep_repro_fpr_mean_over_patients": 1.0070737873976032,
+      "stored_sweep_overall": {
+        "folds": 93,
+        "predicted": 82,
+        "sensitivity": 0.8817204301075269,
+        "fpr_mean": 1.0070737873976032,
+        "auc_mean": 0.930885424465695
+      },
+      "legacy_sweep_repro_matches_stored": true,
+      "complete_patient_count": 18,
+      "partial_patients_excluded_from_primary": [],
+      "primary_subset_note": "complete patients only (all expected folds present)",
+      "paper_convention_metrics": {
+        "all_used_patients": {
+          "saved_mmcd": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.4731182795698925,
+            "fpr_pooled_paper_convention_per_h": 0.1862025581882994,
+            "fpr_patient_macro_reference_per_h": 0.3777535338315617,
+            "auc_patient_macro_paper_convention": 0.9201823178709834,
+            "total_assigned_false_events": 37,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "base_eval": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 49,
+            "sn_micro_paper_convention": 0.5268817204301075,
+            "fpr_pooled_paper_convention_per_h": 0.14091004403438873,
+            "fpr_patient_macro_reference_per_h": 0.27016519705882297,
+            "auc_patient_macro_paper_convention": 0.9138276330831362,
+            "total_assigned_false_events": 28,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 43,
+            "sn_micro_paper_convention": 0.46236559139784944,
+            "fpr_pooled_paper_convention_per_h": 0.21639756762423984,
+            "fpr_patient_macro_reference_per_h": 0.38121722432490546,
+            "auc_patient_macro_paper_convention": 0.9208261939313361,
+            "total_assigned_false_events": 43,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.4731182795698925,
+            "fpr_pooled_paper_convention_per_h": 0.1862025581882994,
+            "fpr_patient_macro_reference_per_h": 0.3777535338315617,
+            "auc_patient_macro_paper_convention": 0.9211808318180597,
+            "total_assigned_false_events": 37,
+            "assigned_interictal_hours": 198.70833333333337
+          }
+        },
+        "excluding_chb08_sensitivity": {
+          "saved_mmcd": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 43,
+            "sn_micro_paper_convention": 0.48863636363636365,
+            "fpr_pooled_paper_convention_per_h": 0.18641755012070954,
+            "fpr_patient_macro_reference_per_h": 0.3999743299393006,
+            "auc_patient_macro_paper_convention": 0.923704150372528,
+            "total_assigned_false_events": 37,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "base_eval": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5340909090909091,
+            "fpr_pooled_paper_convention_per_h": 0.1410727406318883,
+            "fpr_patient_macro_reference_per_h": 0.2860572674740478,
+            "auc_patient_macro_paper_convention": 0.9175570768122129,
+            "total_assigned_false_events": 28,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 42,
+            "sn_micro_paper_convention": 0.4772727272727273,
+            "fpr_pooled_paper_convention_per_h": 0.21664742311325705,
+            "fpr_patient_macro_reference_per_h": 0.4036417669322528,
+            "auc_patient_macro_paper_convention": 0.9234976267222581,
+            "total_assigned_false_events": 43,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 43,
+            "sn_micro_paper_convention": 0.48863636363636365,
+            "fpr_pooled_paper_convention_per_h": 0.18641755012070954,
+            "fpr_patient_macro_reference_per_h": 0.3999743299393006,
+            "auc_patient_macro_paper_convention": 0.923706237673488,
+            "total_assigned_false_events": 37,
+            "assigned_interictal_hours": 198.47916666666669
+          }
+        }
+      },
+      "legacy_sweep_macro_fpr_over_same_patients": 1.0070737873976032,
+      "paper_repnet_reference_only": {
+        "sn_pct_reported_avg": 93.1,
+        "fpr_per_h_reported_avg": 0.033,
+        "auc_reported_avg": 0.95,
+        "n_seizures_sum": 87,
+        "interictal_hours_sum": 337.2
+      },
+      "aggregation_convention_proof": {
+        "sn": "Verified directly from Table IV (p.186): sum N = 87, 6 patients each miss 1 seizure (chb02 66.7%, chb09 75.0%, chb10 85.7%, chb14 85.7%, chb16 83.3%, chb22 66.7%), so total hits = 81 -> micro 81/87 = 93.103% matches Average 93.1. Macro mean of the 18 Sn percentages is 92.39%. Our sn_micro_paper_convention uses this same micro definition.",
+        "fpr": "NOT internally consistent in paper Table IV: nonzero printed FPR rows imply 2(chb09, 0.043*46.3h)+2(chb13, 0.143*14h)+1(chb14, 0.200*5h)+3(chb22, 0.231*13h)+1(chb23, 0.078*12.9h) = 9 false alarms. Over sum interictal hours 337.2 h this gives 9/337.2 = 0.02669/h (macro mean of printed FPR = 0.03861/h), neither equals the printed Average 0.033/h. Report our pooled FPR (total FA / evaluated interictal hours) and patient-macro FPR explicitly as separate definitions rather than claiming they reproduce 0.033.",
+        "auc": "Mean of the 18 printed per-patient AUCs in Table IV is 0.95206, whereas printed Average AUC is 0.950 (difference 0.00206 exceeds max rounding error 0.0005). Average AUC 0.950 therefore cannot be the simple mean of the printed 18 AUCs (likely pooled/micro AUC across samples or pre-rounding internal aggregation). Our auc_patient_macro_paper_convention is explicitly patient-macro AUC and should be labeled as macro when compared to paper Average."
+      }
+    },
+    "repnet_patient_runs_strict_w8": {
+      "label": "repnet_patient_runs_strict_w8",
+      "input_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_w8",
+      "exists": true,
+      "patient_json_count": 18,
+      "stored_sweep_file": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_w8/repnet_threshold_0.10.json",
+      "legacy_sweep_repro_fpr_mean_over_patients": 1.1766687941798863,
+      "stored_sweep_overall": {
+        "folds": 93,
+        "predicted": 82,
+        "sensitivity": 0.8817204301075269,
+        "fpr_mean": 1.1766687941798863,
+        "auc_mean": 0.9156278360771
+      },
+      "legacy_sweep_repro_matches_stored": true,
+      "complete_patient_count": 18,
+      "partial_patients_excluded_from_primary": [],
+      "primary_subset_note": "complete patients only (all expected folds present)",
+      "paper_convention_metrics": {
+        "all_used_patients": {
+          "saved_mmcd": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.23149507234221006,
+            "fpr_patient_macro_reference_per_h": 0.45102255323159074,
+            "auc_patient_macro_paper_convention": 0.9114635004418581,
+            "total_assigned_false_events": 46,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "base_eval": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 48,
+            "sn_micro_paper_convention": 0.5161290322580645,
+            "fpr_pooled_paper_convention_per_h": 0.1862025581882994,
+            "fpr_patient_macro_reference_per_h": 0.4004693436406053,
+            "auc_patient_macro_paper_convention": 0.9046583564479221,
+            "total_assigned_false_events": 37,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.24659257706018028,
+            "fpr_patient_macro_reference_per_h": 0.4391550283720089,
+            "auc_patient_macro_paper_convention": 0.911521199381417,
+            "total_assigned_false_events": 49,
+            "assigned_interictal_hours": 198.70833333333337
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 18,
+            "folds": 93,
+            "hits": 45,
+            "sn_micro_paper_convention": 0.4838709677419355,
+            "fpr_pooled_paper_convention_per_h": 0.23149507234221006,
+            "fpr_patient_macro_reference_per_h": 0.45102255323159074,
+            "auc_patient_macro_paper_convention": 0.9118840670087095,
+            "total_assigned_false_events": 46,
+            "assigned_interictal_hours": 198.70833333333337
+          }
+        },
+        "excluding_chb08_sensitivity": {
+          "saved_mmcd": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.5,
+            "fpr_pooled_paper_convention_per_h": 0.2317623596095308,
+            "fpr_patient_macro_reference_per_h": 0.47755329165697846,
+            "auc_patient_macro_paper_convention": 0.9120265653388256,
+            "total_assigned_false_events": 46,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "base_eval": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 47,
+            "sn_micro_paper_convention": 0.5340909090909091,
+            "fpr_pooled_paper_convention_per_h": 0.18641755012070954,
+            "fpr_patient_macro_reference_per_h": 0.42402636385475856,
+            "auc_patient_macro_paper_convention": 0.9050005682061011,
+            "total_assigned_false_events": 37,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "block_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.5,
+            "fpr_pooled_paper_convention_per_h": 0.24687729610580453,
+            "fpr_patient_macro_reference_per_h": 0.4649876770997741,
+            "auc_patient_macro_paper_convention": 0.9116785135897267,
+            "total_assigned_false_events": 49,
+            "assigned_interictal_hours": 198.47916666666669
+          },
+          "causal_mmcd_seg_reset": {
+            "patients": 17,
+            "folds": 88,
+            "hits": 44,
+            "sn_micro_paper_convention": 0.5,
+            "fpr_pooled_paper_convention_per_h": 0.2317623596095308,
+            "fpr_patient_macro_reference_per_h": 0.47755329165697846,
+            "auc_patient_macro_paper_convention": 0.9120573428880934,
+            "total_assigned_false_events": 46,
+            "assigned_interictal_hours": 198.47916666666669
+          }
+        }
+      },
+      "legacy_sweep_macro_fpr_over_same_patients": 1.1766687941798863,
+      "paper_repnet_reference_only": {
+        "sn_pct_reported_avg": 93.1,
+        "fpr_per_h_reported_avg": 0.033,
+        "auc_reported_avg": 0.95,
+        "n_seizures_sum": 87,
+        "interictal_hours_sum": 337.2
+      },
+      "aggregation_convention_proof": {
+        "sn": "Verified directly from Table IV (p.186): sum N = 87, 6 patients each miss 1 seizure (chb02 66.7%, chb09 75.0%, chb10 85.7%, chb14 85.7%, chb16 83.3%, chb22 66.7%), so total hits = 81 -> micro 81/87 = 93.103% matches Average 93.1. Macro mean of the 18 Sn percentages is 92.39%. Our sn_micro_paper_convention uses this same micro definition.",
+        "fpr": "NOT internally consistent in paper Table IV: nonzero printed FPR rows imply 2(chb09, 0.043*46.3h)+2(chb13, 0.143*14h)+1(chb14, 0.200*5h)+3(chb22, 0.231*13h)+1(chb23, 0.078*12.9h) = 9 false alarms. Over sum interictal hours 337.2 h this gives 9/337.2 = 0.02669/h (macro mean of printed FPR = 0.03861/h), neither equals the printed Average 0.033/h. Report our pooled FPR (total FA / evaluated interictal hours) and patient-macro FPR explicitly as separate definitions rather than claiming they reproduce 0.033.",
+        "auc": "Mean of the 18 printed per-patient AUCs in Table IV is 0.95206, whereas printed Average AUC is 0.950 (difference 0.00206 exceeds max rounding error 0.0005). Average AUC 0.950 therefore cannot be the simple mean of the printed 18 AUCs (likely pooled/micro AUC across samples or pre-rounding internal aggregation). Our auc_patient_macro_paper_convention is explicitly patient-macro AUC and should be labeled as macro when compared to paper Average."
+      }
+    }
+  },
+  "hetero_P0_3_and_rename": {
+    "repnet_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2",
+    "pdnet_root": "/home/xchen/simulation/epilepsy_repro_full/pdnet_runs",
+    "legacy_reproduction": {
+      "exists": true,
+      "common_patients": 17,
+      "folds": 84,
+      "stage1_sn": 0.9047619047619048,
+      "stage2_sn": 0.9642857142857143,
+      "two_stage_sn": 0.8690476190476191,
+      "stage1_fpr": 0.26645462319775554,
+      "two_stage_fpr": 0.13322731159887777,
+      "stage1_false_alarms": 74,
+      "accepted_false_alarms": 37,
+      "det_latency": 4.283950617283951,
+      "two_stage_latency": 4.424657534246576,
+      "common_patients_list": [
+        "chb01",
+        "chb02",
+        "chb03",
+        "chb05",
+        "chb08",
+        "chb09",
+        "chb10",
+        "chb11",
+        "chb14",
+        "chb16",
+        "chb17",
+        "chb18",
+        "chb19",
+        "chb20",
+        "chb21",
+        "chb22",
+        "chb23"
+      ]
+    },
+    "stored_json_verification": [
+      {
+        "file": "/home/xchen/simulation/epilepsy_repro_full/two_stage_results_strict.json",
+        "stored_sn": 0.8690476190476191,
+        "repro_sn": 0.8690476190476191,
+        "matches": true
+      },
+      {
+        "file": "/home/xchen/simulation/epilepsy_repro_full/two_stage_results.json",
+        "stored_sn": 0.8690476190476191,
+        "repro_sn": 0.8690476190476191,
+        "matches": false
+      }
+    ],
+    "clean_causal_user_alert_policies": [
+      {
+        "mode": "causal_mmcd_seg_reset",
+        "gating": "confidence_c_0.15",
+        "threshold_c": 0.15,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 37,
+          "sn_micro": 0.44047619047619047,
+          "sn_patient_macro": 0.44313725490196076,
+          "fa": 149,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.38053515842649144,
+          "mean_preictal_lead_min_over_hit_folds": 22.031981981981982,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1321.918918918919,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 34,
+          "sn_micro": 0.40476190476190477,
+          "sn_patient_macro": 0.3855742296918767,
+          "fa": 420,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 1.0726494398599087,
+          "mean_preictal_lead_min_over_hit_folds": 24.736764705882354,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -915.2794117647059,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.36904761904761907,
+        "early_hits_B": 34,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 17.857142857142858,
+        "conditional_rescue_rate_of_early_misses": 0.3,
+        "detector_active_fraction_on_common_domain_mean": 0.3049015196878091,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "causal_mmcd_seg_reset",
+        "gating": "confidence_c_0.25",
+        "threshold_c": 0.25,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 35,
+          "sn_micro": 0.4166666666666667,
+          "sn_patient_macro": 0.41512605042016804,
+          "fa": 120,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.3064712685314025,
+          "mean_preictal_lead_min_over_hit_folds": 21.96,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1317.6,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 31,
+          "sn_micro": 0.36904761904761907,
+          "sn_patient_macro": 0.3589635854341737,
+          "fa": 354,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.9040902421676373,
+          "mean_preictal_lead_min_over_hit_folds": 24.751075268817207,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -575.0307692307692,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.3333333333333333,
+        "early_hits_B": 31,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 21.428571428571427,
+        "conditional_rescue_rate_of_early_misses": 0.33962264150943394,
+        "detector_active_fraction_on_common_domain_mean": 0.2537402916163687,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "causal_mmcd_seg_reset",
+        "gating": "confidence_c_0.3",
+        "threshold_c": 0.3,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 30,
+          "sn_micro": 0.35714285714285715,
+          "sn_patient_macro": 0.34439775910364145,
+          "fa": 102,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.26050057825169215,
+          "mean_preictal_lead_min_over_hit_folds": 21.616111111111113,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1296.9666666666667,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 27,
+          "sn_micro": 0.32142857142857145,
+          "sn_patient_macro": 0.30448179271708686,
+          "fa": 313,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.7993792254194082,
+          "mean_preictal_lead_min_over_hit_folds": 24.75493827160494,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1299.8392857142858,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.2976190476190476,
+        "early_hits_B": 27,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 26.19047619047619,
+        "conditional_rescue_rate_of_early_misses": 0.38596491228070173,
+        "detector_active_fraction_on_common_domain_mean": 0.20481780883836018,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "causal_mmcd_seg_reset",
+        "gating": "confidence_c_0.4",
+        "threshold_c": 0.4,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 29,
+          "sn_micro": 0.34523809523809523,
+          "sn_patient_macro": 0.33599439775910367,
+          "fa": 89,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.2272995241607902,
+          "mean_preictal_lead_min_over_hit_folds": 21.391379310344828,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1283.4827586206898,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 24,
+          "sn_micro": 0.2857142857142857,
+          "sn_patient_macro": 0.2715686274509804,
+          "fa": 262,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.6691289362935621,
+          "mean_preictal_lead_min_over_hit_folds": 23.028472222222224,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -845.9074074074074,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.2619047619047619,
+        "early_hits_B": 24,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 29.761904761904763,
+        "conditional_rescue_rate_of_early_misses": 0.4166666666666667,
+        "detector_active_fraction_on_common_domain_mean": 0.18183342728339344,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "causal_mmcd_seg_reset",
+        "gating": "fixed_gate",
+        "threshold_c": null,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 43,
+          "sn_micro": 0.5119047619047619,
+          "sn_patient_macro": 0.5207282913165266,
+          "fa": 169,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.4316137031817252,
+          "mean_preictal_lead_min_over_hit_folds": 21.64922480620155,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1298.953488372093,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 43,
+          "sn_micro": 0.5119047619047619,
+          "sn_patient_macro": 0.4799719887955182,
+          "fa": 627,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 1.6013123780765781,
+          "mean_preictal_lead_min_over_hit_folds": 23.977131782945737,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -4032.6216216216217,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.4523809523809524,
+        "early_hits_B": 43,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 7.142857142857143,
+        "conditional_rescue_rate_of_early_misses": 0.14634146341463414,
+        "detector_active_fraction_on_common_domain_mean": 0.4108543184679945,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "saved_mmcd",
+        "gating": "confidence_c_0.15",
+        "threshold_c": 0.15,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 37,
+          "sn_micro": 0.44047619047619047,
+          "sn_patient_macro": 0.44313725490196076,
+          "fa": 149,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.38053515842649144,
+          "mean_preictal_lead_min_over_hit_folds": 22.031981981981982,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1321.918918918919,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 34,
+          "sn_micro": 0.40476190476190477,
+          "sn_patient_macro": 0.3855742296918767,
+          "fa": 420,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 1.0726494398599087,
+          "mean_preictal_lead_min_over_hit_folds": 24.736764705882354,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -915.2794117647059,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.36904761904761907,
+        "early_hits_B": 34,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 17.857142857142858,
+        "conditional_rescue_rate_of_early_misses": 0.3,
+        "detector_active_fraction_on_common_domain_mean": 0.3049015196215372,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "saved_mmcd",
+        "gating": "confidence_c_0.25",
+        "threshold_c": 0.25,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 35,
+          "sn_micro": 0.4166666666666667,
+          "sn_patient_macro": 0.41512605042016804,
+          "fa": 120,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.3064712685314025,
+          "mean_preictal_lead_min_over_hit_folds": 21.96,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1317.6,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 31,
+          "sn_micro": 0.36904761904761907,
+          "sn_patient_macro": 0.3589635854341737,
+          "fa": 354,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.9040902421676373,
+          "mean_preictal_lead_min_over_hit_folds": 24.751075268817207,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -575.0307692307692,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.3333333333333333,
+        "early_hits_B": 31,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 21.428571428571427,
+        "conditional_rescue_rate_of_early_misses": 0.33962264150943394,
+        "detector_active_fraction_on_common_domain_mean": 0.2537402915835713,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "saved_mmcd",
+        "gating": "confidence_c_0.3",
+        "threshold_c": 0.3,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 30,
+          "sn_micro": 0.35714285714285715,
+          "sn_patient_macro": 0.34439775910364145,
+          "fa": 102,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.26050057825169215,
+          "mean_preictal_lead_min_over_hit_folds": 21.616111111111113,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1296.9666666666667,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 27,
+          "sn_micro": 0.32142857142857145,
+          "sn_patient_macro": 0.30448179271708686,
+          "fa": 313,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.7993792254194082,
+          "mean_preictal_lead_min_over_hit_folds": 24.75493827160494,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1299.8392857142858,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.2976190476190476,
+        "early_hits_B": 27,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 26.19047619047619,
+        "conditional_rescue_rate_of_early_misses": 0.38596491228070173,
+        "detector_active_fraction_on_common_domain_mean": 0.20481780890153262,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "saved_mmcd",
+        "gating": "confidence_c_0.4",
+        "threshold_c": 0.4,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 29,
+          "sn_micro": 0.34523809523809523,
+          "sn_patient_macro": 0.33599439775910367,
+          "fa": 89,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.2272995241607902,
+          "mean_preictal_lead_min_over_hit_folds": 21.391379310344828,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1283.4827586206898,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 24,
+          "sn_micro": 0.2857142857142857,
+          "sn_patient_macro": 0.2715686274509804,
+          "fa": 262,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.6691289362935621,
+          "mean_preictal_lead_min_over_hit_folds": 23.028472222222224,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -845.9074074074074,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.2619047619047619,
+        "early_hits_B": 24,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 29.761904761904763,
+        "conditional_rescue_rate_of_early_misses": 0.4166666666666667,
+        "detector_active_fraction_on_common_domain_mean": 0.18183342728178517,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      },
+      {
+        "mode": "saved_mmcd",
+        "gating": "fixed_gate",
+        "threshold_c": null,
+        "policyA_immediate_predictor_alert_to_user": {
+          "folds": 84,
+          "hits": 43,
+          "sn_micro": 0.5119047619047619,
+          "sn_patient_macro": 0.5207282913165266,
+          "fa": 169,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 0.4316137031817252,
+          "mean_preictal_lead_min_over_hit_folds": 21.64922480620155,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -1298.953488372093,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyB_causal_gate_confirmed_user_alert": {
+          "folds": 84,
+          "hits": 43,
+          "sn_micro": 0.5119047619047619,
+          "sn_patient_macro": 0.4799719887955182,
+          "fa": 627,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 1.6013123780765781,
+          "mean_preictal_lead_min_over_hit_folds": 23.977131782945737,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -4032.6216216216217,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "policyC_combined_with_continuous_fallback": {
+          "folds": 84,
+          "hits": 49,
+          "sn_micro": 0.5833333333333334,
+          "sn_patient_macro": 0.5579831932773109,
+          "fa": 1213,
+          "fa_hours": 391.5538333333333,
+          "far_pooled_over_matched_false_hours": 3.0979137394049268,
+          "mean_preictal_lead_min_over_hit_folds": 23.88299319727891,
+          "mean_first_user_alert_minus_onset_sec_over_alert_folds": -18835.913580246914,
+          "sign_note": "u_minus_onset_first < 0 means user alert happened BEFORE seizure onset; >0 means after onset.",
+          "patients": 17
+        },
+        "fixed_preictal_minus35_to_minus5_window_hit_rate_policyB": 0.4523809523809524,
+        "early_hits_B": 43,
+        "combined_hits_C": 49,
+        "rescue_increment_pct_points_of_all_folds": 7.142857142857143,
+        "conditional_rescue_rate_of_early_misses": 0.14634146341463414,
+        "detector_active_fraction_on_common_domain_mean": 0.4108543184679945,
+        "compute_note": "active_fraction numerator and denominator both measured on identical common supported domain; Policy A/B/C share identical false_domain hours."
+      }
+    ],
+    "naming_note": "按你的决定命名为预测+检测（仿PDNet two-stage，Stage1换RepNet）。Policy A 是 RepNet 候选报警即时通知用户；Policy B 是门控确认后才通知用户；Policy C 叠加连续 detector fallback。三者用完全相同的 false 时间域和小时分母。"
+  },
+  "time_shift_random_baseline_quick": [
+    {
+      "bundle": "hetero_saved_mmcd_fixed_gate_policyA_immediate",
+      "task_type": "prediction",
+      "segments": 366,
+      "folds_targets": 87,
+      "observed_hits": 44,
+      "observed_sensitivity": 0.5057471264367817,
+      "null_expected_hits": 49.839,
+      "p_upper_better_than_random": 0.9460539460539461,
+      "p_display_upper": "0.946054",
+      "p_min_resolution": 0.000999000999000999,
+      "p_lower_worse_than_random": 0.08191808191808192,
+      "observed_far_per_h": 0.4316137031817253,
+      "null_mean_far_per_h": 0.39371342297334183,
+      "matched_far_replicates": 1000,
+      "p_matched_far_upper": 0.9460539460539461
+    },
+    {
+      "bundle": "hetero_saved_mmcd_fixed_gate_policyB_confirmed",
+      "task_type": "prediction",
+      "segments": 366,
+      "folds_targets": 87,
+      "observed_hits": 43,
+      "observed_sensitivity": 0.4942528735632184,
+      "null_expected_hits": 53.411,
+      "p_upper_better_than_random": 0.999000999000999,
+      "p_display_upper": "0.999001",
+      "p_min_resolution": 0.000999000999000999,
+      "p_lower_worse_than_random": 0.001998001998001998,
+      "observed_far_per_h": 1.6013123780765786,
+      "null_mean_far_per_h": 1.685420863797784,
+      "matched_far_replicates": 1000,
+      "p_matched_far_upper": 0.999000999000999
+    },
+    {
+      "bundle": "pdnet_det_clean_unseen",
+      "task_type": "detection",
+      "segments": 112,
+      "folds_targets": 32,
+      "observed_hits": 29,
+      "observed_sensitivity": 0.90625,
+      "null_expected_hits": 6.044,
+      "p_upper_better_than_random": 0.000999000999000999,
+      "p_display_upper": "<=0.000999",
+      "p_min_resolution": 0.000999000999000999,
+      "p_lower_worse_than_random": 1.0,
+      "observed_far_per_h": 5.64743535344964,
+      "null_mean_far_per_h": 6.108392352734376,
+      "matched_far_replicates": 1000,
+      "p_matched_far_upper": 0.000999000999000999
+    },
+    {
+      "bundle": "pdnet_pred_event_dedup_fixed",
+      "task_type": "prediction",
+      "segments": 112,
+      "folds_targets": 33,
+      "observed_hits": 8,
+      "observed_sensitivity": 0.24242424242424243,
+      "null_expected_hits": 7.573,
+      "p_upper_better_than_random": 0.5164835164835165,
+      "p_display_upper": "0.516484",
+      "p_min_resolution": 0.000999000999000999,
+      "p_lower_worse_than_random": 0.7352647352647352,
+      "observed_far_per_h": 0.7116419737261754,
+      "null_mean_far_per_h": 0.7781820253982719,
+      "matched_far_replicates": 924,
+      "p_matched_far_upper": 0.5286486486486487
+    },
+    {
+      "bundle": "repnet_strict_v2_repnet_causal_mmcd_seg_reset",
+      "task_type": "prediction",
+      "segments": 398,
+      "folds_targets": 97,
+      "observed_hits": 46,
+      "observed_sensitivity": 0.4742268041237113,
+      "null_expected_hits": 49.797,
+      "p_upper_better_than_random": 0.8361638361638362,
+      "p_display_upper": "0.836164",
+      "p_min_resolution": 0.000999000999000999,
+      "p_lower_worse_than_random": 0.22777222777222778,
+      "observed_far_per_h": 0.2063325644789263,
+      "null_mean_far_per_h": 0.1816431117634723,
+      "matched_far_replicates": 1000,
+      "p_matched_far_upper": 0.8361638361638362
+    },
+    {
+      "bundle": "repnet_strict_v2_repnet_saved_mmcd",
+      "task_type": "prediction",
+      "segments": 398,
+      "folds_targets": 97,
+      "observed_hits": 46,
+      "observed_sensitivity": 0.4742268041237113,
+      "null_expected_hits": 49.797,
+      "p_upper_better_than_random": 0.8361638361638362,
+      "p_display_upper": "0.836164",
+      "p_min_resolution": 0.000999000999000999,
+      "p_lower_worse_than_random": 0.22777222777222778,
+      "observed_far_per_h": 0.2063325644789263,
+      "null_mean_far_per_h": 0.1816431117634723,
+      "matched_far_replicates": 1000,
+      "p_matched_far_upper": 0.8361638361638362
+    }
+  ],
+  "data_locations_on_this_server": {
+    "PDNet fold probabilities and labels": "/home/xchen/simulation/epilepsy_repro_full/pdnet_runs/pdnet_<patient>_sz<两位fold序号>_probs.npz (例如 pdnet_chb01_sz00_probs.npz)",
+    "PDNet fold JSON (onset/end/sop/far/auc)": "/home/xchen/simulation/epilepsy_repro_full/pdnet_runs/patient_<patient>.json",
+    "PDNet legacy detection summary": "/home/xchen/simulation/epilepsy_repro_full/pdnet_detection_far.json",
+    "PDNet cache meta.json (文件 offset/duration/局部发作列表)": "/home/xchen/simulation/epilepsy_repro_full/pdnet/<patient>/meta.json",
+    "RepNet strict_v2 probabilities (含 base/mcd/mmcd/times/labels)": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2/patient_<patient>_sz<两位fold序号>_probs.npz",
+    "RepNet strict_v2 fold JSON": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2/patient_<patient>.json",
+    "RepNet strict_v2 固化 sweep JSON": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2/repnet_threshold_0.10.json",
+    "Hetero strict stored outputs (若存在)": "two_stage_results_strict.json / two_stage_fallback_strict.json / two_stage_confidence_strict_*.json（脚本会自动检测同目录文件并在清单中记录是否存在）",
+    "Ablation sibling dir (打包脚本原先会漏掉)": "/home/xchen/simulation/epilepsy_repro_full_ablation"
+  }
+}

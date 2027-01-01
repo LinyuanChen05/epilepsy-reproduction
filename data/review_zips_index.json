@@ -1,0 +1,426 @@
+[
+  {
+    "original_source_path": "server_returns\\batch1_offline_random\\review_zips\\offline_metrics_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/aaf45295edb7__offline_metrics_review.zip",
+    "zip_name": "offline_metrics_review.zip",
+    "sha256": "aaf45295edb7d2659896579d2bd3aec2ab02e1097dd060089095e9c72580df3a",
+    "size_bytes": 4376707,
+    "usage_note": "fix_offline_metrics_20261229.py 输出汇总；该脚本 line-600 的 C/D 指标有已知 bug，C/D 严禁引用（其余经交叉核对字段除外）"
+  },
+  {
+    "original_source_path": "server_returns\\batch1_offline_random\\review_zips\\random_baseline_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_baseline_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "含 legacy Poisson / random_baseline 基线汇总，不作为正式随机显著性证据（部分 C/D 或泊松口径已在正文排除）"
+  },
+  {
+    "original_source_path": "server_returns\\batch1_offline_random\\review_zips\\random_legacy_full_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_legacy_full_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "旧版 legacy 随机基线汇总，非正式循环平移双尺度基线"
+  },
+  {
+    "original_source_path": "server_returns\\batch1_offline_random\\review_zips\\timeline_audit_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/387c7d53b26a__timeline_audit_review.zip",
+    "zip_name": "timeline_audit_review.zip",
+    "sha256": "387c7d53b26a18e2835ca4051d4debb465180de6e51bbcd8dc3169a7485817d4",
+    "size_bytes": 17609,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch1b_pdnet_exact_random_v4\\review_zips\\offline_metrics_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/aaf45295edb7__offline_metrics_review.zip",
+    "zip_name": "offline_metrics_review.zip",
+    "sha256": "aaf45295edb7d2659896579d2bd3aec2ab02e1097dd060089095e9c72580df3a",
+    "size_bytes": 4376707,
+    "usage_note": "fix_offline_metrics_20261229.py 输出汇总；该脚本 line-600 的 C/D 指标有已知 bug，C/D 严禁引用（其余经交叉核对字段除外）"
+  },
+  {
+    "original_source_path": "server_returns\\batch1b_pdnet_exact_random_v4\\review_zips\\pdnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/75acf6ca4722__pdnet_exact_random_review.zip",
+    "zip_name": "pdnet_exact_random_review.zip",
+    "sha256": "75acf6ca4722736a158c8d2321a54538a60decde5a806cbf4f2a03b63d379da5",
+    "size_bytes": 5525,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch1b_pdnet_exact_random_v4\\review_zips\\random_baseline_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_baseline_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "含 legacy Poisson / random_baseline 基线汇总，不作为正式随机显著性证据（部分 C/D 或泊松口径已在正文排除）"
+  },
+  {
+    "original_source_path": "server_returns\\batch1b_pdnet_exact_random_v4\\review_zips\\random_legacy_full_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_legacy_full_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "旧版 legacy 随机基线汇总，非正式循环平移双尺度基线"
+  },
+  {
+    "original_source_path": "server_returns\\batch1b_pdnet_exact_random_v4\\review_zips\\timeline_audit_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/387c7d53b26a__timeline_audit_review.zip",
+    "zip_name": "timeline_audit_review.zip",
+    "sha256": "387c7d53b26a18e2835ca4051d4debb465180de6e51bbcd8dc3169a7485817d4",
+    "size_bytes": 17609,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_done\\review_zips\\offline_metrics_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/aaf45295edb7__offline_metrics_review.zip",
+    "zip_name": "offline_metrics_review.zip",
+    "sha256": "aaf45295edb7d2659896579d2bd3aec2ab02e1097dd060089095e9c72580df3a",
+    "size_bytes": 4376707,
+    "usage_note": "fix_offline_metrics_20261229.py 输出汇总；该脚本 line-600 的 C/D 指标有已知 bug，C/D 严禁引用（其余经交叉核对字段除外）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_done\\review_zips\\pdnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/75acf6ca4722__pdnet_exact_random_review.zip",
+    "zip_name": "pdnet_exact_random_review.zip",
+    "sha256": "75acf6ca4722736a158c8d2321a54538a60decde5a806cbf4f2a03b63d379da5",
+    "size_bytes": 5525,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_done\\review_zips\\pdnet_summary_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/fe58b138974a__pdnet_summary_review.zip",
+    "zip_name": "pdnet_summary_review.zip",
+    "sha256": "fe58b138974af222a36597ddbb2f2404fab3d7b68b05e1fd83b28d91958ef473",
+    "size_bytes": 15330,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_done\\review_zips\\random_baseline_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_baseline_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "含 legacy Poisson / random_baseline 基线汇总，不作为正式随机显著性证据（部分 C/D 或泊松口径已在正文排除）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_done\\review_zips\\random_legacy_full_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_legacy_full_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "旧版 legacy 随机基线汇总，非正式循环平移双尺度基线"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_done\\review_zips\\timeline_audit_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/387c7d53b26a__timeline_audit_review.zip",
+    "zip_name": "timeline_audit_review.zip",
+    "sha256": "387c7d53b26a18e2835ca4051d4debb465180de6e51bbcd8dc3169a7485817d4",
+    "size_bytes": 17609,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\newpdnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/af81fc3943c3__newpdnet_exact_random_review.zip",
+    "zip_name": "newpdnet_exact_random_review.zip",
+    "sha256": "af81fc3943c3911f42634ff0004d4a4fcc8f37194defd62958afd9622ac552fe",
+    "size_bytes": 2707,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\newpdnet_infer_bundle.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/71e3e93ef70d__newpdnet_infer_bundle.zip",
+    "zip_name": "newpdnet_infer_bundle.zip",
+    "sha256": "71e3e93ef70d912f92abd52b1edc59623b242ff5cb33e2b3abba8aeebabdee40",
+    "size_bytes": 3076,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\offline_metrics_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/aaf45295edb7__offline_metrics_review.zip",
+    "zip_name": "offline_metrics_review.zip",
+    "sha256": "aaf45295edb7d2659896579d2bd3aec2ab02e1097dd060089095e9c72580df3a",
+    "size_bytes": 4376707,
+    "usage_note": "fix_offline_metrics_20261229.py 输出汇总；该脚本 line-600 的 C/D 指标有已知 bug，C/D 严禁引用（其余经交叉核对字段除外）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\pdnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/75acf6ca4722__pdnet_exact_random_review.zip",
+    "zip_name": "pdnet_exact_random_review.zip",
+    "sha256": "75acf6ca4722736a158c8d2321a54538a60decde5a806cbf4f2a03b63d379da5",
+    "size_bytes": 5525,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\pdnet_summary_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/fe58b138974a__pdnet_summary_review.zip",
+    "zip_name": "pdnet_summary_review.zip",
+    "sha256": "fe58b138974af222a36597ddbb2f2404fab3d7b68b05e1fd83b28d91958ef473",
+    "size_bytes": 15330,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\random_baseline_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_baseline_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "含 legacy Poisson / random_baseline 基线汇总，不作为正式随机显著性证据（部分 C/D 或泊松口径已在正文排除）"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\random_legacy_full_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_legacy_full_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "旧版 legacy 随机基线汇总，非正式循环平移双尺度基线"
+  },
+  {
+    "original_source_path": "server_returns\\batch2_pdnet_random_infer\\review_zips\\timeline_audit_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/387c7d53b26a__timeline_audit_review.zip",
+    "zip_name": "timeline_audit_review.zip",
+    "sha256": "387c7d53b26a18e2835ca4051d4debb465180de6e51bbcd8dc3169a7485817d4",
+    "size_bytes": 17609,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\deploy_bench_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/b25f11aa9c90__deploy_bench_review.zip",
+    "zip_name": "deploy_bench_review.zip",
+    "sha256": "b25f11aa9c901108581ffd54b8368379f91ef24d357818b3c3fa3be990d0c02f",
+    "size_bytes": 2457,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\newpdnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/af81fc3943c3__newpdnet_exact_random_review.zip",
+    "zip_name": "newpdnet_exact_random_review.zip",
+    "sha256": "af81fc3943c3911f42634ff0004d4a4fcc8f37194defd62958afd9622ac552fe",
+    "size_bytes": 2707,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\newpdnet_infer_bundle.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/71e3e93ef70d__newpdnet_infer_bundle.zip",
+    "zip_name": "newpdnet_infer_bundle.zip",
+    "sha256": "71e3e93ef70d912f92abd52b1edc59623b242ff5cb33e2b3abba8aeebabdee40",
+    "size_bytes": 3076,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\newrepnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/c7831a037a95__newrepnet_exact_random_review.zip",
+    "zip_name": "newrepnet_exact_random_review.zip",
+    "sha256": "c7831a037a951be001a54ed91e2a2522e2f14a7b3360f55247c30855e9909638",
+    "size_bytes": 2952,
+    "usage_note": "RepNet 有效精确循环随机基线（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\offline_metrics_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/aaf45295edb7__offline_metrics_review.zip",
+    "zip_name": "offline_metrics_review.zip",
+    "sha256": "aaf45295edb7d2659896579d2bd3aec2ab02e1097dd060089095e9c72580df3a",
+    "size_bytes": 4376707,
+    "usage_note": "fix_offline_metrics_20261229.py 输出汇总；该脚本 line-600 的 C/D 指标有已知 bug，C/D 严禁引用（其余经交叉核对字段除外）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\pdnet_exact_random_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/75acf6ca4722__pdnet_exact_random_review.zip",
+    "zip_name": "pdnet_exact_random_review.zip",
+    "sha256": "75acf6ca4722736a158c8d2321a54538a60decde5a806cbf4f2a03b63d379da5",
+    "size_bytes": 5525,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\pdnet_summary_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/fe58b138974a__pdnet_summary_review.zip",
+    "zip_name": "pdnet_summary_review.zip",
+    "sha256": "fe58b138974af222a36597ddbb2f2404fab3d7b68b05e1fd83b28d91958ef473",
+    "size_bytes": 15330,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\random_baseline_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/f3a346d88399__random_baseline_review.zip",
+    "zip_name": "random_baseline_review.zip",
+    "sha256": "f3a346d883996c168fbf74fdcb30ebff242ee9f82b1d112f7c045c8988d0ad74",
+    "size_bytes": 9365,
+    "usage_note": "含 legacy Poisson / random_baseline 基线汇总，不作为正式随机显著性证据（部分 C/D 或泊松口径已在正文排除）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\random_legacy_full_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/30c130145901__random_baseline_review.zip",
+    "zip_name": "random_legacy_full_review.zip",
+    "sha256": "30c130145901bedd3b307f18f137d49fd4b93efec621654a7124110702985e36",
+    "size_bytes": 18900,
+    "usage_note": "旧版 legacy 随机基线汇总，非正式循环平移双尺度基线"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\random_repnet_r1_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/f3a346d88399__random_baseline_review.zip",
+    "zip_name": "random_repnet_r1_review.zip",
+    "sha256": "f3a346d883996c168fbf74fdcb30ebff242ee9f82b1d112f7c045c8988d0ad74",
+    "size_bytes": 9365,
+    "usage_note": "RepNet random_baseline_v4 旧随机运行（EXACT_MATCH=False，n_targets=98/obs=35 异常），作废数据严禁引用"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\repnet_formal_infer_bundle.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/e55779a61a61__repnet_formal_infer_bundle.zip",
+    "zip_name": "repnet_formal_infer_bundle.zip",
+    "sha256": "e55779a61a61a2fafd9a96907605a416bbbfca9499b9fd2016c150ac1c55aaef",
+    "size_bytes": 1248,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\repnet_loso_summary_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/621fff319dd4__repnet_loso_summary_review.zip",
+    "zip_name": "repnet_loso_summary_review.zip",
+    "sha256": "621fff319dd42e3248804e4daf2617f818245e7a45be0e87b53497afbaf7c524",
+    "size_bytes": 177485,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\batch3_repnet_done_v4\\review_zips\\timeline_audit_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/387c7d53b26a__timeline_audit_review.zip",
+    "zip_name": "timeline_audit_review.zip",
+    "sha256": "387c7d53b26a18e2835ca4051d4debb465180de6e51bbcd8dc3169a7485817d4",
+    "size_bytes": 17609,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\best2_het_v2_20261231\\hetero_best2_rep005_pdoof4_v2_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/69029e6945e1__hetero_best2_rep005_pdoof4_v2_review.zip",
+    "zip_name": "hetero_best2_rep005_pdoof4_v2_review.zip",
+    "sha256": "69029e6945e1d2d8489e9e4b95e2bd0021f8b4bc5560a2c5025cefa1410c68cf",
+    "size_bytes": 108012,
+    "usage_note": "异构最佳组合 v2 结果（已核验，事后组合）"
+  },
+  {
+    "original_source_path": "server_returns\\c2_lowthr_20261230\\c2_lowthr_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/dcd0107a4114__c2_lowthr_review.zip",
+    "zip_name": "c2_lowthr_review.zip",
+    "sha256": "dcd0107a411422cd6537786324aeb4f89e0cedde10e49d234539fa49edaf3e7d",
+    "size_bytes": 7644,
+    "usage_note": "RepNet C2 低阈值扫描结果（已核验，事后敏感性）"
+  },
+  {
+    "original_source_path": "server_returns\\det_oof2b_20261230\\pdnet_det_oof2b_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/326eb9ce458e__pdnet_det_oof2b_review.zip",
+    "zip_name": "pdnet_det_oof2b_review.zip",
+    "sha256": "326eb9ce458ec1c481786d04e458da24e26c504d81bb870dbe664b6ec7f09921",
+    "size_bytes": 61470,
+    "usage_note": "Detector OOF2b 结果（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\det_pathA_20261230\\pdnet_det_pathA_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/76287863f54f__pdnet_det_pathA_review.zip",
+    "zip_name": "pdnet_det_pathA_review.zip",
+    "sha256": "76287863f54fffdb2b8de17263593ea56b1867738f82227ef4f77bf950a3870b",
+    "size_bytes": 30123,
+    "usage_note": "Path A 45 组严格起点与漏报分解结果（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\hetero_c2_20261230\\hetero_c2_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/da6a42d4a38d__hetero_c2_review.zip",
+    "zip_name": "hetero_c2_review.zip",
+    "sha256": "da6a42d4a38d7860dacd749228b7d5857d227af740b6a713f3da0122b16fa0c3",
+    "size_bytes": 44821,
+    "usage_note": "异构 C2 口径结果（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\hetero_clean_20261230\\hetero_clean_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/d6d0f7439384__hetero_clean_review.zip",
+    "zip_name": "hetero_clean_review.zip",
+    "sha256": "d6d0f74393847e8a3c33cb1e7d2e0cee9509c96a79b0826bd2be4177d293b2cf",
+    "size_bytes": 65739,
+    "usage_note": "异构严格配对 point 口径结果（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\hetero_stage1_thr_scan_20261230\\hetero_stage1_thr_scan_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/d272060dbf6f__hetero_stage1_thr_scan_review.zip",
+    "zip_name": "hetero_stage1_thr_scan_review.zip",
+    "sha256": "d272060dbf6f4985243ede24a7a7a272b991d6d1dd6ce351f16984a0734580fb",
+    "size_bytes": 36096,
+    "usage_note": "异构第一级阈值扫描结果（已核验，事后扫描）"
+  },
+  {
+    "original_source_path": "server_returns\\offline_gap_mmcd_pair_20270101_p23_v2_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/fc9cfd520d0b__offline_gap_mmcd_pair_20270101_p23_v2_review.zip",
+    "zip_name": "offline_gap_mmcd_pair_20270101_p23_v2_review.zip",
+    "sha256": "fc9cfd520d0bbb42139315689ca02c478ad620edd3baf68b571a189af53ac21f",
+    "size_bytes": 37245,
+    "usage_note": "Part 2 MMCD 消融与 Part 3 配对差值检验正式结果（_v2，B=5000，已核验并写入最终报告）"
+  },
+  {
+    "original_source_path": "server_returns\\p1_v5_download_20270101\\offline_gap_mmcd_pair_20270101_p1_v5_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/4e39be66f52b__offline_gap_mmcd_pair_20270101_p1_v5_review.zip",
+    "zip_name": "offline_gap_mmcd_pair_20270101_p1_v5_review.zip",
+    "sha256": "4e39be66f52b7e70e02e0f686958e0c0a9827e0e10800c4594a9dbb801274c9a",
+    "size_bytes": 59603,
+    "usage_note": "Pass-4 前 Part 1/1b 正式离线重算结果（_v5，B=5000，已逐项核验并写入最终报告）"
+  },
+  {
+    "original_source_path": "server_returns\\pdnet_det_overlap_4emit_v2_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/c58af203ce89__pdnet_det_overlap_4emit_v2_review.zip",
+    "zip_name": "pdnet_det_overlap_4emit_v2_review.zip",
+    "sha256": "c58af203ce89e39cd4a2afca779c43aa8ae3a0e9e91c69dec0dc90d9bfab69d6",
+    "size_bytes": 86132,
+    "usage_note": "PD Detector overlap 判据 45 组与 OOF、4 发射器结果（v2 已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\postproc_old_vs_new_v2_20261230\\repnet_old_new_postproc_v2_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/19c0bb24fa4d__repnet_old_new_postproc_v2_review.zip",
+    "zip_name": "repnet_old_new_postproc_v2_review.zip",
+    "sha256": "19c0bb24fa4d4c8c59aefb9922d99d82329f2111cbbb12e94d366151d9984e46",
+    "size_bytes": 41475,
+    "usage_note": "新旧后处理 4 发射器 v2 结果（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\rescore_conv_20261230\\repnet_v4_rescore_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/9c610ff8cdaf__repnet_v4_rescore_review.zip",
+    "zip_name": "repnet_v4_rescore_review.zip",
+    "sha256": "9c610ff8cdafc7435faad3d7b8b9ea1894dcd5ffbaee70f2b70955b34c02e12e",
+    "size_bytes": 56179,
+    "usage_note": "RepNet 自洽五口径与随机检验结果（已核验）"
+  },
+  {
+    "original_source_path": "server_returns\\schemeA_circular_random_v5_20261231\\schemeA_circular_random_v5_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/dfca9c9be7dd__schemeA_circular_random_v5_review.zip",
+    "zip_name": "schemeA_circular_random_v5_review.zip",
+    "sha256": "dfca9c9be7ddd5cf0c57e13d3e48fd6e097baf80b5d3ca311b2a5bd4e99c6f46",
+    "size_bytes": 23933,
+    "usage_note": "方案 A 正式循环时间平移随机检验 v5（已核验并用于表 3-15 等）"
+  },
+  {
+    "original_source_path": "server_returns\\timeline_audit_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/387c7d53b26a__timeline_audit_review.zip",
+    "zip_name": "timeline_audit_review.zip",
+    "sha256": "387c7d53b26a18e2835ca4051d4debb465180de6e51bbcd8dc3169a7485817d4",
+    "size_bytes": 17609,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  },
+  {
+    "original_source_path": "server_returns\\twostage_four_emitters_20261230\\twostage_four_emitters_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/dc1001715ba0__twostage_four_emitters_review.zip",
+    "zip_name": "twostage_four_emitters_review.zip",
+    "sha256": "dc1001715ba0741414878dc0bb51708bb0cd82f0befe2e73d3dd73246d13165f",
+    "size_bytes": 19618,
+    "usage_note": "原生与异构 4 发射器结果（已核验；读 CSV gate_setting）"
+  },
+  {
+    "original_source_path": "server_returns\\width_ablation_v2_20261230\\width_ablation_4emit_v2_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/c6ca79a85f39__width_ablation_4emit_v2_review.zip",
+    "zip_name": "width_ablation_4emit_v2_review.zip",
+    "sha256": "c6ca79a85f394a1d3445d7b132ad7eddf2e7596d102b30b362e8ab279cea10ea",
+    "size_bytes": 74563,
+    "usage_note": "三宽度重训后 4 发射器与 C2 参照结果 v2（已核验）"
+  },
+  {
+    "original_source_path": "exact_random_batch1_local\\exact_random_local_review.zip",
+    "packaged_dedup_path": "data/review_zips_dedup/fa27e8d5a355__exact_random_local_review.zip",
+    "zip_name": "exact_random_local_review.zip",
+    "sha256": "fa27e8d5a3553f7ff6553bead1470169cf1f4b5a03cb5a026ce1ec5b6d1e3f2b",
+    "size_bytes": 7926,
+    "usage_note": "服务器 review 原始归档（溯源保存；引用前请对照正文与 DATA_README_AND_VALIDITY.md 的口径说明）"
+  }
+]

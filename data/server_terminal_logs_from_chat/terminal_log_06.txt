@@ -1,0 +1,243 @@
+(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy
+source ~/seizure-env/bin/activate
+ulimit -n 65536
+
+CUDA_VISIBLE_DEVICES=2 python pdnet_full.py \
+  --patients chb01 \
+  --alpha 0.9 \
+  --pred-threshold 0.5 \
+  --out ~/simulation/epilepsy_repro_full/pdnet_chb01_alpha09_full \
+  --workers 2 \
+  --gpu 0
+device=cuda:0 torch=2.5.1+cu121
+chb01: files=42 seizures=7/7 windows=72993 inter=22.57h
+TOTAL patients=1 seizures=7/7
+[chb01_sz00] train=65773 pos=748 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz00] epoch 01/30 loss=0.5219 5.7s
+[chb01_sz00] epoch 02/30 loss=0.3322 5.2s
+[chb01_sz00] epoch 03/30 loss=0.3392 5.2s
+[chb01_sz00] epoch 04/30 loss=0.3122 5.2s
+[chb01_sz00] epoch 05/30 loss=0.3305 5.2s
+[chb01_sz00] epoch 06/30 loss=0.3186 5.3s
+[chb01_sz00] epoch 07/30 loss=0.2935 5.3s
+[chb01_sz00] epoch 08/30 loss=0.3004 5.3s
+[chb01_sz00] epoch 09/30 loss=0.3165 5.2s
+[chb01_sz00] epoch 10/30 loss=0.2965 5.2s
+[chb01_sz00] epoch 11/30 loss=0.2922 5.2s
+[chb01_sz00] epoch 12/30 loss=0.2914 5.3s
+[chb01_sz00] epoch 13/30 loss=0.2877 5.2s
+[chb01_sz00] epoch 14/30 loss=0.3124 5.3s
+[chb01_sz00] epoch 15/30 loss=0.2832 5.4s
+[chb01_sz00] epoch 16/30 loss=0.2902 5.4s
+[chb01_sz00] epoch 17/30 loss=0.2837 5.2s
+[chb01_sz00] epoch 18/30 loss=0.2884 5.3s
+[chb01_sz00] epoch 19/30 loss=0.3030 5.2s
+[chb01_sz00] epoch 20/30 loss=0.3043 5.2s
+[chb01_sz00] epoch 21/30 loss=0.2923 5.4s
+[chb01_sz00] epoch 22/30 loss=0.2856 5.3s
+[chb01_sz00] epoch 23/30 loss=0.2824 5.4s
+[chb01_sz00] epoch 24/30 loss=0.3052 5.4s
+[chb01_sz00] epoch 25/30 loss=0.2859 5.2s
+[chb01_sz00] epoch 26/30 loss=0.2927 5.2s
+[chb01_sz00] epoch 27/30 loss=0.2771 5.2s
+[chb01_sz00] epoch 28/30 loss=0.2872 5.2s
+[chb01_sz00] epoch 29/30 loss=0.2783 5.2s
+[chb01_sz00] epoch 30/30 loss=0.2769 5.3s
+[chb01_sz00] pred=True AUC=0.9994 FAR=0.0000 lead=3264.0s SOP=3264.3s det=True lat=2.0s
+[chb01_sz01] train=65779 pos=748 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz01] epoch 01/30 loss=0.4835 5.3s
+[chb01_sz01] epoch 02/30 loss=0.3480 5.3s
+[chb01_sz01] epoch 03/30 loss=0.3217 5.2s
+[chb01_sz01] epoch 04/30 loss=0.3182 5.2s
+[chb01_sz01] epoch 05/30 loss=0.3199 5.2s
+[chb01_sz01] epoch 06/30 loss=0.2965 5.2s
+[chb01_sz01] epoch 07/30 loss=0.2984 5.2s
+[chb01_sz01] epoch 08/30 loss=0.2981 5.2s
+[chb01_sz01] epoch 09/30 loss=0.3065 5.2s
+[chb01_sz01] epoch 10/30 loss=0.3015 5.2s
+[chb01_sz01] epoch 11/30 loss=0.2867 5.3s
+[chb01_sz01] epoch 12/30 loss=0.2889 5.2s
+[chb01_sz01] epoch 13/30 loss=0.2970 5.3s
+[chb01_sz01] epoch 14/30 loss=0.2881 5.4s
+[chb01_sz01] epoch 15/30 loss=0.2789 5.2s
+[chb01_sz01] epoch 16/30 loss=0.2923 5.2s
+[chb01_sz01] epoch 17/30 loss=0.2858 5.4s
+[chb01_sz01] epoch 18/30 loss=0.2862 5.3s
+[chb01_sz01] epoch 19/30 loss=0.2757 5.3s
+[chb01_sz01] epoch 20/30 loss=0.2838 5.3s
+[chb01_sz01] epoch 21/30 loss=0.2921 5.2s
+[chb01_sz01] epoch 22/30 loss=0.2914 5.2s
+[chb01_sz01] epoch 23/30 loss=0.2799 5.2s
+[chb01_sz01] epoch 24/30 loss=0.2856 5.2s
+[chb01_sz01] epoch 25/30 loss=0.2742 5.3s
+[chb01_sz01] epoch 26/30 loss=0.3000 5.4s
+[chb01_sz01] epoch 27/30 loss=0.2880 5.4s
+[chb01_sz01] epoch 28/30 loss=0.2950 5.4s
+[chb01_sz01] epoch 29/30 loss=0.2888 5.4s
+[chb01_sz01] epoch 30/30 loss=0.2860 5.2s
+[chb01_sz01] pred=True AUC=0.9995 FAR=0.0000 lead=3281.0s SOP=3282.2s det=True lat=3.0s
+[chb01_sz02] train=65773 pos=748 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz02] epoch 01/30 loss=0.4837 5.3s
+[chb01_sz02] epoch 02/30 loss=0.3439 5.4s
+[chb01_sz02] epoch 03/30 loss=0.3301 5.3s
+[chb01_sz02] epoch 04/30 loss=0.3421 5.2s
+[chb01_sz02] epoch 05/30 loss=0.3124 5.3s
+[chb01_sz02] epoch 06/30 loss=0.2992 5.2s
+[chb01_sz02] epoch 07/30 loss=0.2918 5.4s
+[chb01_sz02] epoch 08/30 loss=0.2986 5.2s
+[chb01_sz02] epoch 09/30 loss=0.3074 5.2s
+[chb01_sz02] epoch 10/30 loss=0.3113 5.3s
+[chb01_sz02] epoch 11/30 loss=0.3032 5.2s
+[chb01_sz02] epoch 12/30 loss=0.2975 5.3s
+[chb01_sz02] epoch 13/30 loss=0.2881 5.2s
+[chb01_sz02] epoch 14/30 loss=0.2829 5.2s
+[chb01_sz02] epoch 15/30 loss=0.2777 5.2s
+[chb01_sz02] epoch 16/30 loss=0.2932 5.2s
+[chb01_sz02] epoch 17/30 loss=0.2762 5.2s
+[chb01_sz02] epoch 18/30 loss=0.2823 5.2s
+[chb01_sz02] epoch 19/30 loss=0.2856 5.2s
+[chb01_sz02] epoch 20/30 loss=0.2899 5.2s
+[chb01_sz02] epoch 21/30 loss=0.2785 5.2s
+[chb01_sz02] epoch 22/30 loss=0.2837 5.2s
+[chb01_sz02] epoch 23/30 loss=0.2746 5.2s
+[chb01_sz02] epoch 24/30 loss=0.2746 5.2s
+[chb01_sz02] epoch 25/30 loss=0.2813 5.2s
+[chb01_sz02] epoch 26/30 loss=0.2777 5.2s
+[chb01_sz02] epoch 27/30 loss=0.2928 5.2s
+[chb01_sz02] epoch 28/30 loss=0.2766 5.2s
+[chb01_sz02] epoch 29/30 loss=0.2834 5.2s
+[chb01_sz02] epoch 30/30 loss=0.2789 5.3s
+[chb01_sz02] pred=True AUC=0.9989 FAR=0.0000 lead=2878.0s SOP=2878.0s det=True lat=2.0s
+[chb01_sz03] train=65767 pos=748 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz03] epoch 01/30 loss=0.4673 5.2s
+[chb01_sz03] epoch 02/30 loss=0.3476 5.2s
+[chb01_sz03] epoch 03/30 loss=0.3432 5.2s
+[chb01_sz03] epoch 04/30 loss=0.3020 5.2s
+[chb01_sz03] epoch 05/30 loss=0.3060 5.2s
+[chb01_sz03] epoch 06/30 loss=0.3041 5.2s
+[chb01_sz03] epoch 07/30 loss=0.3094 5.3s
+[chb01_sz03] epoch 08/30 loss=0.3012 5.2s
+[chb01_sz03] epoch 09/30 loss=0.3081 5.2s
+[chb01_sz03] epoch 10/30 loss=0.2903 5.2s
+[chb01_sz03] epoch 11/30 loss=0.2934 5.2s
+[chb01_sz03] epoch 12/30 loss=0.2980 5.2s
+[chb01_sz03] epoch 13/30 loss=0.2969 5.2s
+[chb01_sz03] epoch 14/30 loss=0.2951 5.2s
+[chb01_sz03] epoch 15/30 loss=0.2871 5.2s
+[chb01_sz03] epoch 16/30 loss=0.2884 5.2s
+[chb01_sz03] epoch 17/30 loss=0.2996 5.2s
+[chb01_sz03] epoch 18/30 loss=0.2829 5.2s
+[chb01_sz03] epoch 19/30 loss=0.2781 5.3s
+[chb01_sz03] epoch 20/30 loss=0.2641 5.2s
+[chb01_sz03] epoch 21/30 loss=0.2735 5.2s
+[chb01_sz03] epoch 22/30 loss=0.2655 5.2s
+[chb01_sz03] epoch 23/30 loss=0.2753 5.2s
+[chb01_sz03] epoch 24/30 loss=0.2778 5.2s
+[chb01_sz03] epoch 25/30 loss=0.2607 5.2s
+[chb01_sz03] epoch 26/30 loss=0.2675 5.2s
+[chb01_sz03] epoch 27/30 loss=0.2854 5.3s
+[chb01_sz03] epoch 28/30 loss=0.2647 5.3s
+[chb01_sz03] epoch 29/30 loss=0.2595 5.2s
+[chb01_sz03] epoch 30/30 loss=0.2569 5.2s
+[chb01_sz03] pred=True AUC=0.9927 FAR=0.0000 lead=3487.0s SOP=3487.8s det=True lat=3.0s
+[chb01_sz04] train=65748 pos=897 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz04] epoch 01/30 loss=0.4899 5.2s
+[chb01_sz04] epoch 02/30 loss=0.3794 5.2s
+[chb01_sz04] epoch 03/30 loss=0.3289 5.2s
+[chb01_sz04] epoch 04/30 loss=0.3363 5.2s
+[chb01_sz04] epoch 05/30 loss=0.3215 5.3s
+[chb01_sz04] epoch 06/30 loss=0.3198 5.2s
+[chb01_sz04] epoch 07/30 loss=0.3151 5.2s
+[chb01_sz04] epoch 08/30 loss=0.3034 5.2s
+[chb01_sz04] epoch 09/30 loss=0.3020 5.2s
+[chb01_sz04] epoch 10/30 loss=0.3098 5.2s
+[chb01_sz04] epoch 11/30 loss=0.3046 5.2s
+[chb01_sz04] epoch 12/30 loss=0.3087 5.2s
+[chb01_sz04] epoch 13/30 loss=0.2859 5.2s
+[chb01_sz04] epoch 14/30 loss=0.3019 5.3s
+[chb01_sz04] epoch 15/30 loss=0.3081 5.2s
+[chb01_sz04] epoch 16/30 loss=0.3053 5.2s
+[chb01_sz04] epoch 17/30 loss=0.2944 5.2s
+[chb01_sz04] epoch 18/30 loss=0.2793 5.2s
+[chb01_sz04] epoch 19/30 loss=0.3040 5.2s
+[chb01_sz04] epoch 20/30 loss=0.2903 5.2s
+[chb01_sz04] epoch 21/30 loss=0.3200 5.2s
+[chb01_sz04] epoch 22/30 loss=0.2869 5.2s
+[chb01_sz04] epoch 23/30 loss=0.2920 5.2s
+[chb01_sz04] epoch 24/30 loss=0.2890 5.2s
+[chb01_sz04] epoch 25/30 loss=0.2798 5.4s
+[chb01_sz04] epoch 26/30 loss=0.2815 5.5s
+[chb01_sz04] epoch 27/30 loss=0.2838 5.3s
+[chb01_sz04] epoch 28/30 loss=0.2775 5.2s
+[chb01_sz04] epoch 29/30 loss=0.2798 5.2s
+[chb01_sz04] epoch 30/30 loss=0.2888 5.3s
+[chb01_sz04] pred=True AUC=0.9967 FAR=0.0000 lead=2690.0s SOP=2690.0s det=True lat=2.0s
+[chb01_sz05] train=65747 pos=898 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz05] epoch 01/30 loss=0.4903 5.2s
+[chb01_sz05] epoch 02/30 loss=0.3527 5.3s
+[chb01_sz05] epoch 03/30 loss=0.3351 5.3s
+[chb01_sz05] epoch 04/30 loss=0.3246 5.2s
+[chb01_sz05] epoch 05/30 loss=0.3078 5.3s
+[chb01_sz05] epoch 06/30 loss=0.3029 5.2s
+[chb01_sz05] epoch 07/30 loss=0.3208 5.2s
+[chb01_sz05] epoch 08/30 loss=0.3031 5.2s
+[chb01_sz05] epoch 09/30 loss=0.3239 5.2s
+[chb01_sz05] epoch 10/30 loss=0.3185 5.2s
+[chb01_sz05] epoch 11/30 loss=0.3069 5.3s
+[chb01_sz05] epoch 12/30 loss=0.2936 5.3s
+[chb01_sz05] epoch 13/30 loss=0.2925 5.3s
+[chb01_sz05] epoch 14/30 loss=0.3278 5.2s
+[chb01_sz05] epoch 15/30 loss=0.2858 5.2s
+[chb01_sz05] epoch 16/30 loss=0.2894 5.2s
+[chb01_sz05] epoch 17/30 loss=0.2889 5.2s
+[chb01_sz05] epoch 18/30 loss=0.2875 5.2s
+[chb01_sz05] epoch 19/30 loss=0.2951 5.2s
+[chb01_sz05] epoch 20/30 loss=0.2897 5.2s
+[chb01_sz05] epoch 21/30 loss=0.2879 5.3s
+[chb01_sz05] epoch 22/30 loss=0.2936 5.2s
+[chb01_sz05] epoch 23/30 loss=0.2835 5.2s
+[chb01_sz05] epoch 24/30 loss=0.2878 5.2s
+[chb01_sz05] epoch 25/30 loss=0.2856 5.2s
+[chb01_sz05] epoch 26/30 loss=0.2822 5.2s
+[chb01_sz05] epoch 27/30 loss=0.2846 5.2s
+[chb01_sz05] epoch 28/30 loss=0.2935 5.3s
+[chb01_sz05] epoch 29/30 loss=0.2815 5.3s
+[chb01_sz05] epoch 30/30 loss=0.2802 5.2s
+[chb01_sz05] pred=True AUC=0.9999 FAR=0.1329 lead=3416.0s SOP=3555.3s det=True lat=3.0s
+[chb01_sz06] train=65743 pos=897 neg=40619 alpha=0.9000 thr=0.50 test=72993
+[chb01_sz06] epoch 01/30 loss=0.5019 5.2s
+[chb01_sz06] epoch 02/30 loss=0.3764 5.2s
+[chb01_sz06] epoch 03/30 loss=0.3539 5.2s
+[chb01_sz06] epoch 04/30 loss=0.3442 5.2s
+[chb01_sz06] epoch 05/30 loss=0.3065 5.2s
+[chb01_sz06] epoch 06/30 loss=0.3093 5.2s
+[chb01_sz06] epoch 07/30 loss=0.3104 5.2s
+[chb01_sz06] epoch 08/30 loss=0.3206 5.2s
+[chb01_sz06] epoch 09/30 loss=0.3044 5.2s
+[chb01_sz06] epoch 10/30 loss=0.3134 5.2s
+[chb01_sz06] epoch 11/30 loss=0.2993 5.2s
+[chb01_sz06] epoch 12/30 loss=0.3076 5.3s
+[chb01_sz06] epoch 13/30 loss=0.3181 5.2s
+[chb01_sz06] epoch 14/30 loss=0.3110 5.2s
+[chb01_sz06] epoch 15/30 loss=0.3116 5.3s
+[chb01_sz06] epoch 16/30 loss=0.3196 5.2s
+[chb01_sz06] epoch 17/30 loss=0.2964 5.2s
+[chb01_sz06] epoch 18/30 loss=0.2811 5.2s
+[chb01_sz06] epoch 19/30 loss=0.2913 5.2s
+[chb01_sz06] epoch 20/30 loss=0.2816 5.2s
+[chb01_sz06] epoch 21/30 loss=0.2741 5.2s
+[chb01_sz06] epoch 22/30 loss=0.3018 5.2s
+[chb01_sz06] epoch 23/30 loss=0.3202 5.2s
+[chb01_sz06] epoch 24/30 loss=0.2867 5.2s
+[chb01_sz06] epoch 25/30 loss=0.2862 5.2s
+[chb01_sz06] epoch 26/30 loss=0.2722 5.3s
+[chb01_sz06] epoch 27/30 loss=0.2811 5.2s
+[chb01_sz06] epoch 28/30 loss=0.2895 5.2s
+[chb01_sz06] epoch 29/30 loss=0.2903 5.2s
+[chb01_sz06] epoch 30/30 loss=0.2854 5.2s
+[chb01_sz06] pred=True AUC=0.9997 FAR=0.0000 lead=2020.0s SOP=3118.3s det=True lat=4.0s
+chb01: folds=7  Sn=100.0%  FAR=0.0190/h  AUC=0.9981  detSn=100.0%  lat=2.7s
+
+============ PDNET AGGREGATE ============
+Sn=100.00%  FAR=0.0190/h  AUC=0.9981  detSn=100.00%  lat=2.71s  7/7
+(seizure-env) [xchen@prime-kepler epilepsy]$

@@ -1,0 +1,183 @@
+(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy
+source ~/seizure-env/bin/activate
+
+python two_stage_adaptive.py \
+  --repnet-root ~/simulation/epilepsy_repro_full/repnet_patient_runs \
+  --pdnet-root ~/simulation/epilepsy_repro_full/pdnet_runs \
+  --pred-threshold 0.1 --mode mmcd --k 8 --n 10 \
+  --gating fixed --gate-sec 3900 \
+  --out ~/simulation/epilepsy_repro_full/two_stage_fixed_adaptive.json
+common patients=17: chb01,chb02,chb03,chb05,chb08,chb09,chb10,chb11,chb14,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23
+gating=fixed gate=3900.0 conf_thr=0.3 unc_weight=2.0
+chb01 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=268/268 det_frac=0.509 FA=0->0
+chb02 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=42/42 det_frac=0.225 FA=0->0
+chb03 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=175/175 det_frac=0.355 FA=0->0
+chb05 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=212/212 det_frac=0.603 FA=0->0
+chb08 folds= 5 S1= 80.00% S2=100.00% Two= 80.00% trigger=188/188 det_frac=0.992 FA=1->1
+chb09 folds= 4 S1= 50.00% S2=100.00% Two= 50.00% trigger=74/74 det_frac=0.159 FA=0->0
+chb10 folds= 7 S1= 71.43% S2=100.00% Two= 71.43% trigger=309/309 det_frac=0.479 FA=0->0
+chb11 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/26 det_frac=0.136 FA=0->0
+chb14 folds= 7 S1= 85.71% S2=100.00% Two= 85.71% trigger=240/240 det_frac=0.786 FA=0->0
+chb16 folds= 6 S1= 83.33% S2=100.00% Two= 83.33% trigger=144/144 det_frac=0.662 FA=0->0
+chb17 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=61/61 det_frac=0.588 FA=0->0
+chb18 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=108/108 det_frac=0.258 FA=0->0
+chb19 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=27/27 det_frac=0.146 FA=0->0
+chb20 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=114/114 det_frac=0.378 FA=0->0
+chb21 folds= 4 S1=100.00% S2= 75.00% Two= 75.00% trigger=78/78 det_frac=0.321 FA=1->1
+chb22 folds= 3 S1= 66.67% S2=100.00% Two= 66.67% trigger=106/106 det_frac=0.601 FA=2->0
+chb23 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=100/100 det_frac=0.399 FA=0->0
+
+============ ADAPTIVE TWO-STAGE SUMMARY ============
+patients=17 folds=84 gating=fixed
+Stage1 RepNet Sn=90.48%  FA=4
+Stage2 PDNet Sn=96.43%  lat=4.28s
+Two-stage Sn=86.90%  FA 4->2 (suppressed 2)  lat=4.29s
+Triggered=2272/2272 (100.00%)  detector_fraction=43.39%
+saved: /home/xchen/simulation/epilepsy_repro_full/two_stage_fixed_adaptive.json
+(seizure-env) [xchen@prime-kepler epilepsy]$ for c in 0.0 0.05 0.1 0.15 0.2; do
+  python two_stage_adaptive.py \
+    --repnet-root ~/simulation/epilepsy_repro_full/repnet_patient_runs \
+    --pdnet-root ~/simulation/epilepsy_repro_full/pdnet_runs \
+    --pred-threshold 0.1 --mode mmcd --k 8 --n 10 \
+    --gating confidence \
+    --confidence-threshold $c \
+    --unc-weight 1.0 \
+    --gate-min 600 --gate-max 3900 \
+    --out ~/simulation/epilepsy_repro_full/two_stage_confidence_v2_c${c}.json
+done
+common patients=17: chb01,chb02,chb03,chb05,chb08,chb09,chb10,chb11,chb14,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23
+gating=confidence gate=(600.0, 3900.0) conf_thr=0.0 unc_weight=1.0
+chb01 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=268/268 det_frac=0.496 FA=0->0
+chb02 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=42/42 det_frac=0.218 FA=0->0
+chb03 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=175/175 det_frac=0.341 FA=0->0
+chb05 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=212/212 det_frac=0.584 FA=0->0
+chb08 folds= 5 S1= 80.00% S2=100.00% Two= 80.00% trigger=188/188 det_frac=0.980 FA=1->1
+chb09 folds= 4 S1= 50.00% S2=100.00% Two= 50.00% trigger=74/74 det_frac=0.158 FA=0->0
+chb10 folds= 7 S1= 71.43% S2=100.00% Two= 71.43% trigger=309/309 det_frac=0.472 FA=0->0
+chb11 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/26 det_frac=0.123 FA=0->0
+chb14 folds= 7 S1= 85.71% S2=100.00% Two= 85.71% trigger=240/240 det_frac=0.755 FA=0->0
+chb16 folds= 6 S1= 83.33% S2=100.00% Two= 83.33% trigger=144/144 det_frac=0.647 FA=0->0
+chb17 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=61/61 det_frac=0.527 FA=0->0
+chb18 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=108/108 det_frac=0.256 FA=0->0
+chb19 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=27/27 det_frac=0.146 FA=0->0
+chb20 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=114/114 det_frac=0.349 FA=0->0
+chb21 folds= 4 S1=100.00% S2= 75.00% Two= 75.00% trigger=78/78 det_frac=0.310 FA=1->1
+chb22 folds= 3 S1= 66.67% S2=100.00% Two= 66.67% trigger=106/106 det_frac=0.595 FA=2->0
+chb23 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=100/100 det_frac=0.399 FA=0->0
+
+============ ADAPTIVE TWO-STAGE SUMMARY ============
+patients=17 folds=84 gating=confidence
+Stage1 RepNet Sn=90.48%  FA=4
+Stage2 PDNet Sn=96.43%  lat=4.28s
+Two-stage Sn=86.90%  FA 4->2 (suppressed 2)  lat=4.29s
+Triggered=2272/2272 (100.00%)  detector_fraction=42.15%
+saved: /home/xchen/simulation/epilepsy_repro_full/two_stage_confidence_v2_c0.0.json
+common patients=17: chb01,chb02,chb03,chb05,chb08,chb09,chb10,chb11,chb14,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23
+gating=confidence gate=(600.0, 3900.0) conf_thr=0.05 unc_weight=1.0
+chb01 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=265/268 det_frac=0.492 FA=0->0
+chb02 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=41/42 det_frac=0.218 FA=0->0
+chb03 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=171/175 det_frac=0.335 FA=0->0
+chb05 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=210/212 det_frac=0.582 FA=0->0
+chb08 folds= 5 S1= 80.00% S2=100.00% Two= 80.00% trigger=186/188 det_frac=0.976 FA=1->1
+chb09 folds= 4 S1= 50.00% S2=100.00% Two= 50.00% trigger=72/74 det_frac=0.158 FA=0->0
+chb10 folds= 7 S1= 71.43% S2=100.00% Two= 71.43% trigger=304/309 det_frac=0.470 FA=0->0
+chb11 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/26 det_frac=0.123 FA=0->0
+chb14 folds= 7 S1= 85.71% S2=100.00% Two= 85.71% trigger=238/240 det_frac=0.754 FA=0->0
+chb16 folds= 6 S1= 83.33% S2=100.00% Two= 83.33% trigger=143/144 det_frac=0.646 FA=0->0
+chb17 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=61/61 det_frac=0.527 FA=0->0
+chb18 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=107/108 det_frac=0.256 FA=0->0
+chb19 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/27 det_frac=0.146 FA=0->0
+chb20 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=114/114 det_frac=0.349 FA=0->0
+chb21 folds= 4 S1=100.00% S2= 75.00% Two= 75.00% trigger=76/78 det_frac=0.307 FA=1->1
+chb22 folds= 3 S1= 66.67% S2=100.00% Two= 66.67% trigger=106/106 det_frac=0.595 FA=2->0
+chb23 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=95/100 det_frac=0.368 FA=0->0
+
+============ ADAPTIVE TWO-STAGE SUMMARY ============
+patients=17 folds=84 gating=confidence
+Stage1 RepNet Sn=90.48%  FA=4
+Stage2 PDNet Sn=96.43%  lat=4.28s
+Two-stage Sn=86.90%  FA 4->2 (suppressed 2)  lat=4.29s
+Triggered=2241/2272 (98.64%)  detector_fraction=41.85%
+saved: /home/xchen/simulation/epilepsy_repro_full/two_stage_confidence_v2_c0.05.json
+common patients=17: chb01,chb02,chb03,chb05,chb08,chb09,chb10,chb11,chb14,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23
+gating=confidence gate=(600.0, 3900.0) conf_thr=0.1 unc_weight=1.0
+chb01 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=264/268 det_frac=0.491 FA=0->0
+chb02 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=41/42 det_frac=0.218 FA=0->0
+chb03 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=170/175 det_frac=0.334 FA=0->0
+chb05 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=210/212 det_frac=0.582 FA=0->0
+chb08 folds= 5 S1= 80.00% S2=100.00% Two= 80.00% trigger=183/188 det_frac=0.971 FA=1->1
+chb09 folds= 4 S1= 50.00% S2=100.00% Two= 50.00% trigger=71/74 det_frac=0.156 FA=0->0
+chb10 folds= 7 S1= 71.43% S2=100.00% Two= 71.43% trigger=303/309 det_frac=0.469 FA=0->0
+chb11 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/26 det_frac=0.123 FA=0->0
+chb14 folds= 7 S1= 85.71% S2=100.00% Two= 85.71% trigger=226/240 det_frac=0.730 FA=0->0
+chb16 folds= 6 S1= 83.33% S2=100.00% Two= 83.33% trigger=141/144 det_frac=0.643 FA=0->0
+chb17 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=61/61 det_frac=0.527 FA=0->0
+chb18 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=106/108 det_frac=0.256 FA=0->0
+chb19 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/27 det_frac=0.146 FA=0->0
+chb20 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=114/114 det_frac=0.349 FA=0->0
+chb21 folds= 4 S1=100.00% S2= 75.00% Two= 75.00% trigger=76/78 det_frac=0.307 FA=1->1
+chb22 folds= 3 S1= 66.67% S2=100.00% Two= 66.67% trigger=105/106 det_frac=0.594 FA=2->0
+chb23 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=95/100 det_frac=0.368 FA=0->0
+
+============ ADAPTIVE TWO-STAGE SUMMARY ============
+patients=17 folds=84 gating=confidence
+Stage1 RepNet Sn=90.48%  FA=4
+Stage2 PDNet Sn=96.43%  lat=4.28s
+Two-stage Sn=86.90%  FA 4->2 (suppressed 2)  lat=4.29s
+Triggered=2218/2272 (97.62%)  detector_fraction=41.61%
+saved: /home/xchen/simulation/epilepsy_repro_full/two_stage_confidence_v2_c0.1.json
+common patients=17: chb01,chb02,chb03,chb05,chb08,chb09,chb10,chb11,chb14,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23
+gating=confidence gate=(600.0, 3900.0) conf_thr=0.15 unc_weight=1.0
+chb01 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=260/268 det_frac=0.485 FA=0->0
+chb02 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=39/42 det_frac=0.212 FA=0->0
+chb03 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=166/175 det_frac=0.325 FA=0->0
+chb05 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=202/212 det_frac=0.562 FA=0->0
+chb08 folds= 5 S1= 80.00% S2=100.00% Two= 80.00% trigger=164/188 det_frac=0.904 FA=1->1
+chb09 folds= 4 S1= 50.00% S2=100.00% Two= 50.00% trigger=69/74 det_frac=0.154 FA=0->0
+chb10 folds= 7 S1= 71.43% S2=100.00% Two= 71.43% trigger=289/309 det_frac=0.451 FA=0->0
+chb11 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=25/26 det_frac=0.118 FA=0->0
+chb14 folds= 7 S1= 85.71% S2=100.00% Two= 85.71% trigger=204/240 det_frac=0.659 FA=0->0
+chb16 folds= 6 S1= 83.33% S2=100.00% Two= 83.33% trigger=136/144 det_frac=0.627 FA=0->0
+chb17 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=60/61 det_frac=0.520 FA=0->0
+chb18 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=104/108 det_frac=0.253 FA=0->0
+chb19 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=26/27 det_frac=0.146 FA=0->0
+chb20 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=114/114 det_frac=0.349 FA=0->0
+chb21 folds= 4 S1=100.00% S2= 75.00% Two= 75.00% trigger=76/78 det_frac=0.307 FA=1->1
+chb22 folds= 3 S1= 66.67% S2=100.00% Two= 66.67% trigger=98/106 det_frac=0.570 FA=2->0
+chb23 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=95/100 det_frac=0.368 FA=0->0
+
+============ ADAPTIVE TWO-STAGE SUMMARY ============
+patients=17 folds=84 gating=confidence
+Stage1 RepNet Sn=90.48%  FA=4
+Stage2 PDNet Sn=96.43%  lat=4.28s
+Two-stage Sn=86.90%  FA 4->2 (suppressed 2)  lat=4.29s
+Triggered=2127/2272 (93.62%)  detector_fraction=40.18%
+saved: /home/xchen/simulation/epilepsy_repro_full/two_stage_confidence_v2_c0.15.json
+common patients=17: chb01,chb02,chb03,chb05,chb08,chb09,chb10,chb11,chb14,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23
+gating=confidence gate=(600.0, 3900.0) conf_thr=0.2 unc_weight=1.0
+chb01 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=255/268 det_frac=0.475 FA=0->0
+chb02 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=37/42 det_frac=0.205 FA=0->0
+chb03 folds= 7 S1=100.00% S2=100.00% Two=100.00% trigger=163/175 det_frac=0.320 FA=0->0
+chb05 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=201/212 det_frac=0.561 FA=0->0
+chb08 folds= 5 S1= 80.00% S2=100.00% Two= 80.00% trigger=152/188 det_frac=0.851 FA=1->0
+chb09 folds= 4 S1= 50.00% S2=100.00% Two= 50.00% trigger=65/74 det_frac=0.146 FA=0->0
+chb10 folds= 7 S1= 71.43% S2=100.00% Two= 71.43% trigger=283/309 det_frac=0.446 FA=0->0
+chb11 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=23/26 det_frac=0.108 FA=0->0
+chb14 folds= 7 S1= 85.71% S2=100.00% Two= 71.43% trigger=182/240 det_frac=0.596 FA=0->0
+chb16 folds= 6 S1= 83.33% S2=100.00% Two= 83.33% trigger=130/144 det_frac=0.604 FA=0->0
+chb17 folds= 3 S1=100.00% S2=100.00% Two=100.00% trigger=60/61 det_frac=0.520 FA=0->0
+chb18 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=103/108 det_frac=0.251 FA=0->0
+chb19 folds= 3 S1=100.00% S2= 66.67% Two= 66.67% trigger=25/27 det_frac=0.137 FA=0->0
+chb20 folds= 6 S1=100.00% S2=100.00% Two=100.00% trigger=114/114 det_frac=0.349 FA=0->0
+chb21 folds= 4 S1=100.00% S2= 75.00% Two= 75.00% trigger=76/78 det_frac=0.307 FA=1->1
+chb22 folds= 3 S1= 66.67% S2=100.00% Two= 33.33% trigger=90/106 det_frac=0.541 FA=2->0
+chb23 folds= 5 S1=100.00% S2=100.00% Two=100.00% trigger=95/100 det_frac=0.368 FA=0->0
+
+============ ADAPTIVE TWO-STAGE SUMMARY ============
+patients=17 folds=84 gating=confidence
+Stage1 RepNet Sn=90.48%  FA=4
+Stage2 PDNet Sn=96.43%  lat=4.28s
+Two-stage Sn=84.52%  FA 4->1 (suppressed 3)  lat=4.31s
+Triggered=2054/2272 (90.40%)  detector_fraction=39.02%
+saved: /home/xchen/simulation/epilepsy_repro_full/two_stage_confidence_v2_c0.2.json
+(seizure-env) [xchen@prime-kepler epilepsy]$

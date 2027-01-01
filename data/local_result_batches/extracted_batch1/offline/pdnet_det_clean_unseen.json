@@ -1,0 +1,2449 @@
+{
+  "tag": "pdnet_det_clean_unseen",
+  "segments": [
+    {
+      "patient": "chb01",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k006",
+      "task_type": "detection",
+      "L": 7662.0,
+      "target_intervals_rel": [
+        [
+          7200.0,
+          7301.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7200.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7301.0,
+          7662.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "k006",
+      "task_type": "detection",
+      "L": 6838.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          6838.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14410.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7210.0,
+          14410.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14410.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7210.0,
+          14410.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14410.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7210.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7210.0,
+          14410.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [
+        [
+          258.0,
+          305.0
+        ]
+      ],
+      "target_onsets_rel": [
+        258.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [
+        [
+          4468.0,
+          4532.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4468.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "k006",
+      "task_type": "detection",
+      "L": 14454.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7254.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          258.0
+        ],
+        [
+          305.0,
+          4468.0
+        ],
+        [
+          4532.0,
+          7201.0
+        ],
+        [
+          7254.0,
+          14454.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 3418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 11098.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1679.0
+        ],
+        [
+          1781.0,
+          3782.0
+        ],
+        [
+          3898.0,
+          11098.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 3418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 11098.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1679.0
+        ],
+        [
+          1781.0,
+          3782.0
+        ],
+        [
+          3898.0,
+          11098.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 3418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 11098.0,
+      "target_intervals_rel": [
+        [
+          1679.0,
+          1781.0
+        ]
+      ],
+      "target_onsets_rel": [
+        1679.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1679.0
+        ],
+        [
+          1781.0,
+          3782.0
+        ],
+        [
+          3898.0,
+          11098.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 3418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb04",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 11098.0,
+      "target_intervals_rel": [
+        [
+          3782.0,
+          3898.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3782.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1679.0
+        ],
+        [
+          1781.0,
+          3782.0
+        ],
+        [
+          3898.0,
+          11098.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14518.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7317.0,
+          14518.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14518.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7317.0,
+          14518.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14518.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7317.0,
+          14518.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 14518.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7317.0,
+          14518.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 14518.0,
+      "target_intervals_rel": [
+        [
+          7200.0,
+          7317.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7200.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7317.0,
+          14518.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k006",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k007",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k008",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb06",
+      "fold_key": "k009",
+      "task_type": "detection",
+      "L": 12214.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7217.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          12214.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb07",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 7922.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7343.0,
+          7922.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb07",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 7922.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7343.0,
+          7922.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb07",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 7922.0,
+      "target_intervals_rel": [
+        [
+          7200.0,
+          7343.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7200.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7343.0,
+          7922.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14666.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7465.0,
+          14666.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14666.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7465.0,
+          14666.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14666.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7465.0,
+          14666.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 14666.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7465.0,
+          14666.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 14666.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7465.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7465.0,
+          14666.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 7602.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7263.0,
+          7602.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 7602.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7263.0,
+          7602.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 7602.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7263.0,
+          7602.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 7602.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7263.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7263.0,
+          7602.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [
+        [
+          3236.0,
+          3325.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3236.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "k006",
+      "task_type": "detection",
+      "L": 13018.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7255.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3236.0
+        ],
+        [
+          3325.0,
+          7201.0
+        ],
+        [
+          7255.0,
+          13018.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 8604.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4841.0
+        ],
+        [
+          4873.0,
+          7200.0
+        ],
+        [
+          7952.0,
+          8604.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 8604.0,
+      "target_intervals_rel": [
+        [
+          4841.0,
+          4873.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4841.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4841.0
+        ],
+        [
+          4873.0,
+          7200.0
+        ],
+        [
+          7952.0,
+          8604.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 8604.0,
+      "target_intervals_rel": [
+        [
+          7200.0,
+          7952.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7200.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4841.0
+        ],
+        [
+          4873.0,
+          7200.0
+        ],
+        [
+          7952.0,
+          8604.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "k006",
+      "task_type": "detection",
+      "L": 14418.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7217.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7217.0,
+          14418.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 13774.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          588.0
+        ],
+        [
+          594.0,
+          3201.0
+        ],
+        [
+          6272.0,
+          7201.0
+        ],
+        [
+          8490.0,
+          13774.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 13774.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          588.0
+        ],
+        [
+          594.0,
+          3201.0
+        ],
+        [
+          6272.0,
+          7201.0
+        ],
+        [
+          8490.0,
+          13774.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 13774.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          588.0
+        ],
+        [
+          594.0,
+          3201.0
+        ],
+        [
+          6272.0,
+          7201.0
+        ],
+        [
+          8490.0,
+          13774.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 13774.0,
+      "target_intervals_rel": [
+        [
+          588.0,
+          594.0
+        ]
+      ],
+      "target_onsets_rel": [
+        588.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          588.0
+        ],
+        [
+          594.0,
+          3201.0
+        ],
+        [
+          6272.0,
+          7201.0
+        ],
+        [
+          8490.0,
+          13774.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 13774.0,
+      "target_intervals_rel": [
+        [
+          3201.0,
+          6272.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          588.0
+        ],
+        [
+          594.0,
+          3201.0
+        ],
+        [
+          6272.0,
+          7201.0
+        ],
+        [
+          8490.0,
+          13774.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 13774.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          8490.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          588.0
+        ],
+        [
+          594.0,
+          3201.0
+        ],
+        [
+          6272.0,
+          7201.0
+        ],
+        [
+          8490.0,
+          13774.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14488.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7288.0,
+          14488.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14488.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7288.0,
+          14488.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14488.0,
+      "target_intervals_rel": [
+        [
+          7200.0,
+          7288.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7200.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ],
+        [
+          7288.0,
+          14488.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 10338.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          5334.0
+        ],
+        [
+          5402.0,
+          7201.0
+        ],
+        [
+          7247.0,
+          10338.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 10338.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          5334.0
+        ],
+        [
+          5402.0,
+          7201.0
+        ],
+        [
+          7247.0,
+          10338.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 10338.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          5334.0
+        ],
+        [
+          5402.0,
+          7201.0
+        ],
+        [
+          7247.0,
+          10338.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 10338.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          5334.0
+        ],
+        [
+          5402.0,
+          7201.0
+        ],
+        [
+          7247.0,
+          10338.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 10338.0,
+      "target_intervals_rel": [
+        [
+          5334.0,
+          5402.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5334.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          5334.0
+        ],
+        [
+          5402.0,
+          7201.0
+        ],
+        [
+          7247.0,
+          10338.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 10338.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7247.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          5334.0
+        ],
+        [
+          5402.0,
+          7201.0
+        ],
+        [
+          7247.0,
+          10338.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 7376.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3406.0
+        ],
+        [
+          3483.0,
+          7201.0
+        ],
+        [
+          7282.0,
+          7376.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 7376.0,
+      "target_intervals_rel": [
+        [
+          3406.0,
+          3483.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3406.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3406.0
+        ],
+        [
+          3483.0,
+          7201.0
+        ],
+        [
+          7282.0,
+          7376.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 7376.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7282.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3406.0
+        ],
+        [
+          3483.0,
+          7201.0
+        ],
+        [
+          7282.0,
+          7376.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 7974.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7240.0,
+          7974.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 7974.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7240.0,
+          7974.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 7974.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7240.0,
+          7974.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 7974.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7240.0,
+          7974.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 7974.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7240.0,
+          7974.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "k005",
+      "task_type": "detection",
+      "L": 7974.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7240.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7240.0,
+          7974.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14414.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          685.0
+        ],
+        [
+          735.0,
+          3051.0
+        ],
+        [
+          3132.0,
+          7201.0
+        ],
+        [
+          7213.0,
+          14414.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14414.0,
+      "target_intervals_rel": [
+        [
+          685.0,
+          735.0
+        ]
+      ],
+      "target_onsets_rel": [
+        685.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          685.0
+        ],
+        [
+          735.0,
+          3051.0
+        ],
+        [
+          3132.0,
+          7201.0
+        ],
+        [
+          7213.0,
+          14414.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14414.0,
+      "target_intervals_rel": [
+        [
+          3051.0,
+          3132.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3051.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          685.0
+        ],
+        [
+          735.0,
+          3051.0
+        ],
+        [
+          3132.0,
+          7201.0
+        ],
+        [
+          7213.0,
+          14414.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 14414.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7213.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          685.0
+        ],
+        [
+          735.0,
+          3051.0
+        ],
+        [
+          3132.0,
+          7201.0
+        ],
+        [
+          7213.0,
+          14414.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 14474.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7273.0,
+          14474.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 14474.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7273.0,
+          14474.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 14474.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          7273.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7201.0
+        ],
+        [
+          7273.0,
+          14474.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "k000",
+      "task_type": "detection",
+      "L": 17180.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2905.0
+        ],
+        [
+          2976.0,
+          7201.0
+        ],
+        [
+          9980.0,
+          17180.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "k001",
+      "task_type": "detection",
+      "L": 17180.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2905.0
+        ],
+        [
+          2976.0,
+          7201.0
+        ],
+        [
+          9980.0,
+          17180.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "k002",
+      "task_type": "detection",
+      "L": 17180.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2905.0
+        ],
+        [
+          2976.0,
+          7201.0
+        ],
+        [
+          9980.0,
+          17180.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "k003",
+      "task_type": "detection",
+      "L": 17180.0,
+      "target_intervals_rel": [
+        [
+          2905.0,
+          2976.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2905.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2905.0
+        ],
+        [
+          2976.0,
+          7201.0
+        ],
+        [
+          9980.0,
+          17180.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "k004",
+      "task_type": "detection",
+      "L": 17180.0,
+      "target_intervals_rel": [
+        [
+          7201.0,
+          9980.0
+        ]
+      ],
+      "target_onsets_rel": [
+        7201.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2905.0
+        ],
+        [
+          2976.0,
+          7201.0
+        ],
+        [
+          9980.0,
+          17180.0
+        ]
+      ]
+    }
+  ]
+}

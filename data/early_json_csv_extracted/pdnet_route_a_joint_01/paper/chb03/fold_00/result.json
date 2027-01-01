@@ -1,0 +1,309 @@
+{
+  "patient": "chb03",
+  "fold": 0,
+  "files": {
+    "train": [
+      "chb03_03.npy",
+      "chb03_08.npy",
+      "chb03_14.npy",
+      "chb03_22.npy",
+      "chb03_29.npy",
+      "chb03_37.npy",
+      "chb03_04.npy",
+      "chb03_09.npy",
+      "chb03_15.npy",
+      "chb03_23.npy",
+      "chb03_30.npy",
+      "chb03_34.npy",
+      "chb03_10.npy",
+      "chb03_16.npy",
+      "chb03_24.npy",
+      "chb03_31.npy",
+      "chb03_35.npy",
+      "chb03_11.npy",
+      "chb03_17.npy",
+      "chb03_25.npy",
+      "chb03_32.npy",
+      "chb03_36.npy",
+      "chb03_12.npy",
+      "chb03_18.npy",
+      "chb03_26.npy",
+      "chb03_38.npy"
+    ],
+    "validation": [
+      "chb03_02.npy",
+      "chb03_07.npy",
+      "chb03_13.npy",
+      "chb03_21.npy",
+      "chb03_28.npy",
+      "chb03_33.npy"
+    ],
+    "test": [
+      "chb03_01.npy",
+      "chb03_20.npy",
+      "chb03_19.npy",
+      "chb03_27.npy",
+      "chb03_06.npy",
+      "chb03_05.npy"
+    ]
+  },
+  "fit": {
+    "alpha": 0.021257168944560163,
+    "best_epoch": 1,
+    "curve": [
+      {
+        "epoch": 1,
+        "val_auc": 0.4718400447427293,
+        "mean_batch_losses": [
+          0.017206702381372452,
+          0.0,
+          0.03563406318426132
+        ],
+        "det_per_class": 142
+      },
+      {
+        "epoch": 2,
+        "val_auc": 0.44687639821029085,
+        "mean_batch_losses": [
+          0.0031944348011165857,
+          0.040436070412397385,
+          0.029022671282291412
+        ],
+        "det_per_class": 142
+      },
+      {
+        "epoch": 3,
+        "val_auc": 0.43585011185682326,
+        "mean_batch_losses": [
+          0.002939581871032715,
+          0.007056555710732937,
+          0.026434380561113358
+        ],
+        "det_per_class": 142
+      },
+      {
+        "epoch": 4,
+        "val_auc": 0.43221476510067114,
+        "mean_batch_losses": [
+          0.002818595850840211,
+          0.003174753626808524,
+          0.027907274663448334
+        ],
+        "det_per_class": 142
+      },
+      {
+        "epoch": 5,
+        "val_auc": 0.42261744966442955,
+        "mean_batch_losses": [
+          0.00253542372956872,
+          0.0017281309701502323,
+          0.02598061040043831
+        ],
+        "det_per_class": 142
+      },
+      {
+        "epoch": 6,
+        "val_auc": 0.4271448545861298,
+        "mean_batch_losses": [
+          0.0024321554228663445,
+          0.0014127116883173585,
+          0.024965036660432816
+        ],
+        "det_per_class": 142
+      },
+      {
+        "epoch": 7,
+        "val_auc": 0.41527964205816553,
+        "mean_batch_losses": [
+          0.0024570112582296133,
+          0.0012229548301547766,
+          0.02501557022333145
+        ],
+        "det_per_class": 142
+      }
+    ],
+    "seed": 400042
+  },
+  "validation": {
+    "info": {
+      "patient": "chb03",
+      "fold": 0,
+      "arm": "validation",
+      "threshold": 0.5,
+      "training_events": 5,
+      "training_hits": 0,
+      "apt_sec": null,
+      "sop_sec": 300.0,
+      "fallback": true,
+      "inter_hours": 3.3866666666666667,
+      "fa": 0,
+      "seconds": 21606.0,
+      "warning_fixed": 0.0,
+      "warning_adaptive": 0.0,
+      "warning_60": 0.0,
+      "events": 1,
+      "fixed": 0,
+      "adaptive": 0,
+      "max60": 0,
+      "old_fallback": 0
+    },
+    "events": [
+      {
+        "patient": "chb03",
+        "fold": 0,
+        "arm": "validation",
+        "file": "chb03_01.npy",
+        "onset_sec": 362.0,
+        "threshold": 0.5,
+        "apt_sec": null,
+        "sop_sec": 300.0,
+        "full_context": true,
+        "fallback": true,
+        "fixed": null,
+        "adaptive": null,
+        "max60": null,
+        "old_fallback": null
+      }
+    ],
+    "training": [
+      {
+        "file": "chb03_03.npy",
+        "onset": 432.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_04.npy",
+        "onset": 2162.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_34.npy",
+        "onset": 1982.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_35.npy",
+        "onset": 2592.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_36.npy",
+        "onset": 1725.0,
+        "lead": null
+      }
+    ],
+    "alarms": {
+      "chb03_01.npy": [],
+      "chb03_20.npy": [],
+      "chb03_19.npy": [],
+      "chb03_27.npy": [],
+      "chb03_06.npy": [],
+      "chb03_05.npy": []
+    },
+    "two_stage": {
+      "events": 1,
+      "hits": 0,
+      "fa": 0,
+      "hours": 5.987222222222222,
+      "latency": [],
+      "active": 0,
+      "total": 10803
+    }
+  },
+  "auc": 0.8130548803043914,
+  "detection": {
+    "events": 1,
+    "hits": 0,
+    "fa": 6,
+    "hours": 5.987222222222222,
+    "latency": [],
+    "active": 10803,
+    "total": 10803
+  },
+  "fixed050": {
+    "info": {
+      "patient": "chb03",
+      "fold": 0,
+      "arm": "fixed050",
+      "threshold": 0.5,
+      "training_events": 5,
+      "training_hits": 0,
+      "apt_sec": null,
+      "sop_sec": 300.0,
+      "fallback": true,
+      "inter_hours": 3.3866666666666667,
+      "fa": 0,
+      "seconds": 21606.0,
+      "warning_fixed": 0.0,
+      "warning_adaptive": 0.0,
+      "warning_60": 0.0,
+      "events": 1,
+      "fixed": 0,
+      "adaptive": 0,
+      "max60": 0,
+      "old_fallback": 0
+    },
+    "events": [
+      {
+        "patient": "chb03",
+        "fold": 0,
+        "arm": "fixed050",
+        "file": "chb03_01.npy",
+        "onset_sec": 362.0,
+        "threshold": 0.5,
+        "apt_sec": null,
+        "sop_sec": 300.0,
+        "full_context": true,
+        "fallback": true,
+        "fixed": null,
+        "adaptive": null,
+        "max60": null,
+        "old_fallback": null
+      }
+    ],
+    "training": [
+      {
+        "file": "chb03_03.npy",
+        "onset": 432.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_04.npy",
+        "onset": 2162.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_34.npy",
+        "onset": 1982.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_35.npy",
+        "onset": 2592.0,
+        "lead": null
+      },
+      {
+        "file": "chb03_36.npy",
+        "onset": 1725.0,
+        "lead": null
+      }
+    ],
+    "alarms": {
+      "chb03_01.npy": [],
+      "chb03_20.npy": [],
+      "chb03_19.npy": [],
+      "chb03_27.npy": [],
+      "chb03_06.npy": [],
+      "chb03_05.npy": []
+    },
+    "two_stage": {
+      "events": 1,
+      "hits": 0,
+      "fa": 0,
+      "hours": 5.987222222222222,
+      "latency": [],
+      "active": 0,
+      "total": 10803
+    }
+  }
+}

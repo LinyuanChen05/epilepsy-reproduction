@@ -1,0 +1,208 @@
+{
+  "paper": "repnet",
+  "patient": "chb16",
+  "fs": 256,
+  "channels": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "FP2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2",
+    "FZ-CZ",
+    "CZ-PZ",
+    "P7-T7",
+    "T7-FT9",
+    "FT9-FT10",
+    "FT10-T8"
+  ],
+  "filter": "none",
+  "dtype": "int16",
+  "scale": 10.0,
+  "missing_policy": "zero-pad 4 extra temporal channels when absent",
+  "files": [
+    {
+      "file": "chb16_01.edf",
+      "offset": 0.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_02.edf",
+      "offset": 3600.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_03.edf",
+      "offset": 7200.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_04.edf",
+      "offset": 10800.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_05.edf",
+      "offset": 14400.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_06.edf",
+      "offset": 18000.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_07.edf",
+      "offset": 21600.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_08.edf",
+      "offset": 25200.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_09.edf",
+      "offset": 28800.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_10.edf",
+      "offset": 32400.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          2290.0,
+          2299.0
+        ]
+      ]
+    },
+    {
+      "file": "chb16_11.edf",
+      "offset": 36000.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          1120.0,
+          1129.0
+        ]
+      ]
+    },
+    {
+      "file": "chb16_12.edf",
+      "offset": 39600.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_13.edf",
+      "offset": 43200.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_14.edf",
+      "offset": 46800.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          1854.0,
+          1868.0
+        ]
+      ]
+    },
+    {
+      "file": "chb16_15.edf",
+      "offset": 50400.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb16_16.edf",
+      "offset": 54000.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          1214.0,
+          1220.0
+        ]
+      ]
+    },
+    {
+      "file": "chb16_17.edf",
+      "offset": 57600.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          227.0,
+          236.0
+        ],
+        [
+          1694.0,
+          1700.0
+        ],
+        [
+          2162.0,
+          2170.0
+        ],
+        [
+          3290.0,
+          3298.0
+        ]
+      ]
+    },
+    {
+      "file": "chb16_18.edf",
+      "offset": 61200.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          627.0,
+          635.0
+        ],
+        [
+          1909.0,
+          1916.0
+        ]
+      ],
+      "padded_channels": [
+        "P7-T7",
+        "T7-FT9",
+        "FT9-FT10",
+        "FT10-T8"
+      ]
+    },
+    {
+      "file": "chb16_19.edf",
+      "offset": 64800.0,
+      "duration": 3600.0,
+      "seizures": [],
+      "padded_channels": [
+        "P7-T7",
+        "T7-FT9",
+        "FT9-FT10",
+        "FT10-T8"
+      ]
+    }
+  ],
+  "total_duration": 68400.0
+}

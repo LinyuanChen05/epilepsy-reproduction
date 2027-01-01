@@ -1,0 +1,231 @@
+{
+  "patient": "chb16",
+  "folds": 6,
+  "stage1_sn": 0.16666666666666666,
+  "base": {
+    "early_sn": 0.16666666666666666,
+    "rescue_sn": 0.5,
+    "combined_sn": 0.6666666666666666,
+    "early_false": 0,
+    "fallback_false": 590,
+    "pred_hours": 45.81666666666667,
+    "det_hours": 106.67,
+    "early_fpr": 0.0,
+    "fallback_fpr": 5.531077153838942,
+    "early_latency": 6.0,
+    "rescue_latency": 2.6666666666666665
+  },
+  "gate": {
+    "early_sn": 0.0,
+    "rescue_sn": 0.3333333333333333,
+    "combined_sn": 0.3333333333333333,
+    "early_false": 0,
+    "fallback_false": 1130,
+    "pred_hours": 45.81666666666667,
+    "det_hours": 106.67,
+    "early_fpr": 0.0,
+    "fallback_fpr": 10.593418955657636,
+    "early_latency": NaN,
+    "rescue_latency": 7.0
+  },
+  "folds_detail": [
+    {
+      "heldout": 0,
+      "onset": 34690.0,
+      "end": 34699.0,
+      "apt": 2561.0,
+      "sop": 2561.0,
+      "stage1_success": false,
+      "gate_loss": 0.9146251330576157,
+      "base": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 0.0,
+        "early_false": 0,
+        "fallback_false": 150,
+        "det_success": true,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 6.0,
+        "early_false": 0,
+        "fallback_false": 281,
+        "det_success": true,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      }
+    },
+    {
+      "heldout": 1,
+      "onset": 37120.0,
+      "end": 37129.0,
+      "apt": 3008.6666666666665,
+      "sop": 3008.6666666666665,
+      "stage1_success": true,
+      "gate_loss": 0.9476447432896543,
+      "base": {
+        "early_success": true,
+        "rescue_success": false,
+        "combined_success": true,
+        "early_latency": 6.0,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 102,
+        "det_success": true,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": false,
+        "combined_success": false,
+        "early_latency": NaN,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 292,
+        "det_success": false,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      }
+    },
+    {
+      "heldout": 2,
+      "onset": 48654.0,
+      "end": 48668.0,
+      "apt": 2978.8,
+      "sop": 2978.8,
+      "stage1_success": false,
+      "gate_loss": 0.9306429433684843,
+      "base": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 8.0,
+        "early_false": 0,
+        "fallback_false": 207,
+        "det_success": true,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 8.0,
+        "early_false": 0,
+        "fallback_false": 270,
+        "det_success": true,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      }
+    },
+    {
+      "heldout": 3,
+      "onset": 55214.0,
+      "end": 55220.0,
+      "apt": 2527.0,
+      "sop": 2527.0,
+      "stage1_success": false,
+      "gate_loss": 0.8268154597231188,
+      "base": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 0.0,
+        "early_false": 0,
+        "fallback_false": 131,
+        "det_success": true,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": false,
+        "combined_success": false,
+        "early_latency": NaN,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 287,
+        "det_success": false,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      }
+    },
+    {
+      "heldout": 4,
+      "onset": 57827.0,
+      "end": 60898.0,
+      "apt": 3600.0,
+      "sop": 3600,
+      "stage1_success": false,
+      "gate_loss": 1.2902154741804094e-07,
+      "base": {
+        "early_success": false,
+        "rescue_success": false,
+        "combined_success": false,
+        "early_latency": NaN,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 0,
+        "det_success": false,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": false,
+        "combined_success": false,
+        "early_latency": NaN,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 0,
+        "det_success": false,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      }
+    },
+    {
+      "heldout": 5,
+      "onset": 61827.0,
+      "end": 63116.0,
+      "apt": 2245.0,
+      "sop": 2245.0,
+      "stage1_success": false,
+      "gate_loss": 2.1636241901037935e-06,
+      "base": {
+        "early_success": false,
+        "rescue_success": false,
+        "combined_success": false,
+        "early_latency": NaN,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 0,
+        "det_success": false,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": false,
+        "combined_success": false,
+        "early_latency": NaN,
+        "rescue_latency": NaN,
+        "early_false": 0,
+        "fallback_false": 0,
+        "det_success": false,
+        "pred_hours": 7.636111111111111,
+        "det_hours": 17.778333333333332
+      }
+    }
+  ]
+}

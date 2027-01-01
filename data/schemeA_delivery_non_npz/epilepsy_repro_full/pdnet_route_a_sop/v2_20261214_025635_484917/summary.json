@@ -1,0 +1,126 @@
+{
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "patients": [
+    "chb01",
+    "chb02",
+    "chb03",
+    "chb04",
+    "chb05",
+    "chb06",
+    "chb07",
+    "chb08",
+    "chb09",
+    "chb10",
+    "chb11",
+    "chb14",
+    "chb16",
+    "chb17",
+    "chb18",
+    "chb19",
+    "chb20",
+    "chb21",
+    "chb22",
+    "chb23"
+  ],
+  "source": "/home/xchen/simulation/epilepsy_repro_full/pdnet_prediction_01/full",
+  "results": {
+    "saved": {
+      "fixed": {
+        "hits": 16,
+        "events": 101,
+        "sensitivity": 0.15841584158415842,
+        "macro_sn": 0.1276190476190476,
+        "median_lead_sec": 281.0,
+        "matched_lead_fraction": 0.001149424549062026,
+        "all_warning_fraction": 0.0469655063441555
+      },
+      "adaptive": {
+        "hits": 30,
+        "events": 101,
+        "sensitivity": 0.297029702970297,
+        "macro_sn": 0.25785714285714284,
+        "median_lead_sec": 833.5,
+        "matched_lead_fraction": 0.010099456215242674,
+        "all_warning_fraction": 0.09919474444171816
+      },
+      "max60": {
+        "hits": 36,
+        "events": 101,
+        "sensitivity": 0.3564356435643564,
+        "macro_sn": 0.31464285714285717,
+        "median_lead_sec": 1707.0,
+        "matched_lead_fraction": 0.019495897527468647,
+        "all_warning_fraction": 0.1348715946009483
+      },
+      "folds": 94,
+      "gained": 14,
+      "lost": 0,
+      "inter_hours": 618.9527777777777,
+      "false_alarms": 311,
+      "far_h": 0.5024615950777075,
+      "median_apt_sec": 1258.9,
+      "no_apt_folds": 14,
+      "fallback_events": 15,
+      "incomplete_context": 24,
+      "old_fallback_hits": 30
+    },
+    "fixed050": {
+      "fixed": {
+        "hits": 49,
+        "events": 101,
+        "sensitivity": 0.48514851485148514,
+        "macro_sn": 0.4676190476190476,
+        "median_lead_sec": 193.0,
+        "matched_lead_fraction": 0.0030500377039514,
+        "all_warning_fraction": 0.2845896820921004
+      },
+      "adaptive": {
+        "hits": 71,
+        "events": 101,
+        "sensitivity": 0.7029702970297029,
+        "macro_sn": 0.6796428571428571,
+        "median_lead_sec": 1258.0,
+        "matched_lead_fraction": 0.029767494440754695,
+        "all_warning_fraction": 0.4792220778948281
+      },
+      "max60": {
+        "hits": 83,
+        "events": 101,
+        "sensitivity": 0.8217821782178217,
+        "macro_sn": 0.799404761904762,
+        "median_lead_sec": 1702.0,
+        "matched_lead_fraction": 0.0474918843368665,
+        "all_warning_fraction": 0.5546398983599102
+      },
+      "folds": 94,
+      "gained": 23,
+      "lost": 1,
+      "inter_hours": 618.9527777777777,
+      "false_alarms": 5506,
+      "far_h": 8.89567055465549,
+      "median_apt_sec": 1640.4,
+      "no_apt_folds": 1,
+      "fallback_events": 1,
+      "incomplete_context": 34,
+      "old_fallback_hits": 72
+    }
+  },
+  "fallback_sec": 300.0,
+  "cap_sec": 3600.0
+}

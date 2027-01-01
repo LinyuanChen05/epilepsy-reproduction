@@ -1,0 +1,16 @@
+{
+  "patient": "chb03",
+  "widths": [
+    16,
+    32,
+    64
+  ],
+  "pred_threshold": 0.1,
+  "k": 8,
+  "n": 10,
+  "mcd_t": 5,
+  "mmcd_d": 2,
+  "win_sec": 15,
+  "channels": 22,
+  "best_epoch": 40
+}

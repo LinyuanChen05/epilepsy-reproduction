@@ -1,0 +1,107 @@
+[
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_01.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\26c2942c-4e67-4337-84f6-4ccc095d3582.txt",
+    "size_bytes": 11050,
+    "sha256": "b4d4074e6529ab388188b6cf7f1f0576ffd2a1c59167be22d162da389f89a4b8",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ nohup bash -c '"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_02.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\4160dd99-4919-48f9-a0be-150843bc50cf.txt",
+    "size_bytes": 11788,
+    "sha256": "6ef4409549378981f3ebf2d9c3c1e39b9be1d89d2a6319ebb5a9fb51a8c0466a",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_03.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\7d0de219-edda-4ec1-8e69-78071ee230e5.txt",
+    "size_bytes": 38302,
+    "sha256": "9fdf7bfab84bf0258cb4e08f7124b7cc0f7e4a36e65118832c5bafa5cd99cc08",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ ps -eo pid,cmd | grep repro_data.py | grep -v grep"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_04.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\c53db6cd-e128-4020-8305-bbb6424cdcd3.txt",
+    "size_bytes": 14007,
+    "sha256": "02e0e01e7a8dd327ff2b3883fe414cfac74261e7b79f56de32a55d498f76fc47",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_05.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\d2598824-523d-4525-ab7f-0af8062b980d.txt",
+    "size_bytes": 10499,
+    "sha256": "78ea7e9ccd8554f1c30392d89ac64c5a5b163b456441552835e191fc74fb4c36",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_06.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\f09490d7-d783-41d4-9f9a-5e698af109c9.txt",
+    "size_bytes": 10634,
+    "sha256": "88bf1342cb3660c0a0265471a7f04539b5cc37347c15027f7809db7a1dfdf8e2",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_07.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\33f42957-8057-4a09-8a44-cf2b86b41546\\f3c71056-ce08-46a0-9446-d125c67bf680.txt",
+    "size_bytes": 10499,
+    "sha256": "8eba61067197e854a5a1523140bb2e06bf34fb711e4761a082ee4a9b2170f25a",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ pgrep -af repnet_full.py"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_08.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\8a6a43f8-e419-4351-8903-69d78f013b14\\5b8bb633-ae73-4902-b03b-94e6a41d6f43.txt",
+    "size_bytes": 12537,
+    "sha256": "3b3c654d4465aff0d3d9ac772e024dd148934c8b7bd1d4d75279a8fc5ca29fe0",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ for c in 0.0 0.02 0.05 0.08 0.1 0.15; do"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_09.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\8a6a43f8-e419-4351-8903-69d78f013b14\\80127a5f-bf8f-44c7-9d0c-64628b624679.txt",
+    "size_bytes": 12922,
+    "sha256": "8580f080fbc104d1b5c5a2baf2086e3e8f8eb14267652fde2c72579b3d6f2792",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ python two_stage_adaptive.py \\"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_10.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-02-33f42957\\attachments\\8a6a43f8-e419-4351-8903-69d78f013b14\\a9c7b4ca-6ecd-4b94-8b8a-5a014a4c27cd.txt",
+    "size_bytes": 13085,
+    "sha256": "01295689b8567b9c16cfabfd15156e8430dca7b40d64518c29d7bf80af895921",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_11.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-29-3af27ebe\\attachments\\3af27ebe-d677-4868-ba30-6b4f3c4a17ef\\03e96646-7f0c-4836-bdea-cc25eea3d856.txt",
+    "size_bytes": 11709,
+    "sha256": "572f226292ce2a3bf10df753c74f12f9eaf72801ed81f8253229ddf7cb2e4892",
+    "first_command_preview": "[xchen@prime-kepler ~]$"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_12.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-29-3af27ebe\\attachments\\3af27ebe-d677-4868-ba30-6b4f3c4a17ef\\475874d0-0ad2-40fa-92b1-dfb19d34853e.txt",
+    "size_bytes": 12926,
+    "sha256": "05aaee2b8f2ae9fd5eccb30d82d3d473e6ae42cd8eb333f8010c1a6e8043d7d6",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_13.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-29-3af27ebe\\attachments\\3af27ebe-d677-4868-ba30-6b4f3c4a17ef\\86c4a9c8-24fa-4c22-aad9-f057d2250ef8.txt",
+    "size_bytes": 14247,
+    "sha256": "b892669f28a9a3f0b4c5402e69056da6387f716ca6a060733c821b86d8c160ef",
+    "first_command_preview": "[xchen@prime-kepler ~]$"
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_14.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-29-3af27ebe\\attachments\\3af27ebe-d677-4868-ba30-6b4f3c4a17ef\\f9262240-f099-46c0-a9bf-da0e8e3a6eda.txt",
+    "size_bytes": 13433,
+    "sha256": "6257a6793a8f39bbd2f17bfc529991b1c4d731d71f5530e8441331c9f2261c49",
+    "first_command_preview": "[xchen@prime-kepler ~]$ echo \"=== now: $(date '+%F %T') ===\""
+  },
+  {
+    "packaged_file": "data/server_terminal_logs_from_chat/terminal_log_15.txt",
+    "original_chat_attachment_path": "C:\\Users\\天选5pro\\.qoder-cn\\tmp\\C--Users---5pro-Documents-Qoder-2026-12-29-3af27ebe\\attachments\\9ba23846-35b3-4e31-a1d9-bf3d08733fd2\\71bf6260-2755-4fa5-ba40-94843ce2c67c.txt",
+    "size_bytes": 23495,
+    "sha256": "bfb18426a0190a20241990580e7567959e041b0a13fe1171ceab462bc5bee94f",
+    "first_command_preview": "(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy"
+  }
+]

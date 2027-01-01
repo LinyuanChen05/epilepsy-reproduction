@@ -1,0 +1,85 @@
+[
+  {
+    "n": 1,
+    "title_en": "Epileptic Seizures and Epilepsy: Definitions Proposed by the International League Against Epilepsy (ILAE) and the International Bureau for Epilepsy (IBE)",
+    "citation": "R. S. Fisher et al., “Epileptic Seizures and Epilepsy: Definitions Proposed by the International League Against Epilepsy (ILAE) and the International Bureau for Epilepsy (IBE),” Epilepsia, vol. 46, no. 4, pp. 470–472, 2005.",
+    "primary_url": "https://doi.org/10.1111/j.0013-9580.2005.66104.x",
+    "extra_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/15816939/",
+      "https://onlinelibrary.wiley.com/doi/10.1111/j.0013-9580.2005.66104.x"
+    ],
+    "doi": "10.1111/j.0013-9580.2005.66104.x",
+    "english_abstract": "The International League Against Epilepsy (ILAE) and the International Bureau for Epilepsy (IBE) have come to consensus definitions for the terms epileptic seizure and epilepsy. An epileptic seizure is a transient occurrence of signs and/or symptoms due to abnormal excessive or synchronous neuronal activity in the brain. Epilepsy is a disorder of the brain characterized by an enduring predisposition to generate epileptic seizures and by the neurobiologic, cognitive, psychological, and social consequences of this condition. The definition of epilepsy requires the occurrence of at least one epileptic seizure.",
+    "abstract_found": true,
+    "abstract_source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=15816939",
+    "chinese_translation": "国际抗癫痫联盟（International League Against Epilepsy，ILAE）与国际癫痫局（International Bureau for Epilepsy，IBE）已就“癫痫发作”（epileptic seizure）和“癫痫”（epilepsy）这两个术语达成了共识性定义。癫痫发作是指由于脑内神经元异常过度活动或同步化活动而导致体征和/或症状短暂出现的现象。癫痫是一种脑部疾患，其特征在于持续存在产生癫痫发作的倾向，并具有该病症所带来的神经生物学、认知、心理和社会方面的后果。癫痫的定义要求至少发生过一次癫痫发作。",
+    "note": "已核实 DOI 与 PubMed 记录（正确 PMID 为 15816939，非 15790964；DOI 经 Crossref CSL 元数据核实标题、卷期页 46(4):470–472 与 302 跳转至 Wiley 官方页面）。english_abstract 逐字取自 PubMed 官方记录（NCBI E-utilities XML，与 PubMed 网页及 OpenAlex 文本一致），经 abstract_source_url 可直接复现。说明：Wiley/Crossref JATS 将这段 4 句简短摘要标为“Summary”（PubMed 标为普通 Abstract 正文），二者正文文字逐字一致；chinese_translation 为该 4 句官方摘要全文的完整翻译，未添加原文没有的内容。"
+  },
+  {
+    "n": 2,
+    "title_en": "Epilepsy: new advances",
+    "citation": "S. L. Moshé, E. Perucca, P. Ryvlin, and T. Tomson, “Epilepsy: New Advances,” The Lancet, vol. 385, no. 9971, pp. 884–898, 2015.",
+    "primary_url": "https://doi.org/10.1016/S0140-6736(14)60456-6",
+    "extra_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25260236/",
+      "https://linkinghub.elsevier.com/retrieve/pii/S0140673614604566",
+      "https://www.sciencedirect.com/science/article/pii/S0140673614604566"
+    ],
+    "doi": "10.1016/S0140-6736(14)60456-6",
+    "english_abstract": "Epilepsy affects 65 million people worldwide and entails a major burden in seizure-related disability, mortality, comorbidities, stigma, and costs. In the past decade, important advances have been made in the understanding of the pathophysiological mechanisms of the disease and factors affecting its prognosis. These advances have translated into new conceptual and operational definitions of epilepsy in addition to revised criteria and terminology for its diagnosis and classification. Although the number of available antiepileptic drugs has increased substantially during the past 20 years, about a third of patients remain resistant to medical treatment. Despite improved effectiveness of surgical procedures, with more than half of operated patients achieving long-term freedom from seizures, epilepsy surgery is still done in a small subset of drug-resistant patients. The lives of most people with epilepsy continue to be adversely affected by gaps in knowledge, diagnosis, treatment, advocacy, education, legislation, and research. Concerted actions to address these challenges are urgently needed.",
+    "abstract_found": true,
+    "abstract_source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=25260236",
+    "chinese_translation": "癫痫影响着全球 6500 万人，并在与癫痫发作相关的致残、死亡、共患病（comorbidities）、病耻感（stigma）以及经济成本等方面造成了沉重负担。在过去十年中，人们在对该疾病病理生理机制及影响其预后因素的认识方面取得了重要进展。这些进展不仅转化为癫痫新的概念性定义和操作性定义，还促成了癫痫诊断与分类标准和术语的修订。尽管在过去 20 年中可用的抗癫痫药物（antiepileptic drugs）数量大幅增加，但仍有约三分之一的患者对药物治疗耐药。尽管外科手术的有效性不断提高，且超过一半的已手术患者实现了长期无癫痫发作（long-term freedom from seizures），但癫痫外科手术仍仅在耐药性患者中的一小部分群体中实施。在知识、诊断、治疗、权益倡导（advocacy）、教育、立法和研究方面存在的差距与不足，持续对大多数癫痫患者的生活产生不利影响。迫切需要采取协同一致的行动来应对这些挑战。",
+    "note": "已核实 DOI（Crossref CSL 元数据标题 Epilepsy: new advances，The Lancet，385(9971):884–898，2015 年 3 月；在线首发 2014-09-24，印刷刊期 2015，与原引用 2015 一致）及 PMID 25260236（作者 Moshé SL、Perucca E、Ryvlin P、Tomson T）。english_abstract 逐字取自 PubMed 官方 XML 记录（共 7 句），chinese_translation 为全部 7 句的完整翻译，数字 6500 万（65 million）、20 年、约三分之一、超过一半均已保留。ScienceDirect 网页对脚本访问返回 403，故摘要取自权威 PubMed 官方记录。"
+  },
+  {
+    "n": 3,
+    "title_en": "Seizure Prediction Methods: A Review of the Current Predicting Techniques",
+    "citation": "A. Yadollahpour and M. Jalilifar, “Seizure Prediction Methods: A Review of the Current Predicting Techniques,” Biomedical and Pharmacology Journal, vol. 7, no. 1, pp. 153–162, 2015.",
+    "primary_url": "https://doi.org/10.13005/bpj/466",
+    "extra_urls": [
+      "http://www.biomedpharmajournal.org/absdoic.php?snoid=466",
+      "https://biomedpharmajournal.org/",
+      "https://openalex.org/works/W2328333563"
+    ],
+    "doi": "10.13005/bpj/466",
+    "english_abstract": "Epilepsy is a common neurological disorder affecting more than 1.5 percent worldwide. Twenty percent of epilepsies are drug resistant. Therefore, early detection of prediction of epileptic seizures is of prime significance to decrease the burdens of the disease. There is strong evidence indicating seizures develop minutes to hours before clinical onset. This change is based on quantitative studies of long term electroencephalographic monitoring (EEG) from patients administered for epilepsy surgery. The possibility of early prediction of seizure has drawn the research interest of diverse fields in medical, engineering, and patent publications. Techniques used to predict seizures include frequency-based methods, statistical analysis of EEG signals, non-linear dynamics (chaos), and intelligent expert systems. Developing efficient methods to predict seizures can lead to designing novel diagnostic and therapeutic techniques for the early diagnosis of seizure attack or preventing the attacks through appropriate modulations of brain activities. The present study reviews the most important and recent methods for seizure prediction. In line with introduction of different efficient seizure predicting approaches, great research interest has been focused on developing new modalities that incorporate these approaches to predict early onset of seizures minutes to hours before they initiate. These modalities will enable experts to develop new interventional treatments such as appropriate responsive electric stimulation applied immediately after the prediction to prevent the seizures or modulating stimulation in controlling the seizure attacks. In the near future, seizures can be predicted in time and prevented before clinical and physical indications.",
+    "abstract_found": true,
+    "abstract_source_url": "https://api.openalex.org/works/W2328333563",
+    "chinese_translation": "癫痫是一种常见的神经系统疾病，在全球影响超过 1.5% 的人群。其中 20% 的癫痫病例对药物耐药（属于耐药性癫痫）。因此，对癫痫发作进行早期检测与预测（seizure prediction）对于减轻该病的疾病负担具有至关重要的意义。有充分证据表明，癫痫发作的过程在临床起病（clinical onset）前数分钟至数小时即已开始发展。这一变化是基于对拟接受癫痫外科手术治疗的患者进行长程脑电图监测（electroencephalographic monitoring，EEG）的定量研究得出的。癫痫发作早期预测的可能性已在医学和工程学等不同学科领域以及专利文献中引起了研究兴趣。用于预测癫痫发作的技术包括基于频率的方法（frequency-based methods）、脑电图（EEG）信号的统计分析、非线性动力学（non-linear dynamics，混沌）以及智能专家系统（intelligent expert systems）。开发高效的癫痫发作预测方法，有望促成新型诊断和治疗技术的设计，以实现对癫痫发作的早期诊断，或通过对脑活动的适当调控来预防发作。本研究综述了最重要且最新的癫痫发作预测方法。随着不同的高效癫痫发作预测方法的提出，大量研究兴趣已集中于开发能够融合这些方法的新型技术手段（modalities），以在癫痫发作开始前的数分钟至数小时预测其早期发作。这些技术手段将使专家能够开发新的干预性治疗方法，例如在预测后立即施加适当的响应性电刺激（responsive electric stimulation）以阻止癫痫发作，或通过调节性刺激（modulating stimulation）来控制癫痫发作。在不久的将来，癫痫发作将能够得到及时预测，并在出现临床和躯体征兆（clinical and physical indications）之前得到预防。",
+    "note": "DOI 10.13005/bpj/466 经 Crossref 与 OpenAlex 双重核实，作者 Ali Yadollahpour、Mostafa Jalilifar，期刊 Biomedical & Pharmacology Journal（与原引用 Biomedical and Pharmacology Journal 为同一期刊），卷期页 7(1):153–162；DOI 302 跳转至 Crossref 登记的出版商摘要页 http://www.biomedpharmajournal.org/absdoic.php?snoid=466。【年份差异提醒】Crossref、OpenAlex、Unpaywall 官方出版日期均为 2014-06-30（第 7 卷第 1 期），而非原引用所写的 2015（部分二手文献亦引作 2014 或 2015），citation 字段保留用户原引用以便对应正文编号，建议核对后改为 2014。【摘要来源说明】出版商旧站与 WordPress 新站当前连接超时无法打开；Semantic Scholar 明确标注 abstract 被出版商要求隐藏（abstract 为 null）；ResearchGate 返回 403。因此使用 OpenAlex 官方 API 记录中的 abstract_inverted_index 按词位索引完整重建摘要（242 词，位置 0–241 连续无缺失无重复），保留原文用词（含原文疑似笔误“early detection of prediction”等，未在英文中擅自修改），中文译文按原意忠实完整译出全部 12 句。extra_urls 中出版商页面为 Crossref/DOI 官方登记链接（目前服务器超时），非杜撰。"
+  },
+  {
+    "n": 4,
+    "title_en": "SVM-Based System for Prediction of Epileptic Seizures From iEEG Signal",
+    "citation": "H.-T. Shiao et al., “SVM-Based System for Prediction of Epileptic Seizures From iEEG Signal,” IEEE Transactions on Biomedical Engineering, vol. 64, no. 5, pp. 1011–1022, 2017.",
+    "primary_url": "https://doi.org/10.1109/TBME.2016.2586475",
+    "extra_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27362758/",
+      "https://ieeexplore.ieee.org/document/7501827/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5359075/"
+    ],
+    "doi": "10.1109/TBME.2016.2586475",
+    "english_abstract": "OBJECTIVE: This paper describes a data-analytic modeling approach for the prediction of epileptic seizures from intracranial electroencephalogram (iEEG) recording of brain activity. Even though it is widely accepted that statistical characteristics of iEEG signal change prior to seizures, robust seizure prediction remains a challenging problem due to subject-specific nature of data-analytic modeling.\nMETHODS: Our work emphasizes the understanding of clinical considerations important for iEEG-based seizure prediction, and proper translation of these clinical considerations into data-analytic modeling assumptions. Several design choices during preprocessing and postprocessing are considered and investigated for their effect on seizure prediction accuracy.\nRESULTS: Our empirical results show that the proposed support vector machine-based seizure prediction system can achieve robust prediction of preictal and interictal iEEG segments from dogs with epilepsy. The sensitivity is about 90-100%, and the false-positive rate is about 0-0.3 times per day. The results also suggest that good prediction is subject specific (dog or human), in agreement with earlier studies.\nCONCLUSION: Good prediction performance is possible only if the training data contain sufficiently many seizure episodes, i.e., at least 5-7 seizures.\nSIGNIFICANCE: The proposed system uses subject-specific modeling and unbalanced training data. This system also utilizes three different time scales during training and testing stages.",
+    "abstract_found": true,
+    "abstract_source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=27362758",
+    "chinese_translation": "目的（OBJECTIVE）：本文描述了一种数据分析建模方法，用于根据颅内脑电图（intracranial electroencephalogram，iEEG，即颅内脑电）记录的脑活动来预测癫痫发作（seizure prediction）。尽管人们普遍认同 iEEG 信号的统计特征会在癫痫发作前发生改变，但由于数据分析建模具有个体特异性（subject-specific），稳健（robust）的癫痫发作预测仍然是一个具有挑战性的问题。\n方法（METHODS）：本研究强调对基于 iEEG 的癫痫发作预测中重要临床考量因素的理解，并强调如何将这些临床考量恰当地转化为数据分析建模的假设。本文考虑并研究了预处理和后处理过程中的若干设计选择对癫痫发作预测准确性的影响。\n结果（RESULTS）：我们的实证结果表明，所提出的基于支持向量机（support vector machine，SVM）的癫痫发作预测系统能够对来自癫痫犬的发作前期（preictal）和发作间期（interictal）iEEG 片段实现稳健预测。其灵敏度约为 90-100%，假阳性率（false-positive rate）约为每天 0-0.3 次。结果还表明，良好的预测效果具有个体特异性（无论是犬只还是人类个体均是如此），这与既往研究一致。\n结论（CONCLUSION）：只有当训练数据包含足够多次数的癫痫发作事件（seizure episodes），即至少 5-7 次癫痫发作时，才能获得良好的预测性能。\n意义（SIGNIFICANCE）：所提出的系统采用个体特异性建模和不平衡训练数据（unbalanced training data）。此外，该系统在训练和测试阶段还利用了三种不同的时间尺度（time scales）。",
+    "note": "已核实 DOI（Crossref CSL 元数据卷期页 64(5):1011–1022，2017 年 5 月刊期，2016-06-29 在线发表，DOI 302 跳转至 IEEE Xplore document/7501827）与 PMID 27362758（PMCID PMC5359075）。english_abstract 逐字取自 PubMed 出版版摘要 XML（按 PubMed 官方纯文本格式以换行连接 5 个大写标签段 OBJECTIVE/METHODS/RESULTS/CONCLUSION/SIGNIFICANCE，正文与 OpenAlex 出版版索引逐词一致）。注意：PMC 免费全文（PMC5359075）为作者接受稿（NIHMS），其摘要与出版版存在轻微措辞差异（如 SVM-based 与 support vector machine-based、少量冠词差异）以及连字符排版差异，本 JSON 采用与 IEEE 出版版一致的 PubMed 版本。中文翻译保留全部 5 段标签、所有数字指标（90-100%、0-0.3 次/天、5-7 次、三种时间尺度）。"
+  },
+  {
+    "n": 5,
+    "title_en": "Seizure Prediction in Scalp EEG Using 3D Convolutional Neural Networks With an Image-Based Approach",
+    "citation": "A. R. Ozcan and S. Erturk, “Seizure Prediction in Scalp EEG Using 3D Convolutional Neural Networks With an Image-Based Approach,” IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 27, no. 11, pp. 2284–2293, 2019.",
+    "primary_url": "https://doi.org/10.1109/TNSRE.2019.2943707",
+    "extra_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31562096/",
+      "https://ieeexplore.ieee.org/document/8848612/"
+    ],
+    "doi": "10.1109/TNSRE.2019.2943707",
+    "english_abstract": "Epileptic seizures occur as a result of a process that develops over time and space in epileptic networks. In this study, we aim at developing a generalizable method for patient-specific seizure prediction by evaluating the spatio-temporal correlation in the features obtained from multichannel EEG signals. Spectral band power, statistical moment and Hjorth parameters are used to reveal the frequency and time domain features of the EEG signals. The features are given as input to a convolutional neural network (CNN) by transforming into a sequence of multi-color images according to the topology of the EEG channels. The multi-frame 3D CNN model is proposed to evaluate the temporal and spatial correlation in training data collectively. The proposed 3D CNN model achieves a sensitivity of 85.7%, a false prediction rate of 0.096/h, and a proportion of time-in-warning of 10.5%, in the tests performed with 16 patients from the CHB-MIT scalp EEG dataset. The results show that the superiority of the proposed method to a Poisson based random predictor was statistically significant for 93.7% of the patients, at significance level of 0.05. Our experiments with various timing constraints show that epileptic stage lengths are an important factor affecting seizure performance. We present a subject-specific seizure prediction method that is robust for unbalanced data and can be generalized to any scalp EEG dataset without the need for subject-specific engineering.",
+    "abstract_found": true,
+    "abstract_source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=31562096",
+    "chinese_translation": "癫痫发作是癫痫网络（epileptic networks）中某一过程在时间与空间维度上演化发展的结果。在本研究中，我们旨在通过评估从多通道脑电图（electroencephalogram，EEG，脑电）信号获得的特征中的时空相关性（spatio-temporal correlation），开发一种可推广的、针对特定患者的癫痫发作预测（patient-specific seizure prediction）方法。采用频带功率（spectral band power）、统计矩（statistical moment）和 Hjorth 参数（Hjorth parameters）来揭示 EEG 信号的频域和时域特征。按照 EEG 通道的拓扑结构（topology），将这些特征转换为一组多色图像序列，并作为卷积神经网络（convolutional neural network，CNN）的输入。本文提出了一种多帧三维卷积神经网络（3D CNN）模型，用于联合评估训练数据中的时间相关性和空间相关性。在来自 CHB-MIT 头皮脑电图（scalp EEG）数据集的 16 名患者数据上进行的测试中，所提出的 3D CNN 模型取得了 85.7% 的灵敏度、0.096/h 的假预测率（false prediction rate）以及 10.5% 的预警时间占比（proportion of time-in-warning）。结果表明，在 0.05 的显著性水平下，对于 93.7% 的患者，所提出方法优于基于泊松分布（Poisson-based）的随机预测器的优势具有统计学意义。我们在多种时序约束（timing constraints）条件下进行的实验表明，癫痫各阶段时长（epileptic stage lengths）是影响癫痫发作预测性能的重要因素。我们提出了一种个体特异性的癫痫发作预测方法，该方法对不平衡数据（unbalanced data）具有稳健性，且无需个体特异性工程（subject-specific engineering）即可推广到任何头皮 EEG 数据集。",
+    "note": "已核实 DOI（Crossref CSL 元数据卷期页 27(11):2284–2293，2019 年 11 月，DOI 302 跳转至 IEEE Xplore document/8848612）与 PMID 31562096（作者 Ahmet Remzi Ozcan、Sarp Erturk）。english_abstract 逐字取自 PubMed 官方 XML 记录，并与 OpenAlex 摘要索引逐词核对完全一致（共 9 句）。chinese_translation 为全部 9 句完整翻译，所有数值（85.7%、0.096/h、10.5%、16 名患者、93.7%、显著性水平 0.05）与数据集、模型名称均已保留。"
+  }
+]

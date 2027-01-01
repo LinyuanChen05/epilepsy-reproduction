@@ -1,0 +1,4149 @@
+{
+  "focal": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ],
+      "date-time": "2026-12-30T23:20:26Z",
+      "timestamp": 1798672826313,
+      "version": "4.11.3"
+    },
+    "reference-count": 37,
+    "publisher": "IEEE",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1109/iccv.2017.324",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          25
+        ]
+      ],
+      "date-time": "2017-12-25T16:51:45Z",
+      "timestamp": 1514220705000
+    },
+    "page": "2999-3007",
+    "source": "Crossref",
+    "is-referenced-by-count": 27792,
+    "title": [
+      "Focal Loss for Dense Object Detection"
+    ],
+    "prefix": "10.1109",
+    "author": [
+      {
+        "given": "Tsung-Yi",
+        "family": "Lin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Priya",
+        "family": "Goyal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ross",
+        "family": "Girshick",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kaiming",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Piotr",
+        "family": "Dollar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref33",
+        "author": "szegedy",
+        "year": "2016",
+        "journal-title": "Inception-v4 inception-resnet and the impact of residual connections on learning"
+      },
+      {
+        "key": "ref32",
+        "article-title": "Learning and Example Selection for Object and Pattern Detection",
+        "author": "sung",
+        "year": "1994",
+        "journal-title": "MIT A I Memo No 1521"
+      },
+      {
+        "key": "ref31",
+        "author": "shrivastava",
+        "year": "2016",
+        "journal-title": "Beyond skip connections Top-down modulation for object detection"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2016.89"
+      },
+      {
+        "key": "ref37",
+        "article-title": "Edge boxes: Locating object proposals from edges",
+        "author": "zitnick",
+        "year": "2014",
+        "journal-title": "ECCV"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2001.990517"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1049/ip-vis:19941301"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11263-013-0620-5"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICCV.2015.169"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2014.81"
+      },
+      {
+        "key": "ref12",
+        "author": "hastie",
+        "year": "2008",
+        "journal-title": "The Elements of Statistical Learning"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICCV.2017.322"
+      },
+      {
+        "key": "ref14",
+        "article-title": "Spatial pyramid pooling in deep convolutional networks for visual recognition",
+        "author": "he",
+        "year": "2014",
+        "journal-title": "ECCV"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2016.90"
+      },
+      {
+        "key": "ref16",
+        "author": "huang",
+        "year": "2017",
+        "journal-title": "Speed/accuracy trade-offs for modern convolutional object detectors"
+      },
+      {
+        "key": "ref17",
+        "article-title": "ImageNet classification with deep convolutional neural networks",
+        "author": "krizhevsky",
+        "year": "2012",
+        "journal-title": "NIPS"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1162/neco.1989.1.4.541"
+      },
+      {
+        "key": "ref19",
+        "article-title": "Feature pyramid networks for object detection",
+        "author": "lin",
+        "year": "2017",
+        "journal-title": "CVPR"
+      },
+      {
+        "key": "ref28",
+        "author": "rowley",
+        "year": "1995",
+        "journal-title": "Human face detection in visual scenes"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2005.177"
+      },
+      {
+        "key": "ref27",
+        "article-title": "Faster R-CNN: Towards real-time object detection with region proposal networks",
+        "author": "ren",
+        "year": "2015",
+        "journal-title": "NIPS"
+      },
+      {
+        "key": "ref3",
+        "article-title": "R-FCN: Object detection via region-based fully convolutional networks",
+        "author": "dai",
+        "year": "2016",
+        "journal-title": "NIPS"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2014.276"
+      },
+      {
+        "key": "ref29",
+        "article-title": "Overfeat: Integrated recognition, localization and detection using convolutional networks",
+        "author": "sermanet",
+        "year": "2014",
+        "journal-title": "ICLRE"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5244/C.23.91"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2010.5539906"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11263-009-0275-4"
+      },
+      {
+        "key": "ref2",
+        "article-title": "Loss max-pooling for semantic image segmentation",
+        "author": "bulo",
+        "year": "2017",
+        "journal-title": "CVPR"
+      },
+      {
+        "key": "ref9",
+        "author": "fu",
+        "year": "2016",
+        "journal-title": "Dssd Deconvolutional single shot detector"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2016.314"
+      },
+      {
+        "key": "ref20",
+        "article-title": "Microsoft COCO: Common objects in context",
+        "author": "lin",
+        "year": "2014",
+        "journal-title": "ECCV"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2015.7298965"
+      },
+      {
+        "key": "ref21",
+        "article-title": "SSD: Single shot multibox detector",
+        "author": "liu",
+        "year": "2016",
+        "journal-title": "ECCV"
+      },
+      {
+        "key": "ref24",
+        "article-title": "Learning to refine object segments",
+        "author": "pinheiro",
+        "year": "2016",
+        "journal-title": "ECCV"
+      },
+      {
+        "key": "ref23",
+        "article-title": "Learning to segment object candidates",
+        "author": "pinheiro",
+        "year": "2015",
+        "journal-title": "NIPS"
+      },
+      {
+        "key": "ref26",
+        "article-title": "YOLO9000: Better, faster, stronger",
+        "author": "redmon",
+        "year": "2017",
+        "journal-title": "CVPR"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CVPR.2016.91"
+      }
+    ],
+    "event": {
+      "name": "2017 IEEE International Conference on Computer Vision (ICCV)",
+      "location": "Venice",
+      "start": {
+        "date-parts": [
+          [
+            2017,
+            10,
+            22
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2017,
+            10,
+            29
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2017 IEEE International Conference on Computer Vision (ICCV)"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/8234942/8237262/08237586.pdf?arnumber=8237586",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          25
+        ]
+      ],
+      "date-time": "2022-01-25T18:09:10Z",
+      "timestamp": 1643134150000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/8237586/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "references-count": 37,
+    "URL": "https://doi.org/10.1109/iccv.2017.324",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    }
+  },
+  "kuhlmann2018": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ],
+      "date-time": "2026-12-17T12:30:21Z",
+      "timestamp": 1797510621492,
+      "version": "4.11.3"
+    },
+    "reference-count": 221,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "10",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              8,
+              21
+            ]
+          ],
+          "date-time": "2018-08-21T00:00:00Z",
+          "timestamp": 1534809600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nat Rev Neurol"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41582-018-0055-2",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          21
+        ]
+      ],
+      "date-time": "2018-08-21T08:33:52Z",
+      "timestamp": 1534840432000
+    },
+    "page": "618-630",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 448,
+    "title": [
+      "Seizure prediction — ready for a new era"
+    ],
+    "prefix": "10.1038",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5108-6348",
+        "authenticated-orcid": false,
+        "given": "Levin",
+        "family": "Kuhlmann",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5529-8559",
+        "authenticated-orcid": false,
+        "given": "Klaus",
+        "family": "Lehnertz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark P.",
+        "family": "Richardson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Björn",
+        "family": "Schelter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7830-0052",
+        "authenticated-orcid": false,
+        "given": "Hitten P.",
+        "family": "Zaveri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          21
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "55_CR1",
+        "doi-asserted-by": "crossref",
+        "first-page": "31",
+        "DOI": "10.1016/j.eplepsyres.2009.03.003",
+        "volume": "85",
+        "author": "PN Banerjee",
+        "year": "2009",
+        "unstructured": "Banerjee, P. N., Filippi, D. & Allen Hauser, W. The descriptive epidemiology of epilepsy-a review. Epilepsy Res. 85, 31–45 (2009).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR2",
+        "doi-asserted-by": "crossref",
+        "first-page": "919",
+        "DOI": "10.1056/NEJMra1004418",
+        "volume": "365",
+        "author": "P Kwan",
+        "year": "2011",
+        "unstructured": "Kwan, P., Schachter, S. C. & Brodie, M. J. Drug-resistant epilepsy. N. Engl. J. Med. 365, 919–926 (2011).",
+        "journal-title": "N. Engl. J. Med."
+      },
+      {
+        "key": "55_CR3",
+        "doi-asserted-by": "crossref",
+        "first-page": "e271",
+        "DOI": "10.3399/bjgp11X572463",
+        "volume": "61",
+        "author": "L Ridsdale",
+        "year": "2011",
+        "unstructured": "Ridsdale, L., Charlton, J., Ashworth, M., Richardson, M. P. & Gulliford, M. C. Epilepsy mortality and risk factors for death in epilepsy: a population-based study. Br. J. Gen. Pract. 61, e271–e278 (2011).",
+        "journal-title": "Br. J. Gen. Pract."
+      },
+      {
+        "key": "55_CR4",
+        "doi-asserted-by": "crossref",
+        "first-page": "ENEURO. 0349–03",
+        "DOI": "10.1523/ENEURO.0349-17.2017",
+        "volume": "4",
+        "author": "SB Dumanis",
+        "year": "2017",
+        "unstructured": "Dumanis, S. B., French, J. A., Bernard, C., Worrell, G. A. & Fureman, B. E. Seizure forecasting from idea to reality. Outcomes of the My Seizure Gauge Epilepsy Innovation Institute Workshop. eNeuro 4, ENEURO. 0349–0317.2017 (2017).",
+        "journal-title": "eNeuro"
+      },
+      {
+        "key": "55_CR5",
+        "unstructured": "Epilepsy-Foundation. Ei2 community survey. Epilepsy-Foundation https://www.epilepsy.com/make-difference/research-and-new-therapies/innovation/epilepsy-innovation-institute/seizure-gauge (2016)."
+      },
+      {
+        "key": "55_CR6",
+        "doi-asserted-by": "crossref",
+        "first-page": "140",
+        "DOI": "10.1590/S0004-282X2012000200013",
+        "volume": "70",
+        "author": "R Nickel",
+        "year": "2012",
+        "unstructured": "Nickel, R. et al. Quality of life issues and occupational performance of persons with epilepsy. Arq. Neuropsiquiatr. 70, 140–144 (2012).",
+        "journal-title": "Arq. Neuropsiquiatr."
+      },
+      {
+        "key": "55_CR7",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.1016/S0920-1211(00)00126-1",
+        "volume": "41",
+        "author": "RS Fisher",
+        "year": "2000",
+        "unstructured": "Fisher, R. S. et al. The impact of epilepsy from the patient’s perspective I. Descriptions and subjective perceptions. Epilepsy Res. 41, 39–51 (2000).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR8",
+        "doi-asserted-by": "crossref",
+        "first-page": "314",
+        "DOI": "10.1093/brain/awl241",
+        "volume": "130",
+        "author": "F Mormann",
+        "year": "2007",
+        "unstructured": "Mormann, F., Andrzejak, R. G., Elger, C. E. & Lehnertz, K. Seizure prediction: the long and winding road. Brain 130, 314–333 (2007).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR9",
+        "doi-asserted-by": "crossref",
+        "first-page": "563",
+        "DOI": "10.1016/S1474-4422(13)70075-9",
+        "volume": "12",
+        "author": "MJ Cook",
+        "year": "2013",
+        "unstructured": "Cook, M. J. et al. Prediction of seizure likelihood with a long-term, implanted seizure advisory system in patients with drug-resistant epilepsy: a first-in-man study. Lancet Neurol. 12, 563–571 (2013).",
+        "journal-title": "Lancet Neurol."
+      },
+      {
+        "key": "55_CR10",
+        "doi-asserted-by": "crossref",
+        "first-page": "220",
+        "DOI": "10.1097/WNP.0000000000000149",
+        "volume": "32",
+        "author": "L Kuhlmann",
+        "year": "2015",
+        "unstructured": "Kuhlmann, L., Grayden, D. B., Wendling, F. & Schiff, S. J. Role of multiple-scale modeling of epilepsy in seizure forecasting. J. Clin. Neurophysiol. 32, 220–226 (2015).",
+        "journal-title": "J. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR11",
+        "doi-asserted-by": "crossref",
+        "first-page": "392",
+        "DOI": "10.1088/1741-2560/5/4/004",
+        "volume": "5",
+        "author": "DE Snyder",
+        "year": "2008",
+        "unstructured": "Snyder, D. E., Echauz, J., Grimes, D. B. & Litt, B. The statistics of a practical seizure warning system. J. Neural Eng. 5, 392–401 (2008).",
+        "journal-title": "J. Neural Eng."
+      },
+      {
+        "key": "55_CR12",
+        "doi-asserted-by": "crossref",
+        "first-page": "318",
+        "DOI": "10.1016/S1525-5050(03)00105-7",
+        "volume": "4",
+        "author": "M Winterhalder",
+        "year": "2003",
+        "unstructured": "Winterhalder, M. et al. The seizure prediction characteristic: a general framework to assess and compare seizure prediction methods. Epilepsy Behav. 4, 318–325 (2003).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR13",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Kuhlmann, L. et al. Epilepsyecosystem.org: crowd-sourcing reproducible seizure prediction with long-term human intracranial EEG. Brain https://doi.org/10.1093/brain/awy210 (2018).",
+        "DOI": "10.1093/brain/awy210"
+      },
+      {
+        "key": "55_CR14",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0121182",
+        "volume": "10",
+        "author": "K Gadhoumi",
+        "year": "2015",
+        "unstructured": "Gadhoumi, K., Gotman, J. & Lina, J. M. Scale invariance properties of intracerebral EEG improve seizure prediction in mesial temporal lobe epilepsy. PLOS One 10, e0121182 (2015).",
+        "journal-title": "PLOS One"
+      },
+      {
+        "key": "55_CR15",
+        "doi-asserted-by": "crossref",
+        "first-page": "2169",
+        "DOI": "10.1093/brain/awx173",
+        "volume": "140",
+        "author": "PJ Karoly",
+        "year": "2017",
+        "unstructured": "Karoly, P. J. et al. The circadian profile of epilepsy improves seizure forecasting. Brain 140, 2169–2182 (2017).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR16",
+        "doi-asserted-by": "crossref",
+        "first-page": "103",
+        "DOI": "10.1016/j.ebiom.2017.11.032",
+        "volume": "27",
+        "author": "I Kiral-Kornek",
+        "year": "2018",
+        "unstructured": "Kiral-Kornek, I. et al. Epileptic seizure prediction using big data and deep learning: toward a mobile system. Ebiomedicine 27, 103–111 (2018).",
+        "journal-title": "Ebiomedicine"
+      },
+      {
+        "key": "55_CR17",
+        "doi-asserted-by": "crossref",
+        "first-page": "104",
+        "DOI": "10.1016/j.neunet.2018.04.018",
+        "volume": "105",
+        "author": "Nhan Duy Truong",
+        "year": "2018",
+        "unstructured": "Truong, N. D. et al. Convolutional neural network for seizure prediction using intracranial and scalp electroencephalogram. Neural Netw. 105, 104–111 (2018).",
+        "journal-title": "Neural Networks"
+      },
+      {
+        "key": "55_CR18",
+        "doi-asserted-by": "crossref",
+        "first-page": "214",
+        "DOI": "10.1016/j.eplepsyres.2010.07.014",
+        "volume": "91",
+        "author": "L Kuhlmann",
+        "year": "2010",
+        "unstructured": "Kuhlmann, L. et al. Patient-specific bivariate-synchrony-based seizure prediction for short prediction horizons. Epi. Res. 91, 214–231 (2010).",
+        "journal-title": "Epi. Res."
+      },
+      {
+        "key": "55_CR19",
+        "doi-asserted-by": "crossref",
+        "first-page": "013108",
+        "DOI": "10.1063/1.2137623",
+        "volume": "16",
+        "author": "B Schelter",
+        "year": "2006",
+        "unstructured": "Schelter, B. et al. Testing statistical significance of multivariate time series analysis techniques for epileptic seizure prediction. Chaos 16, 013108 (2006).",
+        "journal-title": "Chaos"
+      },
+      {
+        "key": "55_CR20",
+        "doi-asserted-by": "crossref",
+        "first-page": "010901",
+        "DOI": "10.1103/PhysRevE.67.010901",
+        "volume": "67",
+        "author": "RG Andrzejak",
+        "year": "2003",
+        "unstructured": "Andrzejak, R. G. et al. Testing the null hypothesis of the nonexistence of a preseizure state. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 67, 010901 (2003).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR21",
+        "doi-asserted-by": "crossref",
+        "first-page": "1465",
+        "DOI": "10.1016/j.clinph.2009.05.019",
+        "volume": "120",
+        "author": "RG Andrzejak",
+        "year": "2009",
+        "unstructured": "Andrzejak, R. G., Chicharro, D., Elger, C. E. & Mormann, F. Seizure prediction: any better than chance? Clin. Neurophysiol. 120, 1465–1478 (2009).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR22",
+        "doi-asserted-by": "crossref",
+        "first-page": "061915",
+        "DOI": "10.1103/PhysRevE.69.061915",
+        "volume": "69",
+        "author": "T Kreuz",
+        "year": "2004",
+        "unstructured": "Kreuz, T. et al. Measure profile surrogates: a method to validate the performance of epileptic seizure prediction algorithms. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 69, 061915 (2004).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR23",
+        "doi-asserted-by": "crossref",
+        "first-page": "493",
+        "DOI": "10.1016/j.clinph.2004.08.020",
+        "volume": "116",
+        "author": "K Lehnertz",
+        "year": "2005",
+        "unstructured": "Lehnertz, K. & Litt, B. The first international collaborative workshop on seizure prediction: summary and data description. Clin. Neurophysiol. 116, 493–505 (2005).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR24",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1016/j.cmpb.2010.08.011",
+        "volume": "106",
+        "author": "M Ihle",
+        "year": "2012",
+        "unstructured": "Ihle, M. et al. EPILEPSIAE–a European epilepsy database. Comput. Methods Programs Biomed. 106, 127–138 (2012).",
+        "journal-title": "Comput. Methods Programs Biomed."
+      },
+      {
+        "key": "55_CR25",
+        "doi-asserted-by": "crossref",
+        "first-page": "1669",
+        "DOI": "10.1111/j.1528-1167.2012.03564.x",
+        "volume": "53",
+        "author": "J Klatt",
+        "year": "2012",
+        "unstructured": "Klatt, J. et al. The EPILEPSIAE database: an extensive electroencephalography database of epilepsy patients. Epilepsia 53, 1669–1676 (2012).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR26",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1097/WNP.0000000000000159",
+        "volume": "32",
+        "author": "JB Wagenaar",
+        "year": "2015",
+        "unstructured": "Wagenaar, J. B. et al. Collaborating and sharing data in epilepsy research. J. Clin. Neurophysiol. 32, 235–239 (2015).",
+        "journal-title": "J. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR27",
+        "doi-asserted-by": "crossref",
+        "first-page": "1175",
+        "DOI": "10.1016/j.neuroimage.2015.05.075",
+        "volume": "124",
+        "author": "LG Kini",
+        "year": "2016",
+        "unstructured": "Kini, L. G., Davis, K. A. & Wagenaar, J. B. Data integration: combined imaging and electrophysiology data in the cloud. Neuroimage 124, 1175–1181 (2016).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR28",
+        "doi-asserted-by": "crossref",
+        "first-page": "2058",
+        "DOI": "10.1111/j.1528-1167.2006.00848.x",
+        "volume": "47",
+        "author": "B Schelter",
+        "year": "2006",
+        "unstructured": "Schelter, B. et al. Do false predictions of seizures depend on the state of vigilance? A report from two seizure-prediction methods and proposed remedies. Epilepsia 47, 2058–2070 (2006).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR29",
+        "doi-asserted-by": "crossref",
+        "first-page": "167",
+        "DOI": "10.1097/WCO.0000000000000429",
+        "volume": "30",
+        "author": "DR Freestone",
+        "year": "2017",
+        "unstructured": "Freestone, D. R., Karoly, P. J. & Cook, M. J. A forward-looking review of seizure prediction. Curr. Opin. Neurol. 30, 167–173 (2017).",
+        "journal-title": "Curr. Opin. Neurol."
+      },
+      {
+        "key": "55_CR30",
+        "first-page": "217",
+        "volume": "5",
+        "author": "MJ Cook",
+        "year": "2014",
+        "unstructured": "Cook, M. J. et al. The dynamics of the epileptic brain reveal long-memory processes. Front. Neurol. 5, 217 (2014).",
+        "journal-title": "Front. Neurol."
+      },
+      {
+        "key": "55_CR31",
+        "doi-asserted-by": "crossref",
+        "first-page": "359",
+        "DOI": "10.1111/epi.13291",
+        "volume": "57",
+        "author": "MJ Cook",
+        "year": "2016",
+        "unstructured": "Cook, M. J. et al. Human focal seizures are characterized by populations of fixed duration and interval. Epilepsia 57, 359–368 (2016).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR32",
+        "doi-asserted-by": "crossref",
+        "first-page": "181",
+        "DOI": "10.1097/WNP.0000000000000184",
+        "volume": "32",
+        "author": "BJ Gluckman",
+        "year": "2015",
+        "unstructured": "Gluckman, B. J. & Schevon, C. A. Seizure prediction 6: from mechanisms to engineered interventions for epilepsy. J. Clin. Neurophysiol. 32, 181–187 (2015).",
+        "journal-title": "J. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR33",
+        "doi-asserted-by": "crossref",
+        "first-page": "1702001",
+        "DOI": "10.1142/S0129065717020014",
+        "volume": "27",
+        "author": "L Kuhlmann",
+        "year": "2017",
+        "unstructured": "Kuhlmann, L., Grayden, D. B. & Cook, M. J. Special issue on epilepsy mechanisms, models, prediction and control. Int. J. Neural Syst. 27, 1702001 (2017).",
+        "journal-title": "Int. J. Neural Syst."
+      },
+      {
+        "key": "55_CR34",
+        "unstructured": "Osorio, I., Zaveri, H. P., Frei, M. G. & Arthurs, S. Epilepsy: The Intersection of Neurosciences, Biology, Mathematics, Engineering, and Physics (CRC Press, 2011)."
+      },
+      {
+        "key": "55_CR35",
+        "doi-asserted-by": "crossref",
+        "first-page": "229",
+        "DOI": "10.1016/j.eplepsyres.2011.10.027",
+        "volume": "97",
+        "author": "MP Richardson",
+        "year": "2011",
+        "unstructured": "Richardson, M. P. & Jefferys, J. G. Introduction — epilepsy research UK workshop 2010 on “preictal phenomena”. Epilepsy Res. 97, 229–230 (2011).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR36",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Schelter, B., Timmer, J. & Schulze-Bonhage, A. Seizure Prediction in Epilepsy: from Basic Mechanisms to Clinical Applications (John Wiley & Sons, 2008).",
+        "DOI": "10.1002/9783527625192"
+      },
+      {
+        "key": "55_CR37",
+        "unstructured": "Tetzlaff, R., Elger, C. E. & Lehnertz, K. Recent Advances in Predicting and Preventing Epileptic Seizures (World Scientific, 2013)."
+      },
+      {
+        "key": "55_CR38",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.yebeh.2010.06.008",
+        "volume": "19",
+        "author": "HP Zaveri",
+        "year": "2010",
+        "unstructured": "Zaveri, H. P., Frei, M. G., Arthurs, S. & Osorio, I. Seizure prediction: the Fourth International Workshop. Epilepsy Behav. 19, 1–3 (2010).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR39",
+        "doi-asserted-by": "crossref",
+        "first-page": "1713",
+        "DOI": "10.1093/brain/aww045",
+        "volume": "139",
+        "author": "BH Brinkmann",
+        "year": "2016",
+        "unstructured": "Brinkmann, B. H. et al. Crowdsourcing reproducible seizure forecasting in human and canine epilepsy. Brain 139, 1713–1722 (2016).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR40",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0081920",
+        "volume": "9",
+        "author": "JJ Howbert",
+        "year": "2014",
+        "unstructured": "Howbert, J. J. et al. Forecasting seizures in dogs with naturally occurring epilepsy. PLOS One 9, e81920 (2014).",
+        "journal-title": "PLOS One"
+      },
+      {
+        "key": "55_CR41",
+        "doi-asserted-by": "crossref",
+        "first-page": "1066",
+        "DOI": "10.1093/brain/aww019",
+        "volume": "139",
+        "author": "PJ Karoly",
+        "year": "2016",
+        "unstructured": "Karoly, P. J. et al. Interictal spikes and epileptic seizures: their relationship and underlying rhythmicity. Brain 139, 1066–1078 (2016).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR42",
+        "doi-asserted-by": "crossref",
+        "first-page": "1027",
+        "DOI": "10.1111/epi.14065",
+        "volume": "59",
+        "author": "DE Payne",
+        "year": "2018",
+        "unstructured": "Payne, D. E. et al. Postictal suppression and seizure durations: a patient-specific, long-term iEEG analysis. Epilepsia 59, 1027–1036 (2018).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR43",
+        "doi-asserted-by": "crossref",
+        "first-page": "543",
+        "DOI": "10.1016/0013-4694(83)90022-6",
+        "volume": "56",
+        "author": "HH Lange",
+        "year": "1983",
+        "unstructured": "Lange, H. H., Lieb, J. P., Engel, J. Jr & Crandall, P. H. Temporo-spatial patterns of pre-ictal spike activity in human temporal lobe epilepsy. Electroencephalogr. Clin. Neurophysiol. 56, 543–555 (1983).",
+        "journal-title": "Electroencephalogr. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR44",
+        "doi-asserted-by": "crossref",
+        "first-page": "153",
+        "DOI": "10.1016/0013-4694(91)90054-8",
+        "volume": "79",
+        "author": "A Katz",
+        "year": "1991",
+        "unstructured": "Katz, A., Marks, D. A., McCarthy, G. & Spencer, S. S. Does interictal spiking change prior to seizures? Electroencephalogr. Clin. Neurophysiol. 79, 153–156 (1991).",
+        "journal-title": "Electroencephalogr. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR45",
+        "doi-asserted-by": "crossref",
+        "first-page": "573",
+        "DOI": "10.1017/S031716710003273X",
+        "volume": "18",
+        "author": "J Gotman",
+        "year": "1991",
+        "unstructured": "Gotman, J. Relationships between interictal spiking and seizures - human and experimental-evidence. Can. J. Neurol. Sci. 18, 573–576 (1991).",
+        "journal-title": "Can. J. Neurol. Sci."
+      },
+      {
+        "key": "55_CR46",
+        "doi-asserted-by": "crossref",
+        "first-page": "1309",
+        "DOI": "10.1111/j.1528-1157.1998.tb01329.x",
+        "volume": "39",
+        "author": "BA Malow",
+        "year": "1998",
+        "unstructured": "Malow, B. A., Lin, X., Kushwaha, R. & Aldrich, M. S. Interictal spiking increases with sleep depth in temporal lobe epilepsy. Epilepsia 39, 1309–1316 (1998).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR47",
+        "doi-asserted-by": "crossref",
+        "first-page": "880",
+        "DOI": "10.1109/TNSRE.2013.2282153",
+        "volume": "21",
+        "author": "S Li",
+        "year": "2013",
+        "unstructured": "Li, S., Zhou, W., Yuan, Q. & Liu, Y. Seizure prediction using spike rate of intracranial EEG. IEEE Trans. Neural Syst. Rehabil. Eng. 21, 880–886 (2013).",
+        "journal-title": "IEEE Trans. Neural Syst. Rehabil. Eng."
+      },
+      {
+        "key": "55_CR48",
+        "doi-asserted-by": "crossref",
+        "first-page": "156",
+        "DOI": "10.1684/epd.2015.0748",
+        "volume": "17",
+        "author": "VS Wasade",
+        "year": "2015",
+        "unstructured": "Wasade, V. S. et al. Intracranial electrographic analysis of preictal spiking and ictal onset in uni- and bitemporal epilepsy. Epileptic Disord. 17, 156–164 (2015).",
+        "journal-title": "Epileptic Disord."
+      },
+      {
+        "key": "55_CR49",
+        "doi-asserted-by": "crossref",
+        "first-page": "3180",
+        "DOI": "10.1016/j.clinph.2016.05.014",
+        "volume": "127",
+        "author": "II Goncharova",
+        "year": "2016",
+        "unstructured": "Goncharova, I. I. et al. The relationship between seizures, interictal spikes and antiepileptic drugs. Clin. Neurophysiol. 127, 3180–3186 (2016).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR50",
+        "doi-asserted-by": "crossref",
+        "first-page": "2575",
+        "DOI": "10.1111/j.1528-1167.2009.02258.x",
+        "volume": "50",
+        "author": "II Goncharova",
+        "year": "2009",
+        "unstructured": "Goncharova, I. I., Zaveri, H. P., Duckrow, R. B., Novotny, E. J. & Spencer, S. S. Spatial distribution of intracranially recorded spikes in medial and lateral temporal epilepsies. Epilepsia 50, 2575–2585 (2009).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR51",
+        "doi-asserted-by": "crossref",
+        "first-page": "2119",
+        "DOI": "10.1016/j.clinph.2013.05.027",
+        "volume": "124",
+        "author": "II Goncharova",
+        "year": "2013",
+        "unstructured": "Goncharova, I. I. et al. Intracranially recorded interictal spikes: relation to seizure onset area and effect of medication and time of day. Clin. Neurophysiol. 124, 2119–2128 (2013).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR52",
+        "doi-asserted-by": "crossref",
+        "first-page": "1881",
+        "DOI": "10.1111/j.1528-1167.2008.01641.x",
+        "volume": "49",
+        "author": "SS Spencer",
+        "year": "2008",
+        "unstructured": "Spencer, S. S., Goncharova, I. I., Duckrow, R. B., Novotny, E. J. & Zaveri, H. P. Interictal spikes on intracranial recording: behavior, physiology, and implications. Epilepsia 49, 1881–1892 (2008).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR53",
+        "doi-asserted-by": "crossref",
+        "first-page": "3176",
+        "DOI": "10.1016/j.clinph.2016.06.019",
+        "volume": "127",
+        "author": "B Abou-Khalil",
+        "year": "2016",
+        "unstructured": "Abou-Khalil, B. The ambiguous relationship between spikes and seizures. Clin. Neurophysiol. 127, 3176–3177 (2016).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR54",
+        "doi-asserted-by": "crossref",
+        "first-page": "88",
+        "DOI": "10.1038/s41467-017-02577-y",
+        "volume": "9",
+        "author": "MO Baud",
+        "year": "2018",
+        "unstructured": "Baud, M. O. et al. Multi-day rhythms modulate seizure risk in epilepsy. Nat. Commun. 9, 88 (2018).",
+        "journal-title": "Nature Commun."
+      },
+      {
+        "key": "55_CR55",
+        "doi-asserted-by": "crossref",
+        "first-page": "S2",
+        "DOI": "10.1016/j.yebeh.2011.08.025",
+        "volume": "22",
+        "author": "J Gotman",
+        "year": "2011",
+        "unstructured": "Gotman, J. A few thoughts on “what is a seizure?”. Epilepsy Behav. 22, S2–S3 (2011).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR56",
+        "doi-asserted-by": "crossref",
+        "first-page": "367",
+        "DOI": "10.1038/nn.3947",
+        "volume": "18",
+        "author": "K Staley",
+        "year": "2015",
+        "unstructured": "Staley, K. Molecular mechanisms of epilepsy. Nat. Neurosci. 18, 367–372 (2015).",
+        "journal-title": "Nat. Neurosci."
+      },
+      {
+        "key": "55_CR57",
+        "doi-asserted-by": "crossref",
+        "first-page": "e166",
+        "DOI": "10.1111/j.1528-1167.2012.03560.x",
+        "volume": "53",
+        "author": "JR Terry",
+        "year": "2012",
+        "unstructured": "Terry, J. R., Benjamin, O. & Richardson, M. P. Seizure generation: the role of nodes and networks. Epilepsia 53, e166–e169 (2012).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "issue": "Suppl. 9",
+        "key": "55_CR58",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1111/j.1528-1167.2005.00311.x",
+        "volume": "46",
+        "author": "H Blumenfeld",
+        "year": "2005",
+        "unstructured": "Blumenfeld, H. Cellular and network mechanisms of spike-wave seizures. Epilepsia 46 (Suppl. 9), 21–33 (2005).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR59",
+        "doi-asserted-by": "crossref",
+        "first-page": "140",
+        "DOI": "10.1016/j.neuroimage.2006.11.009",
+        "volume": "35",
+        "author": "CA Schevon",
+        "year": "2007",
+        "unstructured": "Schevon, C. A. et al. Cortical abnormalities in epilepsy revealed by local EEG synchrony. Neuroimage 35, 140–148 (2007).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR60",
+        "doi-asserted-by": "crossref",
+        "first-page": "269",
+        "DOI": "10.1111/j.1528-1167.2007.01266.x",
+        "volume": "49",
+        "author": "GJ Ortega",
+        "year": "2008",
+        "unstructured": "Ortega, G. J., Menendez de la Prida, L., Sola, R. G. & Pastor, J. Synchronization clusters of interictal activity in the lateral temporal cortex of epileptic patients: intraoperative electrocorticographic analysis. Epilepsia 49, 269–280 (2008).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR61",
+        "doi-asserted-by": "crossref",
+        "first-page": "358",
+        "DOI": "10.1016/j.jneumeth.2010.10.011",
+        "volume": "194",
+        "author": "T Gazit",
+        "year": "2011",
+        "unstructured": "Gazit, T. et al. Time-frequency characterization of electrocorticographic recordings of epileptic patients using frequency-entropy similarity: a comparison to other bi-variate measures. J. Neurosci. Methods 194, 358–373 (2011).",
+        "journal-title": "J. Neurosci. Methods"
+      },
+      {
+        "key": "55_CR62",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0041799",
+        "volume": "7",
+        "author": "A Palmigiano",
+        "year": "2012",
+        "unstructured": "Palmigiano, A., Pastor, J., Garcia de Sola, R. & Ortega, G. J. Stability of synchronization clusters and seizurability in temporal lobe epilepsy. PLOS One 7, e41799 (2012).",
+        "journal-title": "PLOS One"
+      },
+      {
+        "key": "55_CR63",
+        "doi-asserted-by": "crossref",
+        "first-page": "528",
+        "DOI": "10.1097/00004691-199911000-00005",
+        "volume": "16",
+        "author": "VL Towle",
+        "year": "1999",
+        "unstructured": "Towle, V. L., Carder, R. K., Khorasani, L. & Lindberg, D. Electrocorticographic coherence patterns. J. Clin. Neurophysiol. 16, 528–547 (1999).",
+        "journal-title": "J. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR64",
+        "doi-asserted-by": "crossref",
+        "first-page": "30",
+        "DOI": "10.1016/S0013-4694(97)00082-5",
+        "volume": "106",
+        "author": "VL Towle",
+        "year": "1998",
+        "unstructured": "Towle, V. L. et al. Identification of the sensory/motor area and pathologic regions using ECoG coherence. Electroencephalogr. Clin. Neurophysiol. 106, 30–39 (1998).",
+        "journal-title": "Electroencephalogr. Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR65",
+        "doi-asserted-by": "crossref",
+        "first-page": "891",
+        "DOI": "10.1097/WNR.0b013e32832c78e0",
+        "volume": "20",
+        "author": "HP Zaveri",
+        "year": "2009",
+        "unstructured": "Zaveri, H. P. et al. Localization-related epilepsy exhibits significant connectivity away from the seizure-onset area. Neuroreport 20, 891–895 (2009).",
+        "journal-title": "Neuroreport"
+      },
+      {
+        "key": "55_CR66",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Zaveri, H. P., Pincus, S. M., Goncharova, I. I., Duckrow, R. B. & Spencer, S. S. Large scale brain networks in epilepsy. Proc. of SPIE. 70740T https://doi.org/10.1117/12.801365 (2008).",
+        "DOI": "10.1117/12.801365"
+      },
+      {
+        "key": "55_CR67",
+        "doi-asserted-by": "crossref",
+        "first-page": "4",
+        "DOI": "10.1016/j.yebeh.2010.06.009",
+        "volume": "19",
+        "author": "MG Frei",
+        "year": "2010",
+        "unstructured": "Frei, M. G. et al. Controversies in epilepsy: debates held during the Fourth International Workshop on Seizure Prediction. Epilepsy Behav. 19, 4–16 (2010).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR68",
+        "doi-asserted-by": "crossref",
+        "first-page": "3530",
+        "DOI": "10.1152/jn.00368.2010",
+        "volume": "104",
+        "author": "CP Warren",
+        "year": "2010",
+        "unstructured": "Warren, C. P. et al. Synchrony in normal and focal epileptic brain: the seizure onset zone is functionally disconnected. J. Neurophysiol. 104, 3530–3539 (2010).",
+        "journal-title": "J. Neurophysiol."
+      },
+      {
+        "key": "55_CR69",
+        "doi-asserted-by": "crossref",
+        "first-page": "591",
+        "DOI": "10.1016/j.neuroimage.2012.03.090",
+        "volume": "61",
+        "author": "G Varotto",
+        "year": "2012",
+        "unstructured": "Varotto, G., Tassi, L., Franceschetti, S., Spreafico, R. & Panzica, F. Epileptogenic networks of type II focal cortical dysplasia: a stereo-EEG study. Neuroimage 61, 591–598 (2012).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR70",
+        "doi-asserted-by": "crossref",
+        "first-page": "402",
+        "DOI": "10.1111/epi.13657",
+        "volume": "58",
+        "author": "SB Tomlinson",
+        "year": "2017",
+        "unstructured": "Tomlinson, S. B., Porter, B. E. & Marsh, E. D. Interictal network synchrony and local heterogeneity predict epilepsy surgery outcome among pediatric patients. Epilepsia 58, 402–411 (2017).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR71",
+        "doi-asserted-by": "crossref",
+        "first-page": "319",
+        "DOI": "10.1093/brain/aww299",
+        "volume": "140",
+        "author": "N Sinha",
+        "year": "2017",
+        "unstructured": "Sinha, N. et al. Predicting neurosurgical outcomes in focal epilepsy patients using computational modelling. Brain 140, 319–332 (2017).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR72",
+        "doi-asserted-by": "crossref",
+        "first-page": "254",
+        "DOI": "10.1093/brain/aww332",
+        "volume": "140",
+        "author": "TL Eissa",
+        "year": "2017",
+        "unstructured": "Eissa, T. L. & Schevon, C. A. The role of computational modelling in seizure localization. Brain 140, 254–256 (2017).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR73",
+        "doi-asserted-by": "crossref",
+        "first-page": "2269",
+        "DOI": "10.1212/WNL.0000000000001068",
+        "volume": "83",
+        "author": "HW Lee",
+        "year": "2014",
+        "unstructured": "Lee, H. W. et al. Altered functional connectivity in seizure onset zones revealed by fMRI intrinsic connectivity. Neurology 83, 2269–2277 (2014).",
+        "journal-title": "Neurology"
+      },
+      {
+        "key": "55_CR74",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.3389/fneur.2013.00039",
+        "volume": "4",
+        "author": "RT Constable",
+        "year": "2013",
+        "unstructured": "Constable, R. T. et al. Potential use and challenges of functional connectivity mapping in intractable epilepsy. Front. Neurol. 4, 39 (2013).",
+        "journal-title": "Front. Neurol."
+      },
+      {
+        "key": "55_CR75",
+        "doi-asserted-by": "crossref",
+        "first-page": "129",
+        "DOI": "10.1016/j.jneumeth.2011.04.020",
+        "volume": "199",
+        "author": "X Zhang",
+        "year": "2011",
+        "unstructured": "Zhang, X. et al. Social network theory applied to resting-state fMRI connectivity data in the identification of epilepsy networks with iterative feature selection. J. Neurosci. Methods 199, 129–139 (2011).",
+        "journal-title": "J. Neurosci. Methods"
+      },
+      {
+        "key": "55_CR76",
+        "doi-asserted-by": "crossref",
+        "first-page": "1733",
+        "DOI": "10.1111/j.1528-1167.2011.03191.x",
+        "volume": "52",
+        "author": "M Negishi",
+        "year": "2011",
+        "unstructured": "Negishi, M., Martuzzi, R., Novotny, E. J., Spencer, D. D. & Constable, R. T. Functional MRI connectivity as a predictor of the surgical outcome of epilepsy. Epilepsia 52, 1733–1740 (2011).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR77",
+        "doi-asserted-by": "crossref",
+        "first-page": "1110",
+        "DOI": "10.1111/j.1528-1167.2011.02990.x",
+        "volume": "52",
+        "author": "K Elisevich",
+        "year": "2011",
+        "unstructured": "Elisevich, K. et al. An assessment of MEG coherence imaging in the study of temporal lobe epilepsy. Epilepsia 52, 1110–1119 (2011).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR78",
+        "doi-asserted-by": "crossref",
+        "first-page": "137",
+        "DOI": "10.1111/epi.13622",
+        "volume": "58",
+        "author": "IA Nissen",
+        "year": "2017",
+        "unstructured": "Nissen, I. A. et al. Identifying the epileptogenic zone in interictal resting-state MEG source-space networks. Epilepsia 58, 137–148 (2017).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR79",
+        "doi-asserted-by": "crossref",
+        "first-page": "949",
+        "DOI": "10.1111/epi.13002",
+        "volume": "56",
+        "author": "DJ Englot",
+        "year": "2015",
+        "unstructured": "Englot, D. J. et al. Epileptogenic zone localization using magnetoencephalography predicts seizure freedom in epilepsy surgery. Epilepsia 56, 949–958 (2015).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR80",
+        "doi-asserted-by": "crossref",
+        "first-page": "2249",
+        "DOI": "10.1093/brain/awv130",
+        "volume": "138",
+        "author": "DJ Englot",
+        "year": "2015",
+        "unstructured": "Englot, D. J. et al. Global and regional functional connectivity maps of neural oscillations in focal epilepsy. Brain 138, 2249–2262 (2015).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR81",
+        "doi-asserted-by": "crossref",
+        "first-page": "1546",
+        "DOI": "10.1111/epi.13510",
+        "volume": "57",
+        "author": "DJ Englot",
+        "year": "2016",
+        "unstructured": "Englot, D. J., Konrad, P. E. & Morgan, V. L. Regional and global connectivity disturbances in focal epilepsy, related neurocognitive sequelae, and potential mechanistic underpinnings. Epilepsia 57, 1546–1557 (2016).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR82",
+        "volume": "6",
+        "author": "H Dickten",
+        "year": "2016",
+        "unstructured": "Dickten, H., Porz, S., Elger, C. E. & Lehnertz, K. Weighted and directed interactions in evolving large-scale epileptic brain networks. Sci. Rep. 6, 34824 (2016).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "55_CR83",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/srep24584",
+        "volume": "6",
+        "author": "K Lehnertz",
+        "year": "2016",
+        "unstructured": "Lehnertz, K., Dickten, H., Porz, S., Helmstaedter, C. & Elger, C. E. Predictability of uncontrollable multifocal seizures - towards new treatment options. Sci. Rep. 6, 24584 (2016).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "55_CR84",
+        "doi-asserted-by": "crossref",
+        "first-page": "77",
+        "DOI": "10.1016/j.eplepsyres.2007.06.013",
+        "volume": "76",
+        "author": "S Sunderam",
+        "year": "2007",
+        "unstructured": "Sunderam, S., Osorio, I. & Frei, M. G. Epileptic seizures are temporally interdependent under certain conditions. Epilepsy Res. 76, 77–84 (2007).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR85",
+        "doi-asserted-by": "crossref",
+        "first-page": "1747",
+        "DOI": "10.1016/j.clinph.2008.04.005",
+        "volume": "119",
+        "author": "G Ouyang",
+        "year": "2008",
+        "unstructured": "Ouyang, G., Li, X., Dang, C. & Richards, D. A. Using recurrence plot for determinism analysis of EEG recordings in genetic absence epilepsy rats. Clin. Neurophysiol. 119, 1747–1755 (2008).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR86",
+        "doi-asserted-by": "crossref",
+        "first-page": "1419",
+        "DOI": "10.1016/j.physleta.2016.02.024",
+        "volume": "380",
+        "author": "EJ Ngamga",
+        "year": "2016",
+        "unstructured": "Ngamga, E. J. et al. Evaluation of selected recurrence measures in discriminating pre-ictal and inter-ictal periods from epileptic EEG data. Phys. Lett. A 380, 1419–1425 (2016).",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "55_CR87",
+        "doi-asserted-by": "crossref",
+        "first-page": "323",
+        "DOI": "10.1515/BMT.2009.040",
+        "volume": "54",
+        "author": "M Staniek",
+        "year": "2009",
+        "unstructured": "Staniek, M. & Lehnertz, K. Symbolic transfer entropy. Phys. Rev. Lett. 100, 158101 (2008).",
+        "journal-title": "Biomed. Tech. (Berl.)"
+      },
+      {
+        "key": "55_CR88",
+        "doi-asserted-by": "crossref",
+        "first-page": "471",
+        "DOI": "10.1016/j.yebeh.2012.01.001",
+        "volume": "23",
+        "author": "C Stamoulis",
+        "year": "2012",
+        "unstructured": "Stamoulis, C., Gruber, L. J., Schomer, D. L. & Chang, B. S. High-frequency neuronal network modulations encoded in scalp EEG precede the onset of focal seizures. Epilepsy Behav. 23, 471–480 (2012).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR89",
+        "doi-asserted-by": "crossref",
+        "first-page": "062706",
+        "DOI": "10.1103/PhysRevE.90.062706",
+        "volume": "90",
+        "author": "H Dickten",
+        "year": "2014",
+        "unstructured": "Dickten, H. & Lehnertz, K. Identifying delayed directional couplings with symbolic transfer entropy. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 90, 062706 (2014).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR90",
+        "doi-asserted-by": "crossref",
+        "first-page": "20140094",
+        "DOI": "10.1098/rsta.2014.0094",
+        "volume": "373",
+        "author": "K Lehnertz",
+        "year": "2015",
+        "unstructured": "Lehnertz, K. & Dickten, H. Assessing directionality and strength of coupling through symbolic analysis: an application to epilepsy patients. Philos. Trans. A Math. Phys. Eng. Sci. 373, 20140094 (2015).",
+        "journal-title": "Philos. Trans. A Math. Phys. Eng. Sci."
+      },
+      {
+        "key": "55_CR91",
+        "doi-asserted-by": "crossref",
+        "first-page": "2317",
+        "DOI": "10.1016/j.clinph.2007.08.010",
+        "volume": "118",
+        "author": "JC Reijneveld",
+        "year": "2007",
+        "unstructured": "Reijneveld, J. C., Ponten, S. C., Berendse, H. W. & Stam, C. J. The application of graph theoretical analysis to complex networks in the brain. Clin. Neurophysiol. 118, 2317–2331 (2007).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR92",
+        "doi-asserted-by": "crossref",
+        "first-page": "186",
+        "DOI": "10.1038/nrn2575",
+        "volume": "10",
+        "author": "E Bullmore",
+        "year": "2009",
+        "unstructured": "Bullmore, E. & Sporns, O. Complex brain networks: graph theoretical analysis of structural and functional systems. Nat. Rev. Neurosci. 10, 186–198 (2009).",
+        "journal-title": "Nat. Rev. Neurosci."
+      },
+      {
+        "key": "55_CR93",
+        "doi-asserted-by": "crossref",
+        "first-page": "1153",
+        "DOI": "10.1016/j.clinph.2010.01.004",
+        "volume": "121",
+        "author": "M Richardson",
+        "year": "2010",
+        "unstructured": "Richardson, M. Current themes in neuroimaging of epilepsy: brain networks, dynamic phenomena, and clinical relevance. Clin. Neurophysiol. 121, 1153–1175 (2010).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR94",
+        "doi-asserted-by": "crossref",
+        "first-page": "360",
+        "DOI": "10.1177/1073858411422754",
+        "volume": "18",
+        "author": "MA Kramer",
+        "year": "2012",
+        "unstructured": "Kramer, M. A. & Cash, S. S. Epilepsy as a disorder of cortical network organization. Neuroscientist 18, 360–372 (2012).",
+        "journal-title": "Neuroscientist"
+      },
+      {
+        "key": "55_CR95",
+        "doi-asserted-by": "crossref",
+        "first-page": "1855",
+        "DOI": "10.1111/epi.12350",
+        "volume": "54",
+        "author": "E Diessen van",
+        "year": "2013",
+        "unstructured": "van Diessen, E., Diederen, S. J. H., Braun, K. P. J., Jansen, F. E. & Stam, C. J. Functional and structural brain networks in epilepsy: what have we learned? Epilepsia 54, 1855–1865 (2013).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR96",
+        "doi-asserted-by": "crossref",
+        "first-page": "7",
+        "DOI": "10.1016/j.physd.2013.06.009",
+        "volume": "267",
+        "author": "K Lehnertz",
+        "year": "2014",
+        "unstructured": "Lehnertz, K. et al. Evolving networks in the human epileptic brain. Phys. D Nonlinear Phenomena 267, 7–15 (2014).",
+        "journal-title": "Phys. D Nonlinear Phenomena"
+      },
+      {
+        "key": "55_CR97",
+        "doi-asserted-by": "crossref",
+        "first-page": "683",
+        "DOI": "10.1038/nrn3801",
+        "volume": "15",
+        "author": "CJ Stam",
+        "year": "2014",
+        "unstructured": "Stam, C. J. Modern network science of neurological disorders. Nat. Rev. Neurosci. 15, 683–695 (2014).",
+        "journal-title": "Nat. Rev. Neurosci."
+      },
+      {
+        "key": "55_CR98",
+        "doi-asserted-by": "crossref",
+        "first-page": "227",
+        "DOI": "10.1016/j.clinph.2014.09.009",
+        "volume": "126",
+        "author": "RB Yaffe",
+        "year": "2015",
+        "unstructured": "Yaffe, R. B. et al. Physiology of functional and effective networks in epilepsy. Clin. Neurophysiol. 126, 227–236 (2015).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR99",
+        "doi-asserted-by": "crossref",
+        "first-page": "194",
+        "DOI": "10.1016/S0920-1211(98)00051-5",
+        "volume": "32",
+        "author": "EH Bertram",
+        "year": "1998",
+        "unstructured": "Bertram, E. H., Zhang, D. X., Mangan, P., Fountain, N. & Rempe, D. Functional anatomy of limbic epilepsy: a proposal for central synchronization of a diffusely hyperexcitable network. Epilepsy Res. 32, 194–205 (1998).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "issue": "Suppl. 6",
+        "key": "55_CR100",
+        "doi-asserted-by": "crossref",
+        "first-page": "S144",
+        "DOI": "10.1111/j.1528-1157.2000.tb01573.x",
+        "volume": "41",
+        "author": "A Bragin",
+        "year": "2000",
+        "unstructured": "Bragin, A., Wilson, C. L. & Engel, J. Jr. Chronic epileptogenesis requires development of a network of pathologically interconnected neuron clusters: a hypothesis. Epilepsia 41 (Suppl. 6), S144–S152 (2000).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR101",
+        "doi-asserted-by": "crossref",
+        "first-page": "219",
+        "DOI": "10.1046/j.1528-1157.2002.26901.x",
+        "volume": "43",
+        "author": "SS Spencer",
+        "year": "2002",
+        "unstructured": "Spencer, S. S. Neural networks in human epilepsy: evidence of and implications for treatment. Epilepsia 43, 219–227 (2002).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR102",
+        "doi-asserted-by": "crossref",
+        "first-page": "65",
+        "DOI": "10.1093/brain/awl304",
+        "volume": "130",
+        "author": "K Schindler",
+        "year": "2007",
+        "unstructured": "Schindler, K., Leung, H., Elger, C. E. & Lehnertz, K. Assessing seizure dynamics by analysing the correlation structure of multichannel intracranial EEG. Brain 130, 65–77 (2007).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR103",
+        "doi-asserted-by": "crossref",
+        "first-page": "1955",
+        "DOI": "10.1016/j.clinph.2007.06.006",
+        "volume": "118",
+        "author": "K Schindler",
+        "year": "2007",
+        "unstructured": "Schindler, K., Elger, C. E. & Lehnertz, K. Increasing synchronization may promote seizure termination: evidence from status epilepticus. Clin. Neurophysiol. 118, 1955–1968 (2007).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR104",
+        "doi-asserted-by": "crossref",
+        "first-page": "173",
+        "DOI": "10.1016/j.eplepsyres.2008.02.002",
+        "volume": "79",
+        "author": "MA Kramer",
+        "year": "2008",
+        "unstructured": "Kramer, M. A., Kolaczyk, E. D. & Kirsch, H. E. Emergent network topology at seizure onset in humans. Epilepsy Res. 79, 173–186 (2008).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR105",
+        "doi-asserted-by": "crossref",
+        "first-page": "033119",
+        "DOI": "10.1063/1.2966112",
+        "volume": "18",
+        "author": "KA Schindler",
+        "year": "2008",
+        "unstructured": "Schindler, K. A., Bialonski, S., Horstmann, M. T., Elger, C. E. & Lehnertz, K. Evolving functional network properties and synchronizability during human epileptic seizures. Chaos 18, 033119 (2008).",
+        "journal-title": "Chaos"
+      },
+      {
+        "key": "55_CR106",
+        "doi-asserted-by": "crossref",
+        "first-page": "212",
+        "DOI": "10.1016/j.clinph.2007.09.118",
+        "volume": "119",
+        "author": "L Valton",
+        "year": "2008",
+        "unstructured": "Valton, L. et al. Functional interactions in brain networks underlying epileptic seizures in bilateral diffuse periventricular heterotopia. Clin. Neurophysiol. 119, 212–223 (2008).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR107",
+        "doi-asserted-by": "crossref",
+        "first-page": "10076",
+        "DOI": "10.1523/JNEUROSCI.6309-09.2010",
+        "volume": "30",
+        "author": "MA Kramer",
+        "year": "2010",
+        "unstructured": "Kramer, M. A. et al. Coalescence and fragmentation of cortical networks during focal seizures. J. Neurosci. 30, 10076–10085 (2010).",
+        "journal-title": "J. Neurosci."
+      },
+      {
+        "key": "55_CR108",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0022826",
+        "volume": "6",
+        "author": "S Bialonski",
+        "year": "2011",
+        "unstructured": "Bialonski, S., Wendler, M. & Lehnertz, K. Unraveling spurious properties of interaction networks with tailored random networks. PLOS One 6, e22826 (2011).",
+        "journal-title": "PLOS One"
+      },
+      {
+        "key": "55_CR109",
+        "doi-asserted-by": "crossref",
+        "first-page": "21116",
+        "DOI": "10.1073/pnas.1210047110",
+        "volume": "109",
+        "author": "MA Kramer",
+        "year": "2012",
+        "unstructured": "Kramer, M. A. et al. Human seizures self-terminate across spatial scales via a critical transition. Proc. Natl Acad. Sci. USA 109, 21116–21121 (2012).",
+        "journal-title": "Proc. Natl Acad. Sci. USA"
+      },
+      {
+        "key": "55_CR110",
+        "doi-asserted-by": "crossref",
+        "first-page": "299",
+        "DOI": "10.1016/j.eplepsyres.2013.03.001",
+        "volume": "105",
+        "author": "C Stamoulis",
+        "year": "2013",
+        "unstructured": "Stamoulis, C., Schomer, D. L. & Chang, B. S. Information theoretic measures of network coordination in high-frequency scalp EEG reveal dynamic patterns associated with seizure termination. Epilepsy Res. 105, 299–315 (2013).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR111",
+        "doi-asserted-by": "crossref",
+        "first-page": "2001",
+        "DOI": "10.1007/s00429-013-0619-2",
+        "volume": "219",
+        "author": "W Liao",
+        "year": "2014",
+        "unstructured": "Liao, W. et al. Dynamical intrinsic functional architecture of the brain during absence seizures. Brain Struct. Funct. 219, 2001–2015 (2014).",
+        "journal-title": "Brain Struct. Funct."
+      },
+      {
+        "key": "55_CR112",
+        "doi-asserted-by": "crossref",
+        "first-page": "9",
+        "DOI": "10.1016/j.seizure.2015.08.004",
+        "volume": "32",
+        "author": "P Afra",
+        "year": "2015",
+        "unstructured": "Afra, P., Jouny, C. C. & Bergey, G. K. Termination patterns of complex partial seizures: an intracranial EEG study. Seizure 32, 9–15 (2015).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR113",
+        "doi-asserted-by": "crossref",
+        "first-page": "160",
+        "DOI": "10.1016/j.seizure.2014.10.013",
+        "volume": "25",
+        "author": "C Geier",
+        "year": "2015",
+        "unstructured": "Geier, C., Bialonski, S., Elger, C. E. & Lehnertz, K. How important is the seizure onset zone for seizure dynamics? Seizure 25, 160–166 (2015).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR114",
+        "doi-asserted-by": "crossref",
+        "first-page": "520",
+        "DOI": "10.1016/j.neuroimage.2015.05.089",
+        "volume": "118",
+        "author": "A Steimer",
+        "year": "2015",
+        "unstructured": "Steimer, A., Zubler, F. & Schindler, K. Chow-Liu trees are sufficient predictive models for reproducing key features of functional networks of periictal EEG time-series. Neuroimage 118, 520–537 (2015).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR115",
+        "doi-asserted-by": "crossref",
+        "first-page": "555",
+        "DOI": "10.1007/s11517-011-0778-3",
+        "volume": "49",
+        "author": "D Gupta",
+        "year": "2011",
+        "unstructured": "Gupta, D., Ossenblok, P. & van Luijtelaar, G. Space-time network connectivity and cortical activations preceding spike wave discharges in human absence epilepsy: a MEG study. Med. Biol. Eng. Comput. 49, 555–565 (2011).",
+        "journal-title": "Med. Biol. Eng. Comput."
+      },
+      {
+        "key": "55_CR116",
+        "doi-asserted-by": "crossref",
+        "first-page": "1355",
+        "DOI": "10.1007/s10072-012-0949-5",
+        "volume": "33",
+        "author": "H Takahashi",
+        "year": "2012",
+        "unstructured": "Takahashi, H., Takahashi, S., Kanzaki, R. & Kawai, K. State-dependent precursors of seizures in correlation-based functional networks of electrocorticograms of patients with temporal lobe epilepsy. Neurol. Sci. 33, 1355–1364 (2012).",
+        "journal-title": "Neurol. Sci."
+      },
+      {
+        "key": "55_CR117",
+        "doi-asserted-by": "crossref",
+        "first-page": "357",
+        "DOI": "10.1016/j.eplepsyres.2013.06.017",
+        "volume": "106",
+        "author": "B Clemens",
+        "year": "2013",
+        "unstructured": "Clemens, B. et al. Neurophysiology of juvenile myoclonic epilepsy: EEG-based network and graph analysis of the interictal and immediate preictal states. Epilepsy Res. 106, 357–369 (2013).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR118",
+        "doi-asserted-by": "crossref",
+        "first-page": "043112",
+        "DOI": "10.1063/1.4979796",
+        "volume": "27",
+        "author": "C Geier",
+        "year": "2017",
+        "unstructured": "Geier, C. & Lehnertz, K. Long-term variability of importance of brain regions in evolving epileptic brain networks. Chaos 27, 043112 (2017).",
+        "journal-title": "Chaos"
+      },
+      {
+        "key": "55_CR119",
+        "doi-asserted-by": "crossref",
+        "first-page": "E5321",
+        "DOI": "10.1073/pnas.1401752111",
+        "volume": "111",
+        "author": "SP Burns",
+        "year": "2014",
+        "unstructured": "Burns, S. P. et al. Network dynamics of the brain and influence of the epileptic seizure onset zone. Proc. Natl Acad. Sci. USA 111, E5321–E5330 (2014).",
+        "journal-title": "Proc. Natl Acad. Sci. USA"
+      },
+      {
+        "key": "55_CR120",
+        "doi-asserted-by": "crossref",
+        "first-page": "043126",
+        "DOI": "10.1063/1.3504998",
+        "volume": "20",
+        "author": "MT Kuhnert",
+        "year": "2010",
+        "unstructured": "Kuhnert, M. T., Elger, C. E. & Lehnertz, K. Long-term variability of global statistical properties of epileptic brain networks. Chaos 20, 043126 (2010).",
+        "journal-title": "Chaos"
+      },
+      {
+        "key": "55_CR121",
+        "doi-asserted-by": "crossref",
+        "first-page": "462",
+        "DOI": "10.3389/fnhum.2015.00462",
+        "volume": "9",
+        "author": "C Geier",
+        "year": "2015",
+        "unstructured": "Geier, C., Lehnertz, K. & Bialonski, S. Time-dependent degree-degree correlations in epileptic brain networks: from assortative to dissortative mixing. Front. Hum. Neurosci. 9, 462 (2015).",
+        "journal-title": "Front. Hum. Neurosci."
+      },
+      {
+        "key": "55_CR122",
+        "doi-asserted-by": "crossref",
+        "first-page": "373",
+        "DOI": "10.1016/S1474-4422(18)30031-0",
+        "volume": "17",
+        "author": "DD Spencer",
+        "year": "2018",
+        "unstructured": "Spencer, D. D., Gerrard, J. L. & Zaveri, H. P. The roles of surgery and technology in understanding focal epilepsy and its comorbidities. Lancet Neurol. 17, 373–382 (2018).",
+        "journal-title": "Lancet Neurol."
+      },
+      {
+        "key": "55_CR123",
+        "doi-asserted-by": "crossref",
+        "first-page": "568",
+        "DOI": "10.1016/j.neuron.2013.10.032",
+        "volume": "80",
+        "author": "K Deisseroth",
+        "year": "2013",
+        "unstructured": "Deisseroth, K. & Schnitzer, M. J. Engineering approaches to illuminating brain structure and dynamics. Neuron 80, 568–577 (2013).",
+        "journal-title": "Neuron"
+      },
+      {
+        "key": "55_CR124",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1007/s11517-015-1430-4",
+        "volume": "54",
+        "author": "AC Patil",
+        "year": "2016",
+        "unstructured": "Patil, A. C. & Thakor, N. V. Implantable neurotechnologies: a review of micro- and nanoelectrodes for neural recording. Med. Biol. Eng. Comput. 54, 23–44 (2016).",
+        "journal-title": "Med. Biol. Eng. Comput."
+      },
+      {
+        "key": "55_CR125",
+        "doi-asserted-by": "crossref",
+        "first-page": "2789",
+        "DOI": "10.1093/brain/awq190",
+        "volume": "133",
+        "author": "M Stead",
+        "year": "2010",
+        "unstructured": "Stead, M. et al. Microseizures and the spatiotemporal scales of human partial epilepsy. Brain 133, 2789–2797 (2010).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR126",
+        "doi-asserted-by": "crossref",
+        "first-page": "635",
+        "DOI": "10.1038/nn.2782",
+        "volume": "14",
+        "author": "W Truccolo",
+        "year": "2011",
+        "unstructured": "Truccolo, W. et al. Single-neuron dynamics in human focal epilepsy. Nat. Neurosci. 14, 635–641 (2011).",
+        "journal-title": "Nat. Neurosci."
+      },
+      {
+        "key": "55_CR127",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/ncomms2056",
+        "volume": "3",
+        "author": "CA Schevon",
+        "year": "2012",
+        "unstructured": "Schevon, C. A. et al. Evidence of an inhibitory restraint of seizure activity in humans. Nat. Commun. 3, 1060 (2012).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "55_CR128",
+        "doi-asserted-by": "crossref",
+        "first-page": "111",
+        "DOI": "10.1007/s11571-013-9270-0",
+        "volume": "8",
+        "author": "SQ Hu",
+        "year": "2014",
+        "unstructured": "Hu, S. Q. et al. Increase trend of correlation and phase synchrony of microwire iEEG before macroseizure onset. Cogn. Neurodyn. 8, 111–126 (2014).",
+        "journal-title": "Cogn. Neurodyn."
+      },
+      {
+        "key": "55_CR129",
+        "doi-asserted-by": "crossref",
+        "first-page": "3329",
+        "DOI": "10.1016/j.clinph.2016.08.010",
+        "volume": "127",
+        "author": "H Gast",
+        "year": "2016",
+        "unstructured": "Gast, H. et al. Burst firing of single neurons in the human medial temporal lobe changes before epileptic seizures. Clin. Neurophysiol. 127, 3329–3334 (2016).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR130",
+        "volume": "7",
+        "author": "EH Smith",
+        "year": "2016",
+        "unstructured": "Smith, E. H. et al. The ictal wavefront is the spatiotemporal source of discharges during spontaneous human seizures. Nat. Commun. 7, 11098 (2016).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "55_CR131",
+        "doi-asserted-by": "crossref",
+        "first-page": "703",
+        "DOI": "10.1046/j.1528-1157.2002.38901.x",
+        "volume": "43",
+        "author": "OA Petroff",
+        "year": "2002",
+        "unstructured": "Petroff, O. A. et al. Glutamate-glutamine cycling in the epileptic human hippocampus. Epilepsia 43, 703–710 (2002).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR132",
+        "doi-asserted-by": "crossref",
+        "first-page": "226",
+        "DOI": "10.1002/ana.20380",
+        "volume": "57",
+        "author": "I Cavus",
+        "year": "2005",
+        "unstructured": "Cavus, I. et al. Extracellular metabolites in the cortex and hippocampus of epileptic patients. Ann. Neurol. 57, 226–235 (2005).",
+        "journal-title": "Ann. Neurol."
+      },
+      {
+        "key": "55_CR133",
+        "doi-asserted-by": "crossref",
+        "first-page": "995",
+        "DOI": "10.1016/j.eplepsyres.2014.04.001",
+        "volume": "108",
+        "author": "M DiNuzzo",
+        "year": "2014",
+        "unstructured": "DiNuzzo, M., Mangia, S., Maraviglia, B. & Giove, F. Physiological bases of the K+ and the glutamate/GABA hypotheses of epilepsy. Epilepsy Res. 108, 995–1012 (2014).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR134",
+        "doi-asserted-by": "crossref",
+        "first-page": "1817",
+        "DOI": "10.1111/epi.12797",
+        "volume": "55",
+        "author": "ML Stephens",
+        "year": "2014",
+        "unstructured": "Stephens, M. L. et al. Tonic glutamate in CA1 of aging rats correlates with phasic glutamate dysregulation during seizure. Epilepsia 55, 1817–1825 (2014).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR135",
+        "doi-asserted-by": "crossref",
+        "first-page": "180",
+        "DOI": "10.1016/j.brainres.2010.11.064",
+        "volume": "1371",
+        "author": "K Kanamori",
+        "year": "2011",
+        "unstructured": "Kanamori, K. & Ross, B. D. Chronic electrographic seizure reduces glutamine and elevates glutamate in the extracellular fluid of rat brain. Brain Res. 1371, 180–191 (2011).",
+        "journal-title": "Brain Res."
+      },
+      {
+        "key": "55_CR136",
+        "doi-asserted-by": "crossref",
+        "first-page": "20",
+        "DOI": "10.1016/j.eplepsyres.2013.08.007",
+        "volume": "107",
+        "author": "K Kanamori",
+        "year": "2013",
+        "unstructured": "Kanamori, K. & Ross, B. D. Electrographic seizures are significantly reduced by in vivo inhibition of neuronal uptake of extracellular glutamine in rat hippocampus. Epilepsy Res. 107, 20–36 (2013).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR137",
+        "doi-asserted-by": "crossref",
+        "first-page": "1607",
+        "DOI": "10.1016/0140-6736(93)90754-5",
+        "volume": "341",
+        "author": "MJ During",
+        "year": "1993",
+        "unstructured": "During, M. J. & Spencer, D. D. Extracellular hippocampal glutamate and spontaneous seizure in the conscious human brain. Lancet 341, 1607–1610 (1993).",
+        "journal-title": "Lancet"
+      },
+      {
+        "key": "55_CR138",
+        "doi-asserted-by": "crossref",
+        "first-page": "627",
+        "DOI": "10.1038/nn.2790",
+        "volume": "14",
+        "author": "G Huberfeld",
+        "year": "2011",
+        "unstructured": "Huberfeld, G. et al. Glutamatergic pre-ictal discharges emerge at the transition to seizure in human epilepsy. Nat. Neurosci. 14, 627–U121 (2011).",
+        "journal-title": "Nat. Neurosci."
+      },
+      {
+        "key": "55_CR139",
+        "doi-asserted-by": "crossref",
+        "first-page": "358",
+        "DOI": "10.1016/j.nbd.2012.05.016",
+        "volume": "47",
+        "author": "KP Lillis",
+        "year": "2012",
+        "unstructured": "Lillis, K. P., Kramer, M. A., Mertz, J., Staley, K. J. & White, J. A. Pyramidal cells accumulate chloride at seizure onset. Neurobiol. Dis. 47, 358–366 (2012).",
+        "journal-title": "Neurobiol. Dis."
+      },
+      {
+        "key": "55_CR140",
+        "doi-asserted-by": "crossref",
+        "first-page": "159",
+        "DOI": "10.1260/2040-2295.6.2.159",
+        "volume": "6",
+        "author": "S Tewolde",
+        "year": "2015",
+        "unstructured": "Tewolde, S., Oommen, K., Lie, D. Y., Zhang, Y. & Chyu, M. C. Epileptic seizure detection and prediction based on continuous cerebral blood flow monitoring — a review. J. Healthc. Eng. 6, 159–178 (2015).",
+        "journal-title": "J. Healthc Eng."
+      },
+      {
+        "key": "55_CR141",
+        "doi-asserted-by": "crossref",
+        "first-page": "252",
+        "DOI": "10.1016/j.eplepsyres.2011.07.013",
+        "volume": "97",
+        "author": "TH Schwartz",
+        "year": "2011",
+        "unstructured": "Schwartz, T. H., Hong, S. B., Bagshaw, A. P., Chauvel, P. & Benar, C. G. Preictal changes in cerebral haemodynamics: review of findings and insights from intracerebral EEG. Epilepsy Res. 97, 252–266 (2011).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR142",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3171/2013.1.FOCUS12408",
+        "volume": "34",
+        "author": "KS Patel",
+        "year": "2013",
+        "unstructured": "Patel, K. S., Zhao, M., Ma, H. & Schwartz, T. H. Imaging preictal hemodynamic changes in neocortical epilepsy. Neurosurg. Focus 34, E10 (2013).",
+        "journal-title": "Neurosurg. Focus"
+      },
+      {
+        "key": "55_CR143",
+        "doi-asserted-by": "crossref",
+        "first-page": "291",
+        "DOI": "10.1016/j.seizure.2010.03.003",
+        "volume": "19",
+        "author": "KB Nilsen",
+        "year": "2010",
+        "unstructured": "Nilsen, K. B., Haram, M., Tangedal, S., Sand, T. & Brodtkorb, E. Is elevated pre-ictal heart rate associated with secondary generalization in partial epilepsy? Seizure 19, 291–295 (2010).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR144",
+        "doi-asserted-by": "crossref",
+        "first-page": "87",
+        "DOI": "10.1016/S0920-1211(98)00100-4",
+        "volume": "35",
+        "author": "RS Delamont",
+        "year": "1999",
+        "unstructured": "Delamont, R. S., Julu, P. O. O. & Jamal, G. A. Changes in a measure of cardiac vagal activity before and after epileptic seizures. Epilepsy Res. 35, 87–94 (1999).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR145",
+        "doi-asserted-by": "crossref",
+        "first-page": "48",
+        "DOI": "10.1016/j.seizure.2018.01.003",
+        "volume": "55",
+        "author": "E Bruno",
+        "year": "2018",
+        "unstructured": "Bruno, E., Biondi, A., Richardson, M. P. and RADAR-CNS-Consortium. Pre-ictal heart rate changes: a systematic review and meta-analysis. Seizure 55, 48–56 (2018).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR146",
+        "doi-asserted-by": "crossref",
+        "first-page": "622",
+        "DOI": "10.1111/j.1528-1167.2011.03385.x",
+        "volume": "53",
+        "author": "F Benuzzi",
+        "year": "2012",
+        "unstructured": "Benuzzi, F. et al. Increased cortical BOLD signal anticipates generalized spike and wave discharges in adolescents and adults with idiopathic generalized epilepsies. Epilepsia 53, 622–630 (2012).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR147",
+        "doi-asserted-by": "crossref",
+        "first-page": "801",
+        "DOI": "10.1111/epi.12163",
+        "volume": "54",
+        "author": "RA Masterton",
+        "year": "2013",
+        "unstructured": "Masterton, R. A., Carney, P. W., Abbott, D. F. & Jackson, G. D. Absence epilepsy subnetworks revealed by event-related independent components analysis of functional magnetic resonance imaging. Epilepsia 54, 801–808 (2013).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR148",
+        "doi-asserted-by": "crossref",
+        "first-page": "1510",
+        "DOI": "10.1111/j.1528-1167.2008.01626.x",
+        "volume": "49",
+        "author": "F Moeller",
+        "year": "2008",
+        "unstructured": "Moeller, F. et al. Simultaneous EEG-fMRI in drug-naive children with newly diagnosed absence epilepsy. Epilepsia 49, 1510–1519 (2008).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR149",
+        "doi-asserted-by": "crossref",
+        "first-page": "5884",
+        "DOI": "10.1523/JNEUROSCI.5101-09.2010",
+        "volume": "30",
+        "author": "X Bai",
+        "year": "2010",
+        "unstructured": "Bai, X. et al. Dynamic time course of typical childhood absence seizures: EEG, behavior, and functional magnetic resonance imaging. J. Neurosci. 30, 5884–5893 (2010).",
+        "journal-title": "J. Neurosci."
+      },
+      {
+        "key": "55_CR150",
+        "doi-asserted-by": "crossref",
+        "first-page": "904",
+        "DOI": "10.1212/WNL.0b013e3181f11c06",
+        "volume": "75",
+        "author": "PW Carney",
+        "year": "2010",
+        "unstructured": "Carney, P. W. et al. The core network in absence epilepsy. Differences in cortical and thalamic BOLD response. Neurology 75, 904–911 (2010).",
+        "journal-title": "Neurology"
+      },
+      {
+        "key": "55_CR151",
+        "doi-asserted-by": "crossref",
+        "first-page": "1839",
+        "DOI": "10.1016/j.neuroimage.2007.10.058",
+        "volume": "39",
+        "author": "F Moeller",
+        "year": "2008",
+        "unstructured": "Moeller, F. et al. Changes in activity of striato-thalamo-cortical network precede generalized spike wave discharges. Neuroimage 39, 1839–1849 (2008).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR152",
+        "doi-asserted-by": "crossref",
+        "first-page": "2059",
+        "DOI": "10.1111/j.1528-1167.2007.01229.x",
+        "volume": "48",
+        "author": "M Zhao",
+        "year": "2007",
+        "unstructured": "Zhao, M. et al. Focal increases in perfusion and decreases in hemoglobin oxygenation precede seizure onset in spontaneous human epilepsy. Epilepsia 48, 2059–2067 (2007).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR153",
+        "first-page": "978",
+        "volume": "39",
+        "author": "C Baumgartner",
+        "year": "1998",
+        "unstructured": "Baumgartner, C. et al. Preictal SPECT in temporal lobe epilepsy: regional cerebral blood flow is increased prior to electroencephalography-seizure onset. J. Nucl. Med. 39, 978–982 (1998).",
+        "journal-title": "J. Nucl. Med."
+      },
+      {
+        "key": "55_CR154",
+        "doi-asserted-by": "crossref",
+        "first-page": "1430001",
+        "DOI": "10.1142/S0129065714300010",
+        "volume": "24",
+        "author": "PR Bauer",
+        "year": "2014",
+        "unstructured": "Bauer, P. R., Kalitzin, S., Zijlmans, M., Sander, J. W. & Visser, G. H. Cortical excitability as a potential clinical marker of epilepsy: a review of the clinical application of transcranial magnetic stimulation. Int. J. Neural Syst. 24, 1430001 (2014).",
+        "journal-title": "Int. J. Neural Syst."
+      },
+      {
+        "key": "55_CR155",
+        "doi-asserted-by": "crossref",
+        "first-page": "1646",
+        "DOI": "10.1212/01.wnl.0000242729.85335.a3",
+        "volume": "67",
+        "author": "MA Wright",
+        "year": "2006",
+        "unstructured": "Wright, M. A., Orth, M., Patsalos, P. N., Smith, S. J. & Richardson, M. P. Cortical excitability predicts seizures in acutely drug-reduced temporal lobe epilepsy patients. Neurology 67, 1646–1651 (2006).",
+        "journal-title": "Neurology"
+      },
+      {
+        "key": "55_CR156",
+        "doi-asserted-by": "crossref",
+        "first-page": "1013",
+        "DOI": "10.1093/brain/awp017",
+        "volume": "132",
+        "author": "R Badawy",
+        "year": "2009",
+        "unstructured": "Badawy, R., Macdonell, R., Jackson, G. & Berkovic, S. The peri-ictal state: cortical excitability changes within 24 h of a seizure. Brain 132, 1013–1021 (2009).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR157",
+        "doi-asserted-by": "crossref",
+        "first-page": "051917",
+        "DOI": "10.1103/PhysRevE.78.051917",
+        "volume": "78",
+        "author": "P Suffczynski",
+        "year": "2008",
+        "unstructured": "Suffczynski, P. et al. Active paradigms of seizure anticipation: computer model evidence for necessity of stimulation. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 78, 051917 (2008).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR158",
+        "doi-asserted-by": "crossref",
+        "unstructured": "O’Sullivan-Greene, E., Mareels, I., Freestone, D., Kulhmann, L. & Burkitt, A. in Annual International Conference of the IEEE Engineering in Medicine and Biology Society 6428–6431 (2009).",
+        "DOI": "10.1109/IEMBS.2009.5333792"
+      },
+      {
+        "key": "55_CR159",
+        "doi-asserted-by": "crossref",
+        "first-page": "310",
+        "DOI": "10.1016/j.yebeh.2009.12.023",
+        "volume": "17",
+        "author": "SN Kalitzin",
+        "year": "2010",
+        "unstructured": "Kalitzin, S. N., Velis, D. N. & da Silva, F. H. Stimulation-based anticipation and control of state transitions in the epileptic brain. Epilepsy Behav. 17, 310–323 (2010).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "issue": "Suppl. 1",
+        "key": "55_CR160",
+        "doi-asserted-by": "crossref",
+        "first-page": "S102",
+        "DOI": "10.1016/j.yebeh.2011.08.017",
+        "volume": "22",
+        "author": "S Kalitzin",
+        "year": "2011",
+        "unstructured": "Kalitzin, S., Koppert, M., Petkov, G., Velis, D. & da Silva, F. L. Computational model prospective on the observation of proictal states in epileptic neuronal systems. Epilepsy Behav. 22 (Suppl. 1), S102–S109 (2011).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR161",
+        "doi-asserted-by": "crossref",
+        "first-page": "256",
+        "DOI": "10.1016/j.yebeh.2008.02.013",
+        "volume": "13",
+        "author": "AA Bruzzo",
+        "year": "2008",
+        "unstructured": "Bruzzo, A. A., Gesierich, B., Rubboli, G. & Vimal, R. L. Predicting epileptic seizures with a mental simulation task: a prospective study. Epilepsy Behav. 13, 256–259 (2008).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "issue": "Suppl. 1",
+        "key": "55_CR162",
+        "doi-asserted-by": "crossref",
+        "first-page": "S110",
+        "DOI": "10.1016/j.yebeh.2011.09.005",
+        "volume": "22",
+        "author": "DR Freestone",
+        "year": "2011",
+        "unstructured": "Freestone, D. R. et al. Electrical probing of cortical excitability in patients with epilepsy. Epilepsy Behav. 22 (Suppl. 1), S110–S118 (2011).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR163",
+        "doi-asserted-by": "crossref",
+        "first-page": "14694",
+        "DOI": "10.1073/pnas.1513716112",
+        "volume": "112",
+        "author": "C Meisel",
+        "year": "2015",
+        "unstructured": "Meisel, C. et al. Intrinsic excitability measures track antiepileptic drug action and uncover increasing/decreasing excitability over the wake/sleep cycle. Proc. Natl Acad. Sci. USA 112, 14694–14699 (2015).",
+        "journal-title": "Proc. Natl Acad. Sci. USA"
+      },
+      {
+        "key": "55_CR164",
+        "doi-asserted-by": "crossref",
+        "first-page": "626",
+        "DOI": "10.1038/nrn2416",
+        "volume": "9",
+        "author": "WW Lytton",
+        "year": "2008",
+        "unstructured": "Lytton, W. W. Computer modelling of epilepsy. Nat. Rev. Neurosci. 9, 626–637 (2008).",
+        "journal-title": "Nat. Rev. Neurosci."
+      },
+      {
+        "key": "55_CR165",
+        "unstructured": "Soltesz, I. & Staley, K. Computational Neuroscience in Epilepsy Vol. 6 (Academic Press, 2008)."
+      },
+      {
+        "key": "55_CR166",
+        "doi-asserted-by": "crossref",
+        "first-page": "748",
+        "DOI": "10.1016/j.seizure.2012.08.012",
+        "volume": "21",
+        "author": "RA Stefanescu",
+        "year": "2012",
+        "unstructured": "Stefanescu, R. A., Shivakeshavan, R. G. & Talathi, S. S. Computational models of epilepsy. Seizure 21, 748–759 (2012).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR167",
+        "doi-asserted-by": "crossref",
+        "first-page": "58",
+        "DOI": "10.3389/fncom.2012.00058",
+        "volume": "6",
+        "author": "V Volman",
+        "year": "2012",
+        "unstructured": "Volman, V., Bazhenov, M. & Sejnowski, T. J. Computational models of neuron-astrocyte interaction in epilepsy. Front. Comput. Neurosci. 6, 58 (2012).",
+        "journal-title": "Front. Comput. Neurosci."
+      },
+      {
+        "key": "55_CR168",
+        "doi-asserted-by": "crossref",
+        "first-page": "75",
+        "DOI": "10.1016/j.expneurol.2012.05.003",
+        "volume": "244",
+        "author": "AB Holt",
+        "year": "2013",
+        "unstructured": "Holt, A. B. & Netoff, T. I. Computational modeling of epilepsy for an experimental neurologist. Exp. Neurol. 244, 75–86 (2013).",
+        "journal-title": "Exp. Neurol."
+      },
+      {
+        "key": "55_CR169",
+        "doi-asserted-by": "crossref",
+        "first-page": "233",
+        "DOI": "10.1016/j.jneumeth.2015.03.027",
+        "volume": "260",
+        "author": "F Wendling",
+        "year": "2016",
+        "unstructured": "Wendling, F., Benquet, P., Bartolomei, F. & Jirsa, V. Computational models of epileptiform activity. J. Neurosci. Methods 260, 233–251 (2016).",
+        "journal-title": "J. Neurosci. Methods"
+      },
+      {
+        "key": "55_CR170",
+        "doi-asserted-by": "crossref",
+        "first-page": "98",
+        "DOI": "10.1007/s10878-008-9182-9",
+        "volume": "17",
+        "author": "N Chakravarthy",
+        "year": "2009",
+        "unstructured": "Chakravarthy, N., Sabesan, S., Tsakalis, K. & Iasemidis, L. Controlling epileptic seizures in a neural mass model. J. Combinatorial Optimiz. 17, 98–116 (2009).",
+        "journal-title": "J. Combinatorial Optimiz."
+      },
+      {
+        "key": "55_CR171",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.4103/2228-7477.83521",
+        "volume": "1",
+        "author": "F Shayegh",
+        "year": "2011",
+        "unstructured": "Shayegh, F., Fattahi, R. A., Sadri, S. & Ansari-Asl, K. A. Brief survey of computational models of normal and epileptic EEG Signals: a guideline to model-based seizure prediction. J. Med. Signals Sens. 1, 62–72 (2011).",
+        "journal-title": "J. Med. Signals Sens."
+      },
+      {
+        "key": "55_CR172",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.1007/s10827-013-0457-5",
+        "volume": "36",
+        "author": "F Shayegh",
+        "year": "2014",
+        "unstructured": "Shayegh, F., Sadri, S., Amirfattahi, R. & Ansari-Asl, K. Proposing a two-level stochastic model for epileptic seizure genesis. J. Comput. Neurosci. 36, 39–53 (2014).",
+        "journal-title": "J. Comput. Neurosci."
+      },
+      {
+        "key": "55_CR173",
+        "unstructured": "Freestone, D. et al. in Recent advances in predicting and preventing epileptic seizures (eds Tetzlaff, R., Elger, C. E. & Lehnertz, K.) 63–82 (World Scientific, 2013)."
+      },
+      {
+        "key": "55_CR174",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/s11910-015-0596-3",
+        "volume": "15",
+        "author": "DR Freestone",
+        "year": "2015",
+        "unstructured": "Freestone, D. R. et al. Seizure prediction: science fiction or soon to become reality? Curr. Neurol. Neurosci. Rep. 15, 73 (2015).",
+        "journal-title": "Curr. Neurol. Neurosci. Rep."
+      },
+      {
+        "key": "55_CR175",
+        "doi-asserted-by": "crossref",
+        "first-page": "563",
+        "DOI": "10.1016/j.neuroimage.2015.06.048",
+        "volume": "118",
+        "author": "P Aram",
+        "year": "2015",
+        "unstructured": "Aram, P., Freestone, D. R., Cook, M. J., Kadirkamanathan, V. & Grayden, D. B. Model-based estimation of intra-cortical connectivity using electrophysiological data. Neuroimage 118, 563–575 (2015).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR176",
+        "doi-asserted-by": "crossref",
+        "first-page": "1245",
+        "DOI": "10.1016/j.neucom.2015.08.082",
+        "volume": "173",
+        "author": "PD Watson",
+        "year": "2016",
+        "unstructured": "Watson, P. D., Horecka, K. M., Cohen, N. J. & Ratnam, R. A. Phase-locked loop epilepsy network emulator. Neurocomputing 173, 1245–1249 (2016).",
+        "journal-title": "Neurocomputing"
+      },
+      {
+        "key": "55_CR177",
+        "doi-asserted-by": "crossref",
+        "first-page": "33",
+        "DOI": "10.1016/j.yebeh.2010.03.002",
+        "volume": "18",
+        "author": "JG Milton",
+        "year": "2010",
+        "unstructured": "Milton, J. G. Epilepsy as a dynamic disease: a tutorial of the past with an eye to the future. Epilepsy Behav. 18, 33–44 (2010).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "issue": "Suppl. 12",
+        "key": "55_CR178",
+        "doi-asserted-by": "crossref",
+        "first-page": "72",
+        "DOI": "10.1111/j.0013-9580.2003.12005.x",
+        "volume": "44",
+        "author": "F Lopes da Silva",
+        "year": "2003",
+        "unstructured": "Lopes da Silva, F., Blanes, W., Parra, S. N. K. J., Suffczynski, P. & Velis, D. N. Epilepsies as dynamical diseases of brain systems: basic models of the transition between normal and epileptic activity. Epilepsia 44 (Suppl. 12), 72–83 (2003).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR179",
+        "doi-asserted-by": "crossref",
+        "first-page": "1213",
+        "DOI": "10.1103/RevModPhys.78.1213",
+        "volume": "78",
+        "author": "MI Rabinovich",
+        "year": "2006",
+        "unstructured": "Rabinovich, M. I., Varona, P., Selverston, A. I. & Abarbanel, H. D. I. Dynamical principles in neuroscience. Rev. Mod. Phys. 78, 1213–1265 (2006).",
+        "journal-title": "Rev. Mod. Phys."
+      },
+      {
+        "key": "55_CR180",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pcbi.1002312",
+        "volume": "8",
+        "author": "C Meisel",
+        "year": "2012",
+        "unstructured": "Meisel, C., Storch, A., Hallmeyer-Elgner, S., Bullmore, E. & Gross, T. Failure of adaptive self-organized criticality during epileptic seizure attacks. PLOS Comput. Biol. 8, e1002312 (2012).",
+        "journal-title": "PLOS Comput. Biol."
+      },
+      {
+        "key": "55_CR181",
+        "doi-asserted-by": "crossref",
+        "first-page": "2156",
+        "DOI": "10.1111/j.1460-9568.2012.08102.x",
+        "volume": "36",
+        "author": "JG Milton",
+        "year": "2012",
+        "unstructured": "Milton, J. G. Neuronal avalanches, epileptic quakes and other transient forms of neurodynamics. Eur. J. Neurosci. 36, 2156–2163 (2012).",
+        "journal-title": "Eur. J. Neurosci."
+      },
+      {
+        "key": "55_CR182",
+        "doi-asserted-by": "crossref",
+        "first-page": "467",
+        "DOI": "10.1016/j.neuroscience.2004.03.014",
+        "volume": "126",
+        "author": "P Suffczynski",
+        "year": "2004",
+        "unstructured": "Suffczynski, P., Kalitzin, S. & Lopes Da Silva, F. H. Dynamics of non-convulsive epileptic phenomena modeled by a bistable neuronal network. Neuroscience 126, 467–484 (2004).",
+        "journal-title": "Neuroscience"
+      },
+      {
+        "key": "55_CR183",
+        "doi-asserted-by": "crossref",
+        "first-page": "051925",
+        "DOI": "10.1103/PhysRevE.75.051925",
+        "volume": "75",
+        "author": "D Takeshita",
+        "year": "2007",
+        "unstructured": "Takeshita, D., Sato, Y. D. & Bahar, S. Transitions between multistable states as a model of epileptic seizure dynamics. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 75, 051925 (2007).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR184",
+        "doi-asserted-by": "crossref",
+        "first-page": "2210",
+        "DOI": "10.1093/brain/awu133",
+        "volume": "137",
+        "author": "VK Jirsa",
+        "year": "2014",
+        "unstructured": "Jirsa, V. K., Stacey, W. C., Quilichini, P. P., Ivanov, A. I. & Bernard, C. On the nature of seizure dynamics. Brain 137, 2210–2230 (2014).",
+        "journal-title": "Brain"
+      },
+      {
+        "key": "55_CR185",
+        "doi-asserted-by": "crossref",
+        "first-page": "021920",
+        "DOI": "10.1103/PhysRevE.76.021920",
+        "volume": "76",
+        "author": "S Feldt",
+        "year": "2007",
+        "unstructured": "Feldt, S., Osterhage, H., Mormann, F., Lehnertz, K. & Zochowski, M. Internetwork and intranetwork communications during bursting dynamics: applications to seizure prediction. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 76, 021920 (2007).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR186",
+        "doi-asserted-by": "crossref",
+        "first-page": "015109",
+        "DOI": "10.1063/1.3087432",
+        "volume": "19",
+        "author": "A Rothkegel",
+        "year": "2009",
+        "unstructured": "Rothkegel, A. & Lehnertz, K. Multistability, local pattern formation, and global collective firing in a small-world network of non-leaky integrate-and-fire neurons. Chaos 19, 015109 (2009).",
+        "journal-title": "Chaos"
+      },
+      {
+        "key": "55_CR187",
+        "doi-asserted-by": "crossref",
+        "first-page": "38001",
+        "DOI": "10.1209/0295-5075/95/38001",
+        "volume": "95",
+        "author": "A Rothkegel",
+        "year": "2011",
+        "unstructured": "Rothkegel, A. & Lehnertz, K. Recurrent events of synchrony in complex networks of pulse-coupled oscillators. Europhys. Lett. 95, 38001 (2011).",
+        "journal-title": "Europhys. Lett."
+      },
+      {
+        "key": "55_CR188",
+        "doi-asserted-by": "crossref",
+        "first-page": "202",
+        "DOI": "10.1016/j.eplepsyres.2011.11.006",
+        "volume": "99",
+        "author": "WS Anderson",
+        "year": "2012",
+        "unstructured": "Anderson, W. S., Azhar, F., Kudela, P., Bergey, G. K. & Franaszczuk, P. J. Epileptic seizures from abnormal networks: why some seizures defy predictability. Epilepsy Res. 99, 202–213 (2012).",
+        "journal-title": "Epilepsy Res."
+      },
+      {
+        "key": "55_CR189",
+        "doi-asserted-by": "crossref",
+        "first-page": "281",
+        "DOI": "10.3389/fphys.2012.00281",
+        "volume": "3",
+        "author": "G Baier",
+        "year": "2012",
+        "unstructured": "Baier, G., Goodfellow, M., Taylor, P. N., Wang, Y. J. & Garry, D. J. The importance of modeling epileptic seizure dynamics as spatio-temporal patterns. Front. Physiol. 3, 281 (2012).",
+        "journal-title": "Front. Physiol."
+      },
+      {
+        "key": "55_CR190",
+        "doi-asserted-by": "crossref",
+        "first-page": "052911",
+        "DOI": "10.1103/PhysRevE.88.052911",
+        "volume": "88",
+        "author": "G Ansmann",
+        "year": "2013",
+        "unstructured": "Ansmann, G., Karnatak, R., Lehnertz, K. & Feudel, U. Extreme events in excitable systems and mechanisms of their generation. Phys. Rev. E Stat. Nonlin. Soft Matter Phys. 88, 052911 (2013).",
+        "journal-title": "Phys. Rev. E Stat. Nonlin. Soft Matter Phys."
+      },
+      {
+        "key": "55_CR191",
+        "doi-asserted-by": "crossref",
+        "first-page": "261",
+        "DOI": "10.3389/fneur.2014.00261",
+        "volume": "5",
+        "author": "G Petkov",
+        "year": "2014",
+        "unstructured": "Petkov, G., Goodfellow, M., Richardson, M. P. & Terry, J. R. A critical role for network structure in seizure onset: a computational modeling approach. Front. Neurol. 5, 261 (2014).",
+        "journal-title": "Front. Neurol."
+      },
+      {
+        "key": "55_CR192",
+        "first-page": "011030",
+        "volume": "6",
+        "author": "G Ansmann",
+        "year": "2016",
+        "unstructured": "Ansmann, G., Lehnertz, K. & Feudel, U. Self-induced pattern switching on complex networks of excitable units. Phys. Rev. X 6, 011030 (2016).",
+        "journal-title": "Phys. Rev. X"
+      },
+      {
+        "key": "55_CR193",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Schiff, S. J. Neural Control Engineering: the Emerging Intersection Between Control Theory and Neuroscience (MIT Press, 2012).",
+        "DOI": "10.7551/mitpress/8436.001.0001"
+      },
+      {
+        "key": "55_CR194",
+        "doi-asserted-by": "crossref",
+        "first-page": "2336",
+        "DOI": "10.1109/TAC.2015.2406978",
+        "volume": "60",
+        "author": "MS Chong",
+        "year": "2015",
+        "unstructured": "Chong, M. S., Nešic´, D., Postoyan, R. & Kuhlmann, L. Parameter and state estimation of nonlinear systems using a multi-observer under the supervisory framework. IEEE Trans. Automat. Control 60, 2336–2349 (2015).",
+        "journal-title": "IEEE Trans. Automat. Control"
+      },
+      {
+        "key": "55_CR195",
+        "doi-asserted-by": "crossref",
+        "first-page": "438",
+        "DOI": "10.1016/j.neuroimage.2016.03.039",
+        "volume": "133",
+        "author": "L Kuhlmann",
+        "year": "2016",
+        "unstructured": "Kuhlmann, L. et al. Neural mass model-based tracking of anesthetic brain states. Neuroimage 133, 438–456 (2016).",
+        "journal-title": "Neuroimage"
+      },
+      {
+        "key": "55_CR196",
+        "first-page": "010202",
+        "volume": "23",
+        "author": "L Xian",
+        "year": "2013",
+        "unstructured": "Xian, L., Qing, G. & Xiao-Li, L. Control of epileptiform spikes based on nonlinear unscented Kalman filter. Chinese Phys. B 23, 010202 (2013).",
+        "journal-title": "Chinese Phys. B"
+      },
+      {
+        "key": "55_CR197",
+        "doi-asserted-by": "crossref",
+        "first-page": "202",
+        "DOI": "10.3389/fnins.2015.00202",
+        "volume": "9",
+        "author": "PN Taylor",
+        "year": "2015",
+        "unstructured": "Taylor, P. N. et al. Optimal control based seizure abatement using patient derived connectivity. Front. Neurosci. 9, 202 (2015).",
+        "journal-title": "Front. Neurosci."
+      },
+      {
+        "key": "55_CR198",
+        "doi-asserted-by": "crossref",
+        "first-page": "11733",
+        "DOI": "10.1523/JNEUROSCI.0516-14.2014",
+        "volume": "34",
+        "author": "Y Wei",
+        "year": "2014",
+        "unstructured": "Wei, Y., Ullah, G. & Schiff, S. J. Unification of neuronal spikes, seizures, and spreading depression. J. Neurosci. 34, 11733–11743 (2014).",
+        "journal-title": "J. Neurosci."
+      },
+      {
+        "key": "55_CR199",
+        "doi-asserted-by": "crossref",
+        "first-page": "368",
+        "DOI": "10.1097/WCO.0b013e328363372c",
+        "volume": "26",
+        "author": "A Ciantis De",
+        "year": "2013",
+        "unstructured": "De Ciantis, A. & Lemieux, L. Localisation of epileptic foci using novel imaging modalities. Curr. Opin. Neurol. 26, 368–373 (2013).",
+        "journal-title": "Curr. Opin. Neurol."
+      },
+      {
+        "key": "55_CR200",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/ncomms2376",
+        "volume": "4",
+        "author": "E Krook-Magnuson",
+        "year": "2013",
+        "unstructured": "Krook-Magnuson, E., Armstrong, C., Oijala, M. & Soltesz, I. On-demand optogenetic control of spontaneous seizures in temporal lobe epilepsy. Nat. Commun. 4, 1376 (2013).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "55_CR201",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1016/j.neuroscience.2012.07.015",
+        "volume": "222",
+        "author": "RA Badawy",
+        "year": "2012",
+        "unstructured": "Badawy, R. A., Freestone, D. R., Lai, A. & Cook, M. J. Epilepsy: ever-changing states of cortical excitability. Neuroscience 222, 89–99 (2012).",
+        "journal-title": "Neuroscience"
+      },
+      {
+        "key": "55_CR202",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.3390/electronics2010001",
+        "volume": "2",
+        "author": "K Bazaka",
+        "year": "2012",
+        "unstructured": "Bazaka, K. & Jacob, M. V. Implantable devices: issues and challenges. Electronics 2, 1–34 (2012).",
+        "journal-title": "Electronics"
+      },
+      {
+        "key": "55_CR203",
+        "doi-asserted-by": "crossref",
+        "first-page": "4",
+        "DOI": "10.1016/j.seizure.2016.01.013",
+        "volume": "36",
+        "author": "C Jory",
+        "year": "2016",
+        "unstructured": "Jory, C. et al. Safe and sound? A systematic literature review of seizure detection methods for personal use. Seizure 36, 4–15 (2016).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR204",
+        "doi-asserted-by": "crossref",
+        "first-page": "116",
+        "DOI": "10.1016/j.yebeh.2016.09.012",
+        "volume": "64",
+        "author": "AD Patel",
+        "year": "2016",
+        "unstructured": "Patel, A. D. et al. Patient-centered design criteria for wearable seizure detection devices. Epilepsy Behav. 64, 116–121 (2016).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR205",
+        "doi-asserted-by": "crossref",
+        "first-page": "291",
+        "DOI": "10.1016/j.yebeh.2014.06.023",
+        "volume": "37",
+        "author": "S Ramgopal",
+        "year": "2014",
+        "unstructured": "Ramgopal, S. et al. Seizure detection, seizure prediction, and closed-loop warning systems in epilepsy. Epilepsy Behav. 37, 291–307 (2014).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR206",
+        "doi-asserted-by": "crossref",
+        "first-page": "141",
+        "DOI": "10.1016/j.seizure.2016.07.012",
+        "volume": "41",
+        "author": "A Vel Van de",
+        "year": "2016",
+        "unstructured": "Van de Vel, A. et al. Non-EEG seizure detection systems and potential SUDEP prevention: state of the art: review and update. Seizure 41, 141–153 (2016).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR207",
+        "doi-asserted-by": "crossref",
+        "first-page": "474",
+        "DOI": "10.1016/j.yebeh.2010.08.010",
+        "volume": "19",
+        "author": "S Arthurs",
+        "year": "2010",
+        "unstructured": "Arthurs, S., Zaveri, H. P., Frei, M. G. & Osorio, I. Patient and caregiver perspectives on seizure prediction. Epilepsy Behav. 19, 474–477 (2010).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR208",
+        "doi-asserted-by": "crossref",
+        "first-page": "388",
+        "DOI": "10.1016/j.yebeh.2010.05.008",
+        "volume": "18",
+        "author": "A Schulze-Bonhage",
+        "year": "2010",
+        "unstructured": "Schulze-Bonhage, A. et al. Views of patients with epilepsy on seizure prediction devices. Epilepsy Behav. 18, 388–396 (2010).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR209",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.yebeh.2015.08.006",
+        "volume": "52",
+        "author": "C Hoppe",
+        "year": "2015",
+        "unstructured": "Hoppe, C. et al. Novel techniques for automated seizure registration: patients’ wants and needs. Epilepsy Behav. 52, 1–7 (2015).",
+        "journal-title": "Epilepsy Behav."
+      },
+      {
+        "key": "55_CR210",
+        "doi-asserted-by": "crossref",
+        "first-page": "1595",
+        "DOI": "10.1001/archneur.64.11.1595",
+        "volume": "64",
+        "author": "C Hoppe",
+        "year": "2007",
+        "unstructured": "Hoppe, C., Poepel, A. & Elger, C. E. Epilepsy: accuracy of patient seizure counts. Arch. Neurol. 64, 1595–1599 (2007).",
+        "journal-title": "Arch. Neurol."
+      },
+      {
+        "key": "55_CR211",
+        "doi-asserted-by": "crossref",
+        "first-page": "97",
+        "DOI": "10.1016/j.seizure.2015.03.004",
+        "volume": "29",
+        "author": "B Blachut",
+        "year": "2015",
+        "unstructured": "Blachut, B. et al. Counting seizures: The primary outcome measure in epileptology from the patients’ perspective. Seizure 29, 97–103 (2015).",
+        "journal-title": "Seizure"
+      },
+      {
+        "key": "55_CR212",
+        "doi-asserted-by": "crossref",
+        "first-page": "279",
+        "DOI": "10.1016/S1474-4422(18)30038-3",
+        "volume": "17",
+        "author": "CE Elger",
+        "year": "2018",
+        "unstructured": "Elger, C. E. & Hoppe, C. Diagnostic challenges in epilepsy: seizure under-reporting and seizure detection. Lancet Neurol. 17, 279–288 (2018).",
+        "journal-title": "Lancet Neurol."
+      },
+      {
+        "issue": "8",
+        "key": "55_CR213",
+        "doi-asserted-by": "crossref",
+        "first-page": "1740",
+        "DOI": "10.1007/s00415-018-8786-y",
+        "volume": "265",
+        "author": "Dongni Johansson",
+        "year": "2018",
+        "unstructured": "Johansson, D., Malmgren, K. & Murphy, M. A. Wearable sensors for clinical applications in epilepsy, Parkinson’s disease, and stroke: a mixed-methods systematic review. J. Neurol. 265, 1740–1752 (2018).",
+        "journal-title": "Journal of Neurology"
+      },
+      {
+        "key": "55_CR214",
+        "doi-asserted-by": "crossref",
+        "first-page": "2338",
+        "DOI": "10.3390/s17102338",
+        "volume": "17",
+        "author": "K Vandecasteele",
+        "year": "2017",
+        "unstructured": "Vandecasteele, K. et al. Automated epileptic seizure detection based on wearable ECG and PPG in a hospital environment. Sensors (Basel) 17, 2338 (2017).",
+        "journal-title": "Sensors (Basel)"
+      },
+      {
+        "key": "55_CR215",
+        "doi-asserted-by": "crossref",
+        "first-page": "270",
+        "DOI": "10.1016/j.jneumeth.2015.06.010",
+        "volume": "260",
+        "author": "K Gadhoumi",
+        "year": "2016",
+        "unstructured": "Gadhoumi, K., Lina, J. M., Mormann, F. & Gotman, J. Seizure prediction for therapeutic devices: a review. J. Neurosci. Methods 260, 270–282 (2016).",
+        "journal-title": "J. Neurosci. Methods"
+      },
+      {
+        "key": "55_CR216",
+        "doi-asserted-by": "crossref",
+        "first-page": "899",
+        "DOI": "10.1111/j.1528-1167.2010.02536.x",
+        "volume": "51",
+        "author": "R Fisher",
+        "year": "2010",
+        "unstructured": "Fisher, R. et al. Electrical stimulation of the anterior nucleus of thalamus for treatment of refractory epilepsy. Epilepsia 51, 899–908 (2010).",
+        "journal-title": "Epilepsia"
+      },
+      {
+        "key": "55_CR217",
+        "doi-asserted-by": "crossref",
+        "first-page": "563",
+        "DOI": "10.1586/17434440.2014.947274",
+        "volume": "11",
+        "author": "FT Sun",
+        "year": "2014",
+        "unstructured": "Sun, F. T. & Morrell, M. J. The RNS System: responsive cortical stimulation for the treatment of refractory partial epilepsy. Expert Rev. Med. Devices 11, 563–572 (2014).",
+        "journal-title": "Expert Rev. Med. Devices"
+      },
+      {
+        "key": "55_CR218",
+        "doi-asserted-by": "crossref",
+        "first-page": "259",
+        "DOI": "10.1111/head.12650",
+        "volume": "56",
+        "author": "H Yuan",
+        "year": "2016",
+        "unstructured": "Yuan, H. & Silberstein, S. D. Vagus nerve and vagus nerve stimulation, a comprehensive review: part II. Headache 56, 259–266 (2016).",
+        "journal-title": "Headache"
+      },
+      {
+        "key": "55_CR219",
+        "doi-asserted-by": "crossref",
+        "first-page": "1570",
+        "DOI": "10.1016/j.clinph.2013.02.112",
+        "volume": "124",
+        "author": "J Duun-Henriksen",
+        "year": "2013",
+        "unstructured": "Duun-Henriksen, J. et al. Subdural to subgaleal EEG signal transmission: the role of distance, leakage and insulating affectors. Clin. Neurophysiol. 124, 1570–1577 (2013).",
+        "journal-title": "Clin. Neurophysiol."
+      },
+      {
+        "key": "55_CR220",
+        "doi-asserted-by": "crossref",
+        "first-page": "190",
+        "DOI": "10.1038/ncpneuro0750",
+        "volume": "4",
+        "author": "WC Stacey",
+        "year": "2008",
+        "unstructured": "Stacey, W. C. & Litt, B. Technology insight: neuroengineering and epilepsy — designing devices for seizure control. Nat. Clin. Pract. Neurol. 4, 190–201 (2008).",
+        "journal-title": "Nat. Clin. Pract. Neurol."
+      },
+      {
+        "key": "55_CR221",
+        "volume": "10",
+        "author": "BH Brinkmann",
+        "year": "2015",
+        "unstructured": "Brinkmann, B. H. et al. Forecasting seizures using intracranial EEG measures and SVM in naturally occurring canine epilepsy. PLOS One 10, e0133900 (2015).",
+        "journal-title": "PLOS One"
+      }
+    ],
+    "container-title": [
+      "Nature Reviews Neurology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://www.nature.com/articles/s41582-018-0055-2",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "http://www.nature.com/articles/s41582-018-0055-2.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "http://www.nature.com/articles/s41582-018-0055-2.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          6
+        ]
+      ],
+      "date-time": "2025-07-06T08:57:41Z",
+      "timestamp": 1751792261000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41582-018-0055-2"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          21
+        ]
+      ]
+    },
+    "references-count": 221,
+    "journal-issue": {
+      "issue": "10",
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            10
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "55"
+    ],
+    "URL": "https://doi.org/10.1038/s41582-018-0055-2",
+    "relation": {},
+    "ISSN": [
+      "1759-4758",
+      "1759-4766"
+    ],
+    "issn-type": [
+      {
+        "value": "1759-4758",
+        "type": "print"
+      },
+      {
+        "value": "1759-4766",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          21
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "21 August 2018",
+        "order": 1,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ]
+  },
+  "theiler1992": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ],
+      "date-time": "2026-12-30T20:57:04Z",
+      "timestamp": 1798664224061,
+      "version": "4.11.3"
+    },
+    "reference-count": 75,
+    "publisher": "Elsevier BV",
+    "issue": "1-4",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              1992,
+              9,
+              1
+            ]
+          ],
+          "date-time": "1992-09-01T00:00:00Z",
+          "timestamp": 715305600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Physica D: Nonlinear Phenomena"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          1992,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/0167-2789(92)90102-s",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          10,
+          17
+        ]
+      ],
+      "date-time": "2002-10-17T15:58:10Z",
+      "timestamp": 1034870290000
+    },
+    "page": "77-94",
+    "source": "Crossref",
+    "is-referenced-by-count": 3170,
+    "title": [
+      "Testing for nonlinearity in time series: the method of surrogate data"
+    ],
+    "prefix": "10.1016",
+    "volume": "58",
+    "author": [
+      {
+        "given": "James",
+        "family": "Theiler",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephen",
+        "family": "Eubank",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "André",
+        "family": "Longtin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bryan",
+        "family": "Galdrikian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Doyne Farmer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB1",
+        "doi-asserted-by": "crossref",
+        "first-page": "529",
+        "DOI": "10.1038/311529a0",
+        "volume": "311",
+        "author": "Nicolis",
+        "year": "1984",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB2",
+        "doi-asserted-by": "crossref",
+        "first-page": "609",
+        "DOI": "10.1038/323609a0",
+        "volume": "323",
+        "author": "Grassberger",
+        "year": "1986",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB3",
+        "doi-asserted-by": "crossref",
+        "first-page": "523",
+        "DOI": "10.1038/326523b0",
+        "volume": "326",
+        "author": "Nicolis",
+        "year": "1987",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB4",
+        "doi-asserted-by": "crossref",
+        "first-page": "524",
+        "DOI": "10.1038/326524a0",
+        "volume": "326",
+        "author": "Grassberger",
+        "year": "1987",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB5",
+        "doi-asserted-by": "crossref",
+        "first-page": "75",
+        "DOI": "10.1016/0167-2789(86)90113-2",
+        "volume": "23",
+        "author": "Osborne",
+        "year": "1986",
+        "journal-title": "Physica D"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB6",
+        "first-page": "122",
+        "volume": "Vol. I",
+        "author": "Mayer-Kress",
+        "year": "1988"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB7",
+        "doi-asserted-by": "crossref",
+        "first-page": "357",
+        "DOI": "10.1016/0167-2789(89)90075-4",
+        "volume": "35",
+        "author": "Osborne",
+        "year": "1989",
+        "journal-title": "Physica D"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB8",
+        "doi-asserted-by": "crossref",
+        "first-page": "361",
+        "DOI": "10.1016/0167-2789(91)90036-9",
+        "volume": "47",
+        "author": "Provenzale",
+        "year": "1991",
+        "journal-title": "Physica D"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB9",
+        "doi-asserted-by": "crossref",
+        "first-page": "480",
+        "DOI": "10.1016/0375-9601(91)90651-N",
+        "volume": "155",
+        "author": "Theiler",
+        "year": "1991",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB10",
+        "doi-asserted-by": "crossref",
+        "first-page": "287",
+        "DOI": "10.1016/0375-9601(89)90638-5",
+        "volume": "134",
+        "author": "Ramsey",
+        "year": "1989",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB11",
+        "doi-asserted-by": "crossref",
+        "first-page": "3038",
+        "DOI": "10.1103/PhysRevA.41.3038",
+        "volume": "41",
+        "author": "Theiler",
+        "year": "1990",
+        "journal-title": "Phys. Rev. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB12_1",
+        "series-title": "Dynamical Systems and Bifurcations",
+        "author": "Takens",
+        "year": "1984"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB12_2",
+        "first-page": "99",
+        "volume": "Vol. 1125",
+        "year": "1985"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB13",
+        "first-page": "123",
+        "article-title": "Dimensions and Entropies in Chaotic Systems - Quantification of Complex Behavior",
+        "volume": "Vol. 32",
+        "author": "Caswell",
+        "year": "1986"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB14",
+        "first-page": "114",
+        "article-title": "Dimensions and Entropies in Chaotic Systems - Quantification of Complex Behavior",
+        "volume": "Vol. 32",
+        "author": "Holzfuss",
+        "year": "1986"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB15",
+        "article-title": "Quantifying Chaos: Practical Estimation of the Correlation Dimension",
+        "author": "Theiler",
+        "year": "1988"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB16",
+        "doi-asserted-by": "crossref",
+        "first-page": "176",
+        "DOI": "10.1016/0375-9601(89)90023-6",
+        "volume": "138",
+        "author": "Möller",
+        "year": "1989",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB17",
+        "doi-asserted-by": "crossref",
+        "first-page": "1055",
+        "DOI": "10.1364/JOSAA.7.001055",
+        "volume": "7",
+        "author": "Theiler",
+        "year": "1990",
+        "journal-title": "J. Opt. Soc. Am. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB18",
+        "first-page": "115",
+        "article-title": "Nonlinear Modeling and Forecasting",
+        "volume": "Vol. XII",
+        "author": "Smith",
+        "year": "1992"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB19",
+        "first-page": "163",
+        "article-title": "Nonlinear Modeling and Forecasting",
+        "volume": "Vol. XII",
+        "author": "Theiler",
+        "year": "1992"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB20",
+        "doi-asserted-by": "crossref",
+        "first-page": "145",
+        "DOI": "10.1111/j.1467-9892.1980.tb00308.x",
+        "volume": "1",
+        "author": "Subba Rao",
+        "year": "1980",
+        "journal-title": "J. Time Series Anal."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB21",
+        "doi-asserted-by": "crossref",
+        "first-page": "169",
+        "DOI": "10.1111/j.1467-9892.1982.tb00339.x",
+        "volume": "3",
+        "author": "Hinich",
+        "year": "1982",
+        "journal-title": "J. Time Series Anal."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB22",
+        "doi-asserted-by": "crossref",
+        "first-page": "269",
+        "DOI": "10.1111/j.1467-9892.1983.tb00373.x",
+        "volume": "4",
+        "author": "McLeod",
+        "year": "1983",
+        "journal-title": "J. Time Series Anal."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB23",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.1093/biomet/72.1.39",
+        "volume": "72",
+        "author": "Keenan",
+        "year": "1985",
+        "journal-title": "Biometrika"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB24",
+        "doi-asserted-by": "crossref",
+        "first-page": "461",
+        "DOI": "10.1093/biomet/73.2.461",
+        "volume": "73",
+        "author": "Tsay",
+        "year": "1986",
+        "journal-title": "Biometrika"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB25",
+        "first-page": "431",
+        "volume": "1",
+        "author": "Tsay",
+        "year": "1991",
+        "journal-title": "Stat. Sin."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB26",
+        "series-title": "Non-linear Time Series: A Dynamical System Approach",
+        "author": "Tong",
+        "year": "1990"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB27",
+        "doi-asserted-by": "crossref",
+        "first-page": "460",
+        "DOI": "10.1137/1021092",
+        "volume": "21",
+        "author": "Efron",
+        "year": "1979",
+        "journal-title": "SIAM Rev."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB28",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.2307/2347612",
+        "volume": "41",
+        "author": "Tsay",
+        "year": "1992",
+        "journal-title": "Appl. Stat."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB29",
+        "doi-asserted-by": "crossref",
+        "first-page": "311",
+        "DOI": "10.1086/296465",
+        "volume": "62",
+        "author": "Scheinkman",
+        "year": "1989",
+        "journal-title": "J. Business"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB30",
+        "doi-asserted-by": "crossref",
+        "first-page": "273",
+        "DOI": "10.1016/0167-2789(92)90115-4",
+        "article-title": "Nonlinear analysis of data sampled nonuniformly in time",
+        "volume": "58",
+        "author": "Breeden",
+        "year": "1992",
+        "journal-title": "Physica D"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB31_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "823",
+        "DOI": "10.1103/PhysRev.36.823",
+        "volume": "36",
+        "author": "Uhlenbeck",
+        "year": "1930",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB31_2",
+        "series-title": "Noise and Stochastic Processes",
+        "year": "1954"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB32",
+        "doi-asserted-by": "crossref",
+        "first-page": "886",
+        "DOI": "10.1161/01.RES.67.4.886",
+        "volume": "67",
+        "author": "Kaplan",
+        "year": "1990",
+        "journal-title": "Circulation Res."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB33",
+        "series-title": "A test for independence based on the correlation dimension",
+        "author": "Brock",
+        "year": "1986"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB34",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T.-H. Lee, H. White and C.W.J. Granger, Testing for neglected nonlinearity in time series models: A comparison of neural network methods and alternative tests J. Econometrics, to appear.",
+        "DOI": "10.1017/CBO9780511753961.009"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB35",
+        "series-title": "Chaos and Related Natural Phenomena",
+        "first-page": "141",
+        "author": "Kostelich",
+        "year": "1987"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB36",
+        "doi-asserted-by": "crossref",
+        "first-page": "4456",
+        "DOI": "10.1103/PhysRevA.36.4456",
+        "volume": "36",
+        "author": "Theiler",
+        "year": "1987",
+        "journal-title": "Phys. Rev. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB37",
+        "doi-asserted-by": "crossref",
+        "first-page": "63",
+        "DOI": "10.1016/0375-9601(90)90577-B",
+        "volume": "148",
+        "author": "Grassberger",
+        "year": "1990",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB38",
+        "doi-asserted-by": "crossref",
+        "first-page": "346",
+        "DOI": "10.1103/PhysRevLett.50.346",
+        "volume": "50",
+        "author": "Grassberger",
+        "year": "1983",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB39",
+        "doi-asserted-by": "crossref",
+        "first-page": "189",
+        "DOI": "10.1016/0167-2789(83)90298-1",
+        "volume": "9",
+        "author": "Grassberger",
+        "year": "1983",
+        "journal-title": "Physica D"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB40",
+        "article-title": "Invariants related to dimension and entropy",
+        "author": "Takens",
+        "year": "1983",
+        "journal-title": "Atas do 13° Colóqkio Brasiliero de Matemática"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB41",
+        "doi-asserted-by": "crossref",
+        "first-page": "128",
+        "DOI": "10.1016/0375-9601(88)90772-4",
+        "volume": "133",
+        "author": "Ellner",
+        "year": "1988",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB42",
+        "series-title": "Evolution, Learning and Cognition",
+        "first-page": "277",
+        "author": "Farmer",
+        "year": "1988"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB43",
+        "series-title": "Modeling Complex Phenomena",
+        "first-page": "131",
+        "author": "Casdagli",
+        "year": "1992"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB44",
+        "doi-asserted-by": "crossref",
+        "first-page": "303",
+        "DOI": "10.1111/j.2517-6161.1992.tb01884.x",
+        "article-title": "Chaos and deterministic versus stochastic nonlinear modeling",
+        "volume": "54",
+        "author": "Casdagli",
+        "year": "1992",
+        "journal-title": "J. R. Stat. Soc. B"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB45",
+        "doi-asserted-by": "crossref",
+        "first-page": "1082",
+        "DOI": "10.1103/PhysRevLett.55.1082",
+        "volume": "55",
+        "author": "Sano",
+        "year": "1985",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB46",
+        "doi-asserted-by": "crossref",
+        "first-page": "617",
+        "DOI": "10.1103/RevModPhys.57.617",
+        "volume": "57",
+        "author": "Eckmann",
+        "year": "1985",
+        "journal-title": "Rev. Mod. Phys."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB47",
+        "doi-asserted-by": "crossref",
+        "first-page": "4971",
+        "DOI": "10.1103/PhysRevA.34.4971",
+        "volume": "34",
+        "author": "Eckmann",
+        "year": "1986",
+        "journal-title": "Phys. Rev. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB48",
+        "doi-asserted-by": "crossref",
+        "first-page": "357",
+        "DOI": "10.1016/0375-9601(91)90958-B",
+        "volume": "153",
+        "author": "Ellner",
+        "year": "1991",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB49",
+        "doi-asserted-by": "crossref",
+        "unstructured": "D. McCaffrey, S. Ellner, A.R. Gallant and D. Nychka, Estimating the Lyapunov exponent of a chaotic system with nonparametric regression, J. Am. Stat. Assoc., to appear.",
+        "DOI": "10.1080/01621459.1992.10475270"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB50",
+        "first-page": "399",
+        "volume": "54",
+        "author": "Nychka",
+        "year": "1992",
+        "journal-title": "J. R. Stat. Soc. B"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB51",
+        "doi-asserted-by": "crossref",
+        "first-page": "411",
+        "DOI": "10.1016/0375-9601(91)90237-3",
+        "volume": "160",
+        "author": "Schreiber",
+        "year": "1991",
+        "journal-title": "Phys. Lett. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB52",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W.A. Brock, J. Lakonishok and B. LeBaron, Simple technical trading rules and the stochastic properties of stock returns, J. Finance, to appear.",
+        "DOI": "10.1111/j.1540-6261.1992.tb04681.x"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB53",
+        "series-title": "The Measurement of Power Spectra",
+        "author": "Blackman",
+        "year": "1959"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB54",
+        "doi-asserted-by": "crossref",
+        "first-page": "69",
+        "DOI": "10.1007/BF01608556",
+        "volume": "50",
+        "author": "Hénon",
+        "year": "1976",
+        "journal-title": "Commun. Math. Phys."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB55",
+        "doi-asserted-by": "crossref",
+        "first-page": "287",
+        "DOI": "10.1126/science.267326",
+        "volume": "197",
+        "author": "Mackey",
+        "year": "1977",
+        "journal-title": "Science"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB56",
+        "doi-asserted-by": "crossref",
+        "first-page": "2427",
+        "DOI": "10.1103/PhysRevA.34.2427",
+        "volume": "34",
+        "author": "Theiler",
+        "year": "1986",
+        "journal-title": "Phys. Rev. A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB57",
+        "doi-asserted-by": "crossref",
+        "first-page": "307",
+        "DOI": "10.1016/0167-2789(87)90106-0",
+        "volume": "25",
+        "author": "Haucke",
+        "year": "1987",
+        "journal-title": "Physica D"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB58",
+        "series-title": "Nonlinear Oscillations in Biology and Chemistry",
+        "first-page": "175",
+        "author": "Rapp",
+        "year": "1986"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB59",
+        "doi-asserted-by": "crossref",
+        "first-page": "99",
+        "DOI": "10.1007/BF01128848",
+        "volume": "2",
+        "author": "Rapp",
+        "year": "1989",
+        "journal-title": "Brain Topography"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB60",
+        "doi-asserted-by": "crossref",
+        "first-page": "267",
+        "DOI": "10.1098/rsta.1927.0007",
+        "volume": "226",
+        "author": "Yule",
+        "year": "1927",
+        "journal-title": "Philos. Trans. R. Soc. London A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB61",
+        "doi-asserted-by": "crossref",
+        "first-page": "245",
+        "DOI": "10.1111/j.2517-6161.1980.tb01126.x",
+        "volume": "42",
+        "author": "Tong",
+        "year": "1980",
+        "journal-title": "J. R. Stat. Soc. B"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB62",
+        "doi-asserted-by": "crossref",
+        "first-page": "617",
+        "DOI": "10.1098/rsta.1990.0042",
+        "volume": "330",
+        "author": "Weiss",
+        "year": "1990",
+        "journal-title": "Phil. Trans. R. Soc. London A"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB63",
+        "doi-asserted-by": "crossref",
+        "first-page": "407",
+        "DOI": "10.1007/BF00153060",
+        "volume": "126",
+        "author": "Kurths",
+        "year": "1990",
+        "journal-title": "Solar Phys."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB64",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1142/S0129065790000102",
+        "volume": "1",
+        "author": "Weigend",
+        "year": "1990",
+        "journal-title": "Intern. J. Neural Systems"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB65",
+        "doi-asserted-by": "crossref",
+        "first-page": "1705",
+        "DOI": "10.1029/90JA02150",
+        "volume": "96",
+        "author": "Mundt",
+        "year": "1991",
+        "journal-title": "J. Geophys. Res."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB66",
+        "series-title": "Nonlinear Modeling and Forecasting",
+        "first-page": "397",
+        "article-title": "Predicting sunspots and exchange rates with connectionist networks",
+        "volume": "Vol. XII",
+        "author": "Weigend",
+        "year": "1992"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB67",
+        "unstructured": "L. Smith, Identification and prediction of deterministic dynamical systems, this volume."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB68",
+        "series-title": "Chaos and Insect Ecology",
+        "first-page": "65",
+        "article-title": "Detecting low-dimensional chaos in population dynamics data: a critical review",
+        "author": "Ellner",
+        "year": "1991"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB69",
+        "doi-asserted-by": "crossref",
+        "first-page": "71",
+        "DOI": "10.1016/0304-3932(88)90170-5",
+        "volume": "22",
+        "author": "Brock",
+        "year": "1988",
+        "journal-title": "J. Monetary Econ."
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB70",
+        "series-title": "Measures of Complexity and Chaos",
+        "first-page": "79",
+        "article-title": "Statistical inference theory for measures of complexity in chaos theory and nonlinear science",
+        "author": "Brock",
+        "year": "1989"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB71",
+        "first-page": "137",
+        "article-title": "Nonlinear Modeling and Forecasting",
+        "volume": "Vol. XII",
+        "author": "Brock",
+        "year": "1992"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB72",
+        "doi-asserted-by": "crossref",
+        "first-page": "339",
+        "DOI": "10.1086/296466",
+        "volume": "62",
+        "author": "Hsieh",
+        "year": "1989",
+        "journal-title": "J. Business"
+      },
+      {
+        "key": "10.1016/0167-2789(92)90102-S_BIB73",
+        "doi-asserted-by": "crossref",
+        "first-page": "1839",
+        "DOI": "10.2307/2328575",
+        "volume": "46",
+        "author": "Hsieh",
+        "year": "1991",
+        "journal-title": "J. Finance"
+      }
+    ],
+    "container-title": [
+      "Physica D: Nonlinear Phenomena"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:016727899290102S?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:016727899290102S?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2024-12-10T12:22:41Z",
+      "timestamp": 1733833361000
+    },
+    "score": 86.49353,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/016727899290102S"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          1992,
+          9
+        ]
+      ]
+    },
+    "references-count": 75,
+    "journal-issue": {
+      "issue": "1-4",
+      "published-print": {
+        "date-parts": [
+          [
+            1992,
+            9
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "016727899290102S"
+    ],
+    "URL": "https://doi.org/10.1016/0167-2789(92)90102-s",
+    "ISSN": [
+      "0167-2789"
+    ],
+    "issn-type": [
+      {
+        "value": "0167-2789",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1992,
+          9
+        ]
+      ]
+    }
+  },
+  "mcnemar1947": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ],
+      "date-time": "2026-12-30T22:53:17Z",
+      "timestamp": 1798671197696,
+      "version": "4.11.3"
+    },
+    "reference-count": 0,
+    "publisher": "Cambridge University Press (CUP)",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2025-01-01T00:00:00Z",
+          "timestamp": 1735689600000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 28339,
+        "URL": "https://www.cambridge.org/core/terms"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Psychometrika"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          1947,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:p>Two formulas are presented for judging the significance of the difference between correlated proportions. The chi square equivalent of one of the developed formulas is pointed out.</jats:p>",
+    "DOI": "10.1007/bf02295996",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2006,
+          2,
+          14
+        ]
+      ],
+      "date-time": "2006-02-14T14:50:28Z",
+      "timestamp": 1139928628000
+    },
+    "page": "153-157",
+    "source": "Crossref",
+    "is-referenced-by-count": 4767,
+    "title": [
+      "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages"
+    ],
+    "prefix": "10.1017",
+    "volume": "12",
+    "author": [
+      {
+        "given": "Quinn",
+        "family": "McNemar",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Psychometrika"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://link.springer.com/content/pdf/10.1007/BF02295996.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "http://link.springer.com/article/10.1007/BF02295996/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0033312300045178",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          2
+        ]
+      ],
+      "date-time": "2025-04-02T23:56:39Z",
+      "timestamp": 1743638199000
+    },
+    "score": 96.30511,
+    "resource": {
+      "primary": {
+        "URL": "https://www.cambridge.org/core/product/identifier/S0033312300045178/type/journal_article"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          1947,
+          6
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            1947,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S0033312300045178"
+    ],
+    "URL": "https://doi.org/10.1007/bf02295996",
+    "ISSN": [
+      "0033-3123",
+      "1860-0980"
+    ],
+    "issn-type": [
+      {
+        "value": "0033-3123",
+        "type": "print"
+      },
+      {
+        "value": "1860-0980",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1947,
+          6
+        ]
+      ]
+    }
+  },
+  "mormann2007": {
+    "paperId": "afb9ad2b630e5cd4e165ee91f96668afc26cfad3",
+    "externalIds": {
+      "MAG": "2088222765",
+      "DOI": "10.1093/BRAIN/AWL241",
+      "CorpusId": 16675762,
+      "PubMed": "17008335"
+    },
+    "title": "Seizure prediction: the long and winding road.",
+    "venue": "Brain : a journal of neurology",
+    "year": 2007,
+    "journal": {
+      "name": "Brain : a journal of neurology",
+      "pages": "\n          314-33\n        ",
+      "volume": "130 Pt 2"
+    },
+    "authors": [
+      {
+        "authorId": "1908459",
+        "name": "F. Mormann"
+      },
+      {
+        "authorId": "9867654",
+        "name": "R. Andrzejak"
+      },
+      {
+        "authorId": "1792009",
+        "name": "C. Elger"
+      },
+      {
+        "authorId": "1752650",
+        "name": "K. Lehnertz"
+      }
+    ]
+  },
+  "shoeb2010": {
+    "paperId": "57e4afe9ca74414fa02f2e0a929b64dc9a03334d",
+    "externalIds": {
+      "MAG": "2138190513",
+      "DBLP": "conf/icml/ShoebG10",
+      "CorpusId": 11141395
+    },
+    "title": "Application of Machine Learning To Epileptic Seizure Detection",
+    "venue": "International Conference on Machine Learning",
+    "year": 2010,
+    "journal": {
+      "pages": "975-982"
+    },
+    "authors": [
+      {
+        "authorId": "2614750",
+        "name": "Ali H. Shoeb"
+      },
+      {
+        "authorId": "1724429",
+        "name": "J. Guttag"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "patients": [
+    {
+      "patient": "chb03",
+      "folds": 7,
+      "base": {
+        "sensitivity": 0.0,
+        "fpr_mean": 0.18908357494012357,
+        "false_alarms": 35,
+        "predicted": 0,
+        "auc": 0.6612989403732558
+      },
+      "meta": {
+        "sensitivity": 1.0,
+        "fpr_mean": 633.6730835029084,
+        "false_alarms": 117295,
+        "predicted": 7,
+        "auc": 0.6861575723852493
+      },
+      "folds_detail": [
+        {
+          "heldout": 0,
+          "meta_train_events": 250932,
+          "meta_positive": 860
+        },
+        {
+          "heldout": 1,
+          "meta_train_events": 250092,
+          "meta_positive": 852
+        },
+        {
+          "heldout": 2,
+          "meta_train_events": 249762,
+          "meta_positive": 867
+        },
+        {
+          "heldout": 3,
+          "meta_train_events": 240685,
+          "meta_positive": 856
+        },
+        {
+          "heldout": 4,
+          "meta_train_events": 241369,
+          "meta_positive": 862
+        },
+        {
+          "heldout": 5,
+          "meta_train_events": 239862,
+          "meta_positive": 854
+        },
+        {
+          "heldout": 6,
+          "meta_train_events": 241294,
+          "meta_positive": 855
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "folds": 7,
+      "base": {
+        "sensitivity": 0.2857142857142857,
+        "fpr_mean": 0.029756738661442707,
+        "false_alarms": 6,
+        "predicted": 2,
+        "auc": 0.7861410912595399
+      },
+      "meta": {
+        "sensitivity": 0.8571428571428571,
+        "fpr_mean": 450.30872616361245,
+        "false_alarms": 90798,
+        "predicted": 6,
+        "auc": 0.8247514010202488
+      },
+      "folds_detail": [
+        {
+          "heldout": 0,
+          "meta_train_events": 302032,
+          "meta_positive": 897
+        },
+        {
+          "heldout": 1,
+          "meta_train_events": 303121,
+          "meta_positive": 896
+        },
+        {
+          "heldout": 2,
+          "meta_train_events": 302581,
+          "meta_positive": 896
+        },
+        {
+          "heldout": 3,
+          "meta_train_events": 309707,
+          "meta_positive": 897
+        },
+        {
+          "heldout": 4,
+          "meta_train_events": 302025,
+          "meta_positive": 897
+        },
+        {
+          "heldout": 5,
+          "meta_train_events": 302645,
+          "meta_positive": 896
+        },
+        {
+          "heldout": 6,
+          "meta_train_events": 302027,
+          "meta_positive": 897
+        }
+      ]
+    }
+  ],
+  "overall": {
+    "folds": 14,
+    "base_sn": 0.14285714285714285,
+    "meta_sn": 0.9285714285714286,
+    "base_auc": 0.7237200158163979,
+    "meta_auc": 0.7554544867027491
+  }
+}

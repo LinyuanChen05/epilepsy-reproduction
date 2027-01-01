@@ -1,0 +1,161 @@
+{
+  "created": "2026-12-29 21:25:26",
+  "run_dir": "/home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/main_classbal_eq9",
+  "total_folds": 98,
+  "n_rep": 5000,
+  "method": "Monitoring-time circular time-shift (fold & patient scopes); fixed FA hours; tie-out to summary.json and per-fold official cross-check passed.",
+  "results": [
+    {
+      "tag": "newpdnet_pred_fixed0.5_oofSOP",
+      "ref_summary": {
+        "sn_patient_macro": 0.8471428571428572,
+        "sn_fold_micro": 0.8367346938775511,
+        "far_patient_macro": 11.674664578880442,
+        "far_pooled_fold_domains": 11.822628106993184,
+        "auc_oof_patient_macro": 0.7116267694571625,
+        "mean_lead_sec_over_predicted": 1796.8,
+        "total_false_events": 10525,
+        "total_false_hours": 890.2419922837946,
+        "folds": 98,
+        "patients": 20
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 82,
+          "n_targets": 98,
+          "obs_sn_micro": 0.8367346938775511,
+          "null_expected_hits": 64.4958,
+          "null_expected_sn_micro": 0.6581204081632653,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 10525,
+          "fixed_false_hours": 890.2419922837944,
+          "obs_far_per_h": 11.822628106993188,
+          "null_mean_fa": 10700.6432,
+          "null_mean_far_per_h": 12.019926371422853,
+          "exact_same_fa_replicates": 6,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 82,
+          "n_targets": 98,
+          "obs_sn_micro": 0.8367346938775511,
+          "null_expected_hits": 64.4012,
+          "null_expected_sn_micro": 0.6571551020408164,
+          "p_upper_better_than_random": 0.0009998000399920016,
+          "p_upper_formatted": "0.0009998",
+          "p_lower_worse_than_random": 0.9996000799840032,
+          "obs_fa": 10525,
+          "fixed_false_hours": 890.2419922837944,
+          "obs_far_per_h": 11.822628106993188,
+          "null_mean_fa": 10701.2354,
+          "null_mean_far_per_h": 12.020591583809072,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    },
+    {
+      "tag": "newpdnet_pred_calibrate_oof",
+      "ref_summary": {
+        "sn_patient_macro": 0.08333333333333333,
+        "sn_fold_micro": 0.07142857142857142,
+        "far_patient_macro": 0.2496050391874156,
+        "far_pooled_fold_domains": 0.15838390148085882,
+        "auc_oof_patient_macro": 0.7116267694571625,
+        "mean_lead_sec_over_predicted": 1220.7333333333333,
+        "total_false_events": 141,
+        "total_false_hours": 890.2419922837946,
+        "folds": 98,
+        "patients": 20
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 7,
+          "n_targets": 98,
+          "obs_sn_micro": 0.07142857142857142,
+          "null_expected_hits": 4.8058,
+          "null_expected_sn_micro": 0.04903877551020408,
+          "p_upper_better_than_random": 0.16816636672665466,
+          "p_upper_formatted": "0.1682",
+          "p_lower_worse_than_random": 0.9354129174165167,
+          "obs_fa": 141,
+          "fixed_false_hours": 890.2419922837944,
+          "obs_far_per_h": 0.15838390148085885,
+          "null_mean_fa": 181.0158,
+          "null_mean_far_per_h": 0.20333325272112662,
+          "exact_same_fa_replicates": 3,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 7,
+          "n_targets": 98,
+          "obs_sn_micro": 0.07142857142857142,
+          "null_expected_hits": 4.8758,
+          "null_expected_sn_micro": 0.049753061224489796,
+          "p_upper_better_than_random": 0.24495100979804038,
+          "p_upper_formatted": "0.245",
+          "p_lower_worse_than_random": 0.8498300339932013,
+          "obs_fa": 141,
+          "fixed_false_hours": 890.2419922837944,
+          "obs_far_per_h": 0.15838390148085885,
+          "null_mean_fa": 180.788,
+          "null_mean_far_per_h": 0.2030773672405781,
+          "exact_same_fa_replicates": 22,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    },
+    {
+      "tag": "newpdnet_det_alone_clean_rule",
+      "ref_summary": {
+        "sn_patient_macro": 0.5840476190476189,
+        "sn_fold_micro": 0.5612244897959183,
+        "far_patient_macro": 9.165795062467268,
+        "far_pooled_fold_domains": 8.733186159865358,
+        "latency_patient_macro": 56.25583333333334,
+        "total_false_events": 8324,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 55,
+          "n_targets": 98,
+          "obs_sn_micro": 0.5612244897959183,
+          "null_expected_hits": 18.4318,
+          "null_expected_sn_micro": 0.18807959183673467,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 8324,
+          "fixed_false_hours": 953.1458333333335,
+          "obs_far_per_h": 8.733186159865356,
+          "null_mean_fa": 8375.8166,
+          "null_mean_far_per_h": 8.7875499289633,
+          "exact_same_fa_replicates": 4,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 55,
+          "n_targets": 98,
+          "obs_sn_micro": 0.5612244897959183,
+          "null_expected_hits": 18.4534,
+          "null_expected_sn_micro": 0.1883,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 8324,
+          "fixed_false_hours": 953.1458333333335,
+          "obs_far_per_h": 8.733186159865356,
+          "null_mean_fa": 8375.6444,
+          "null_mean_far_per_h": 8.7873692640598,
+          "exact_same_fa_replicates": 3,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    }
+  ]
+}

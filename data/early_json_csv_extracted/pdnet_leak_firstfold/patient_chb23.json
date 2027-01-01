@@ -1,0 +1,27 @@
+{
+  "patient": "chb23",
+  "n_seizures": 1,
+  "interictal_hours": 16.21,
+  "folds": [
+    {
+      "heldout": 0,
+      "onset": 3962.0,
+      "end": 4075.0,
+      "apt": 3600.0,
+      "sop": 3600,
+      "auc": 0.9918322023442321,
+      "predicted": false,
+      "lead": NaN,
+      "far": 0.0,
+      "twi": 0.0,
+      "alarms": 0,
+      "false_alarms": 0,
+      "inter_hours": 16.21,
+      "det_success": false,
+      "det_latency": NaN,
+      "det_far": 0.0,
+      "train_windows": 47804,
+      "test_windows": 47804
+    }
+  ]
+}

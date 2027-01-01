@@ -1,0 +1,269 @@
+{
+  "created": "2026-12-30 01:23:31",
+  "run_dir": "/home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/main_v4",
+  "total_folds": 100,
+  "n_rep": 5000,
+  "method": "Monitoring-time concatenated circle per fold containing ALL target and FA pieces of that fold; fixed FA hours; B random circular shifts. Tie-out to summary.json and per-fold official eval_prediction_events cross-check passed.",
+  "results": [
+    {
+      "tag": "repnet_newR1_fixed_base_eval",
+      "tmode": "fixed",
+      "mmcd_mode": "base_eval",
+      "main_summary_ref": {
+        "folds": 100,
+        "hits": 40,
+        "sn_fold_micro": 0.4,
+        "sn_patient_macro": 0.3684964726631393,
+        "fpr_pooled_per_h": 0.14769021031653995,
+        "fpr_patient_macro_per_h": 0.32052845312919376,
+        "auc_window_oof_fold_macro": 0.9055582720108283,
+        "false_events_clean_interictal": 52,
+        "false_hours_clean_interictal": 352.0883333333332
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 40,
+          "n_targets": 100,
+          "obs_sn_micro": 0.4,
+          "null_expected_hits": 12.7274,
+          "null_expected_sn_micro": 0.127274,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 52,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.14769021031653995,
+          "null_mean_fa": 75.7642,
+          "null_mean_far_per_h": 0.21518520447046915,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 40,
+          "n_targets": 100,
+          "obs_sn_micro": 0.4,
+          "null_expected_hits": 12.6608,
+          "null_expected_sn_micro": 0.126608,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 52,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.14769021031653995,
+          "null_mean_fa": 75.8116,
+          "null_mean_far_per_h": 0.21531982977756536,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    },
+    {
+      "tag": "repnet_newR1_fixed_mcd_t5",
+      "tmode": "fixed",
+      "mmcd_mode": "mcd_t5",
+      "main_summary_ref": {
+        "folds": 100,
+        "hits": 40,
+        "sn_fold_micro": 0.4,
+        "sn_patient_macro": 0.3684964726631393,
+        "fpr_pooled_per_h": 0.14485001396429878,
+        "fpr_patient_macro_per_h": 0.32053352682664793,
+        "auc_window_oof_fold_macro": 0.9054638201745329,
+        "false_events_clean_interictal": 51,
+        "false_hours_clean_interictal": 352.0883333333332
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 40,
+          "n_targets": 100,
+          "obs_sn_micro": 0.4,
+          "null_expected_hits": 12.524,
+          "null_expected_sn_micro": 0.12524,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 51,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.14485001396429878,
+          "null_mean_fa": 74.7514,
+          "null_mean_far_per_h": 0.21230865360491932,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 40,
+          "n_targets": 100,
+          "obs_sn_micro": 0.4,
+          "null_expected_hits": 12.584,
+          "null_expected_sn_micro": 0.12584,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 51,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.14485001396429878,
+          "null_mean_fa": 74.6196,
+          "null_mean_far_per_h": 0.21193431572569393,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    },
+    {
+      "tag": "repnet_newR1_fixed_mmcd_causal_mc",
+      "tmode": "fixed",
+      "mmcd_mode": "mmcd_causal_mc",
+      "main_summary_ref": {
+        "folds": 100,
+        "hits": 39,
+        "sn_fold_micro": 0.39,
+        "sn_patient_macro": 0.3623236331569665,
+        "fpr_pooled_per_h": 0.16473138842998686,
+        "fpr_patient_macro_per_h": 0.347130364944982,
+        "auc_window_oof_fold_macro": 0.9159401117518187,
+        "false_events_clean_interictal": 58,
+        "false_hours_clean_interictal": 352.0883333333332
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 39,
+          "n_targets": 100,
+          "obs_sn_micro": 0.39,
+          "null_expected_hits": 13.098,
+          "null_expected_sn_micro": 0.13098,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 58,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.16473138842998686,
+          "null_mean_fa": 79.9826,
+          "null_mean_far_per_h": 0.22716628876276324,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 39,
+          "n_targets": 100,
+          "obs_sn_micro": 0.39,
+          "null_expected_hits": 12.9616,
+          "null_expected_sn_micro": 0.129616,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 58,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.16473138842998686,
+          "null_mean_fa": 80.0314,
+          "null_mean_far_per_h": 0.2273048903447526,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    },
+    {
+      "tag": "repnet_newR1_fixed_mmcd_paper_mc",
+      "tmode": "fixed",
+      "mmcd_mode": "mmcd_paper_mc",
+      "main_summary_ref": {
+        "folds": 100,
+        "hits": 38,
+        "sn_fold_micro": 0.38,
+        "sn_patient_macro": 0.35121252204585535,
+        "fpr_pooled_per_h": 0.1732519774867103,
+        "fpr_patient_macro_per_h": 0.3663673991042671,
+        "auc_window_oof_fold_macro": 0.9149611051821576,
+        "false_events_clean_interictal": 61,
+        "false_hours_clean_interictal": 352.0883333333332
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 38,
+          "n_targets": 100,
+          "obs_sn_micro": 0.38,
+          "null_expected_hits": 13.1224,
+          "null_expected_sn_micro": 0.131224,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 61,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.1732519774867103,
+          "null_mean_fa": 81.2166,
+          "null_mean_far_per_h": 0.2306710910614288,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 38,
+          "n_targets": 100,
+          "obs_sn_micro": 0.38,
+          "null_expected_hits": 13.06,
+          "null_expected_sn_micro": 0.1306,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 61,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.1732519774867103,
+          "null_mean_fa": 81.3454,
+          "null_mean_far_per_h": 0.23103690835159746,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    },
+    {
+      "tag": "repnet_newR1_calibrate_oof_mmcd_causal_mc",
+      "tmode": "calibrate_oof",
+      "mmcd_mode": "mmcd_causal_mc",
+      "main_summary_ref": {
+        "folds": 100,
+        "hits": 40,
+        "sn_fold_micro": 0.4,
+        "sn_patient_macro": 0.3670855379188712,
+        "fpr_pooled_per_h": 0.17609217383895145,
+        "fpr_patient_macro_per_h": 0.4054757065152515,
+        "auc_window_oof_fold_macro": 0.9159401117518187,
+        "false_events_clean_interictal": 62,
+        "false_hours_clean_interictal": 352.0883333333332
+      },
+      "scopes": {
+        "fold": {
+          "obs_hits": 40,
+          "n_targets": 100,
+          "obs_sn_micro": 0.4,
+          "null_expected_hits": 13.0284,
+          "null_expected_sn_micro": 0.13028399999999998,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 62,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.17609217383895145,
+          "null_mean_fa": 83.3492,
+          "null_mean_far_per_h": 0.23672809380221826,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        },
+        "patient": {
+          "obs_hits": 40,
+          "n_targets": 100,
+          "obs_sn_micro": 0.4,
+          "null_expected_hits": 13.051,
+          "null_expected_sn_micro": 0.13051000000000001,
+          "p_upper_better_than_random": 0.0001999600079984003,
+          "p_upper_formatted": "<=0.0002",
+          "p_lower_worse_than_random": 1.0,
+          "obs_fa": 62,
+          "fixed_false_hours": 352.0883333333332,
+          "obs_far_per_h": 0.17609217383895145,
+          "null_mean_fa": 83.2296,
+          "null_mean_far_per_h": 0.23638840631849026,
+          "exact_same_fa_replicates": 0,
+          "p_upper_exact_same_fa": null
+        }
+      }
+    }
+  ]
+}

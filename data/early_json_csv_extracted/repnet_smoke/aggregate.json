@@ -1,0 +1,14 @@
+{
+  "base": {
+    "folds": 1,
+    "seizures": 7,
+    "predicted": 4,
+    "sensitivity": 0.5714285714285714,
+    "mean_patient_sensitivity": 0.5714285714285714,
+    "false_alarms": 26,
+    "interictal_hours": 14.329166666666667,
+    "fpr": 1.8144809537656295,
+    "auc_mean": 0.1677566921846691,
+    "auc_std": 0.0
+  }
+}

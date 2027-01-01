@@ -1,0 +1,226 @@
+{
+  "patient": "chb18",
+  "fold": 5,
+  "seed": 406047,
+  "best_epoch": 7,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.1529870874681658,
+      "val_auc": 0.2628362108714586
+    },
+    {
+      "epoch": 2,
+      "loss": 0.12253929636040295,
+      "val_auc": 0.3738874476617189
+    },
+    {
+      "epoch": 3,
+      "loss": 0.10921553611221299,
+      "val_auc": 0.8852055572891682
+    },
+    {
+      "epoch": 4,
+      "loss": 0.09284420110577948,
+      "val_auc": 0.9006925652860384
+    },
+    {
+      "epoch": 5,
+      "loss": 0.08599429187903344,
+      "val_auc": 0.9116152559976526
+    },
+    {
+      "epoch": 6,
+      "loss": 0.07950244558604896,
+      "val_auc": 0.9398245998071809
+    },
+    {
+      "epoch": 7,
+      "loss": 0.07430508042714472,
+      "val_auc": 0.9593561518147818
+    },
+    {
+      "epoch": 8,
+      "loss": 0.06919928020997226,
+      "val_auc": 0.934136901573758
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0676821694411851,
+      "val_auc": 0.9181124219292158
+    },
+    {
+      "epoch": 10,
+      "loss": 0.06656621520323876,
+      "val_auc": 0.9423489467139244
+    },
+    {
+      "epoch": 11,
+      "loss": 0.06272007748331622,
+      "val_auc": 0.9369537373840873
+    },
+    {
+      "epoch": 12,
+      "loss": 0.059820488442191795,
+      "val_auc": 0.9566562184165545
+    },
+    {
+      "epoch": 13,
+      "loss": 0.05878223809926598,
+      "val_auc": 0.9348839592192223
+    }
+  ],
+  "threshold": 0.8,
+  "validation": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 0,
+    "inter_hours": 4.002777777777778,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0029983342587451417,
+    "details": [
+      {
+        "file": "chb18_29.npy",
+        "onset_sec": 3477.0,
+        "lead_sec": 167.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb18_29.npy",
+        "seconds": [
+          3310,
+          3398,
+          3454
+        ]
+      },
+      {
+        "file": "chb18_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_18.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_24.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb18_36.npy",
+        "onset_sec": 463.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb18_36.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_06.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_11.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_17.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_23.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb18_34.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.2101826994780015
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb18_30.npy",
+      "chb18_02.npy",
+      "chb18_07.npy",
+      "chb18_13.npy",
+      "chb18_19.npy",
+      "chb18_25.npy",
+      "chb18_31.npy",
+      "chb18_03.npy",
+      "chb18_08.npy",
+      "chb18_14.npy",
+      "chb18_20.npy",
+      "chb18_26.npy",
+      "chb18_32.npy",
+      "chb18_04.npy",
+      "chb18_09.npy",
+      "chb18_15.npy",
+      "chb18_21.npy",
+      "chb18_27.npy",
+      "chb18_28.npy",
+      "chb18_35.npy",
+      "chb18_05.npy",
+      "chb18_10.npy",
+      "chb18_16.npy",
+      "chb18_22.npy",
+      "chb18_33.npy"
+    ],
+    "validation": [
+      "chb18_29.npy",
+      "chb18_01.npy",
+      "chb18_12.npy",
+      "chb18_18.npy",
+      "chb18_24.npy"
+    ],
+    "test": [
+      "chb18_36.npy",
+      "chb18_06.npy",
+      "chb18_11.npy",
+      "chb18_17.npy",
+      "chb18_23.npy",
+      "chb18_34.npy"
+    ]
+  }
+}

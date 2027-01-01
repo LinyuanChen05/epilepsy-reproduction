@@ -1,0 +1,34 @@
+{
+  "patient": "chb01",
+  "n_seizures": 1,
+  "interictal_hours": 22.566111111111113,
+  "folds": [
+    {
+      "heldout": 0,
+      "onset": 10196.0,
+      "end": 10236.0,
+      "apt": 3005.3333333333335,
+      "sop": 3005.3333333333335,
+      "auc": 0.9899342672148502,
+      "predicted": true,
+      "lead": 3004.0,
+      "far": 45.86523548093257,
+      "twi": 0.020577033728799626,
+      "alarms": 14639,
+      "false_alarms": 1035,
+      "inter_hours": 22.566111111111113,
+      "det_success": true,
+      "det_latency": 6.0,
+      "det_far": 29.978975141196354,
+      "train_windows": 65773,
+      "test_windows": 72993,
+      "det_pretrain": true,
+      "pretrain_epochs": 2,
+      "freeze_shared_epochs": 1,
+      "shared_lr": 0.0001,
+      "det_aux_weight": 0.1,
+      "det_pretrain_loss": 0.325307149871353,
+      "det_checkpoint": "/home/xchen/simulation/epilepsy_repro_full/pdnet_detpretrain_smoke/pdnet_detpretrain_chb01_sz00.pt"
+    }
+  ]
+}

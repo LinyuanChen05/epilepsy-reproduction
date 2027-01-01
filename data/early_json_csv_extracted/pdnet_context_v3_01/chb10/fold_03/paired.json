@@ -1,0 +1,110 @@
+{
+  "V2": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.00277623542476402,
+    "details": [
+      {
+        "file": "chb10_30.npy",
+        "onset_sec": 3021.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_30.npy",
+        "seconds": [
+          3026
+        ]
+      },
+      {
+        "file": "chb10_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_16.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.8056991051454139
+  },
+  "current": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.002591153063113085,
+    "details": [
+      {
+        "file": "chb10_30.npy",
+        "onset_sec": 3021.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_30.npy",
+        "seconds": [
+          3028
+        ]
+      },
+      {
+        "file": "chb10_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_16.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.8089802386278896
+  },
+  "history": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.001943364797334814,
+    "details": [
+      {
+        "file": "chb10_30.npy",
+        "onset_sec": 3021.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_30.npy",
+        "seconds": [
+          3054
+        ]
+      },
+      {
+        "file": "chb10_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_16.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.8450531319910515
+  }
+}

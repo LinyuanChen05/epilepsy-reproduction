@@ -1,0 +1,210 @@
+{
+  "patient": "chb17",
+  "fold": 0,
+  "seed": 405042,
+  "best_epoch": 2,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.16033953924807628,
+      "val_auc": 0.8668096868310043
+    },
+    {
+      "epoch": 2,
+      "loss": 0.10173517769364405,
+      "val_auc": 0.8675404445969993
+    },
+    {
+      "epoch": 3,
+      "loss": 0.09443223650564221,
+      "val_auc": 0.842904242730812
+    },
+    {
+      "epoch": 4,
+      "loss": 0.07933454703923065,
+      "val_auc": 0.7892427759762255
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0785053483323401,
+      "val_auc": 0.7709819613935884
+    },
+    {
+      "epoch": 6,
+      "loss": 0.06829291495030389,
+      "val_auc": 0.7804267119513671
+    },
+    {
+      "epoch": 7,
+      "loss": 0.06604601529392495,
+      "val_auc": 0.7393742039798749
+    },
+    {
+      "epoch": 8,
+      "loss": 0.059333638760960324,
+      "val_auc": 0.750040196193556
+    }
+  ],
+  "threshold": 0.5,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.127777777777778,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb17a_04.npy",
+        "onset_sec": 3025.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb17a_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17b_57.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17c_02.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17c_05.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17c_08.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17a_06.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17b_60.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 15,
+    "inter_hours": 4.871111111111111,
+    "far_h": 3.0793795620437954,
+    "active_inter": 0.013458029197080291,
+    "active_all": 0.009365079365079364,
+    "details": [
+      {
+        "file": "chb17a_03.npy",
+        "onset_sec": 2282.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb17a_03.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17a_08.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17b_69.npy",
+        "seconds": [
+          138,
+          280,
+          298,
+          348,
+          356,
+          370,
+          850,
+          968,
+          978,
+          986,
+          990,
+          1028,
+          1104,
+          1182,
+          1194
+        ]
+      },
+      {
+        "file": "chb17c_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17c_07.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17b_59.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb17a_05.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.822589311958066
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb17b_63.npy",
+      "chb17b_58.npy",
+      "chb17c_03.npy",
+      "chb17c_06.npy",
+      "chb17c_13.npy",
+      "chb17b_68.npy",
+      "chb17b_67.npy"
+    ],
+    "validation": [
+      "chb17a_04.npy",
+      "chb17b_57.npy",
+      "chb17c_02.npy",
+      "chb17c_05.npy",
+      "chb17c_08.npy",
+      "chb17a_06.npy",
+      "chb17b_60.npy"
+    ],
+    "test": [
+      "chb17a_03.npy",
+      "chb17a_08.npy",
+      "chb17b_69.npy",
+      "chb17c_04.npy",
+      "chb17c_07.npy",
+      "chb17b_59.npy",
+      "chb17a_05.npy"
+    ]
+  }
+}

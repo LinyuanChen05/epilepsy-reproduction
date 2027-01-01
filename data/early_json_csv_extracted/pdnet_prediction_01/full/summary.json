@@ -1,0 +1,217 @@
+{
+  "folds": 94,
+  "hits": 16,
+  "events": 101,
+  "sensitivity": 0.15841584158415842,
+  "inter_hours": 618.9527777777778,
+  "false_alarms": 311,
+  "far_h": 0.5024615950777074,
+  "median_lead_sec": 281.0,
+  "known_events": 101,
+  "requested_folds": 94,
+  "complete": true,
+  "patient_mean_sensitivity": 0.1276190476190476,
+  "by_patient": {
+    "chb01": {
+      "folds": 7,
+      "hits": 6,
+      "events": 7,
+      "sensitivity": 0.8571428571428571,
+      "inter_hours": 22.56611111111111,
+      "false_alarms": 28,
+      "far_h": 1.24079864103006,
+      "median_lead_sec": 285.5
+    },
+    "chb02": {
+      "folds": 3,
+      "hits": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "inter_hours": 27.88722222222222,
+      "false_alarms": 16,
+      "far_h": 0.5737394665019823,
+      "median_lead_sec": null
+    },
+    "chb03": {
+      "folds": 7,
+      "hits": 0,
+      "events": 7,
+      "sensitivity": 0.0,
+      "inter_hours": 26.44333333333333,
+      "false_alarms": 8,
+      "far_h": 0.3025337199041977,
+      "median_lead_sec": null
+    },
+    "chb04": {
+      "folds": 3,
+      "hits": 0,
+      "events": 4,
+      "sensitivity": 0.0,
+      "inter_hours": 143.40222222222224,
+      "false_alarms": 6,
+      "far_h": 0.04184035579798856,
+      "median_lead_sec": null
+    },
+    "chb05": {
+      "folds": 5,
+      "hits": 1,
+      "events": 5,
+      "sensitivity": 0.2,
+      "inter_hours": 22.525,
+      "false_alarms": 26,
+      "far_h": 1.1542730299667037,
+      "median_lead_sec": 295.0
+    },
+    "chb06": {
+      "folds": 7,
+      "hits": 0,
+      "events": 10,
+      "sensitivity": 0.0,
+      "inter_hours": 37.75277777777778,
+      "false_alarms": 46,
+      "far_h": 1.2184533882716504,
+      "median_lead_sec": null
+    },
+    "chb07": {
+      "folds": 3,
+      "hits": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "inter_hours": 57.27833333333333,
+      "false_alarms": 2,
+      "far_h": 0.034917217097797305,
+      "median_lead_sec": null
+    },
+    "chb08": {
+      "folds": 5,
+      "hits": 0,
+      "events": 5,
+      "sensitivity": 0.0,
+      "inter_hours": 6.216111111111111,
+      "false_alarms": 9,
+      "far_h": 1.447850567521673,
+      "median_lead_sec": null
+    },
+    "chb09": {
+      "folds": 3,
+      "hits": 0,
+      "events": 4,
+      "sensitivity": 0.0,
+      "inter_hours": 55.985,
+      "false_alarms": 11,
+      "far_h": 0.1964812003215147,
+      "median_lead_sec": null
+    },
+    "chb10": {
+      "folds": 7,
+      "hits": 2,
+      "events": 7,
+      "sensitivity": 0.2857142857142857,
+      "inter_hours": 28.805,
+      "false_alarms": 39,
+      "far_h": 1.353931609095643,
+      "median_lead_sec": 288.5
+    },
+    "chb11": {
+      "folds": 3,
+      "hits": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "inter_hours": 30.08222222222222,
+      "false_alarms": 0,
+      "far_h": 0.0,
+      "median_lead_sec": null
+    },
+    "chb14": {
+      "folds": 7,
+      "hits": 1,
+      "events": 7,
+      "sensitivity": 0.14285714285714285,
+      "inter_hours": 9.62888888888889,
+      "false_alarms": 34,
+      "far_h": 3.5310408492960996,
+      "median_lead_sec": 281.0
+    },
+    "chb16": {
+      "folds": 6,
+      "hits": 1,
+      "events": 6,
+      "sensitivity": 0.16666666666666666,
+      "inter_hours": 7.636111111111111,
+      "false_alarms": 30,
+      "far_h": 3.9287013459439795,
+      "median_lead_sec": 193.0
+    },
+    "chb17": {
+      "folds": 3,
+      "hits": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "inter_hours": 13.11,
+      "false_alarms": 19,
+      "far_h": 1.4492753623188406,
+      "median_lead_sec": null
+    },
+    "chb18": {
+      "folds": 6,
+      "hits": 0,
+      "events": 6,
+      "sensitivity": 0.0,
+      "inter_hours": 26.968333333333334,
+      "false_alarms": 4,
+      "far_h": 0.14832210617390768,
+      "median_lead_sec": null
+    },
+    "chb19": {
+      "folds": 3,
+      "hits": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "inter_hours": 25.08277777777778,
+      "false_alarms": 2,
+      "far_h": 0.0797359852931405,
+      "median_lead_sec": null
+    },
+    "chb20": {
+      "folds": 6,
+      "hits": 3,
+      "events": 6,
+      "sensitivity": 0.5,
+      "inter_hours": 16.784444444444443,
+      "false_alarms": 9,
+      "far_h": 0.5362107771746326,
+      "median_lead_sec": 188.0
+    },
+    "chb21": {
+      "folds": 4,
+      "hits": 0,
+      "events": 4,
+      "sensitivity": 0.0,
+      "inter_hours": 25.644444444444446,
+      "false_alarms": 2,
+      "far_h": 0.0779896013864818,
+      "median_lead_sec": null
+    },
+    "chb22": {
+      "folds": 3,
+      "hits": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "inter_hours": 18.944444444444443,
+      "false_alarms": 4,
+      "far_h": 0.21114369501466276,
+      "median_lead_sec": null
+    },
+    "chb23": {
+      "folds": 3,
+      "hits": 2,
+      "events": 5,
+      "sensitivity": 0.4,
+      "inter_hours": 16.21,
+      "false_alarms": 16,
+      "far_h": 0.987045033929673,
+      "median_lead_sec": 163.0
+    }
+  },
+  "problems": []
+}

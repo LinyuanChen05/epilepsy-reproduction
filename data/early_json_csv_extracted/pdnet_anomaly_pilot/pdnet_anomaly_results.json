@@ -1,0 +1,176 @@
+{
+  "patients": [
+    {
+      "patient": "chb03",
+      "folds": [
+        {
+          "heldout": 0,
+          "success": false,
+          "far": 0.5294340098323459,
+          "auc": 0.4645254002269003,
+          "false_alarms": 14,
+          "sop": 3600.0,
+          "threshold": 605.7448120117188,
+          "best_epoch": 19
+        },
+        {
+          "heldout": 1,
+          "success": false,
+          "far": 2.2690028992814826,
+          "auc": 0.4609352770166024,
+          "false_alarms": 60,
+          "sop": 3600.0,
+          "threshold": 660.8167724609375,
+          "best_epoch": 18
+        },
+        {
+          "heldout": 2,
+          "success": false,
+          "far": 0.11345014496407413,
+          "auc": 0.6270456741879912,
+          "false_alarms": 3,
+          "sop": 3600.0,
+          "threshold": 861.013671875,
+          "best_epoch": 18
+        },
+        {
+          "heldout": 3,
+          "success": false,
+          "far": 1.4748518845329637,
+          "auc": 0.6221682983878873,
+          "false_alarms": 39,
+          "sop": 3600.0,
+          "threshold": 479.7012939453125,
+          "best_epoch": 19
+        },
+        {
+          "heldout": 4,
+          "success": false,
+          "far": 0.3025337199041977,
+          "auc": 0.5559134137288682,
+          "false_alarms": 8,
+          "sop": 3600.0,
+          "threshold": 907.8574829101562,
+          "best_epoch": 17
+        },
+        {
+          "heldout": 5,
+          "success": false,
+          "far": 1.5126685995209883,
+          "auc": 0.5703547768113506,
+          "false_alarms": 40,
+          "sop": 3600.0,
+          "threshold": 591.3248291015625,
+          "best_epoch": 19
+        },
+        {
+          "heldout": 6,
+          "success": false,
+          "far": 2.495903189209631,
+          "auc": 0.4562227108408762,
+          "false_alarms": 66,
+          "sop": 3600.0,
+          "threshold": 457.8008728027344,
+          "best_epoch": 19
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "folds": [
+        {
+          "heldout": 0,
+          "success": false,
+          "far": 0.0,
+          "auc": 0.7431641002958903,
+          "false_alarms": 0,
+          "sop": 3492.0,
+          "threshold": 89.31272888183594,
+          "best_epoch": 20
+        },
+        {
+          "heldout": 1,
+          "success": true,
+          "far": 0.0,
+          "auc": 0.8589209692247358,
+          "false_alarms": 0,
+          "sop": 3600.0,
+          "threshold": 78.97943115234375,
+          "best_epoch": 20
+        },
+        {
+          "heldout": 2,
+          "success": false,
+          "far": 0.0,
+          "auc": 0.7513989983734819,
+          "false_alarms": 0,
+          "sop": 3182.0,
+          "threshold": 89.0051498413086,
+          "best_epoch": 20
+        },
+        {
+          "heldout": 3,
+          "success": false,
+          "far": 0.0,
+          "auc": 0.5342941512789915,
+          "false_alarms": 0,
+          "sop": 3182.0,
+          "threshold": 97.29766845703125,
+          "best_epoch": 20
+        },
+        {
+          "heldout": 4,
+          "success": false,
+          "far": 0.0,
+          "auc": 0.9098827377020597,
+          "false_alarms": 0,
+          "sop": 3182.0,
+          "threshold": 118.35198211669922,
+          "best_epoch": 16
+        },
+        {
+          "heldout": 5,
+          "success": false,
+          "far": 0.0,
+          "auc": 0.9036361999909995,
+          "false_alarms": 0,
+          "sop": 3486.0,
+          "threshold": 86.91399383544922,
+          "best_epoch": 19
+        },
+        {
+          "heldout": 6,
+          "success": false,
+          "far": 0.0,
+          "auc": 0.7019570640143596,
+          "false_alarms": 0,
+          "sop": 3182.0,
+          "threshold": 111.07686614990234,
+          "best_epoch": 20
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/pdnet_anomaly_pilot",
+    "patients": "chb03,chb10",
+    "max_folds": 0,
+    "epochs": 20,
+    "patience": 5,
+    "batch_size": 64,
+    "eval_batch": 128,
+    "workers": 2,
+    "lr": 0.001,
+    "val_frac": 0.2,
+    "normal_quantile": 0.999,
+    "gpu": 0,
+    "seed": 42
+  },
+  "overall": {
+    "folds": 14,
+    "sn": 0.07142857142857142,
+    "far": 0.6212746033746918,
+    "auc": 0.6543156980057854
+  }
+}

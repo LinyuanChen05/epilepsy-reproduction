@@ -1,0 +1,22 @@
+{
+  "checkpoint": "/home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/main_classbal_eq9/checkpoints/chb03_k000.pt",
+  "edf": "/home/xchen/chb-mit/chb03/chb03_01.edf",
+  "patient": "chb03",
+  "windows": 1800,
+  "duration_sec_of_edf": 3600.0,
+  "missing_channels_zero_filled": [],
+  "unit": "uV",
+  "filter": "0.5-45Hz order10 butter",
+  "detection_alert_count": 6,
+  "detection_alerts_sec_from_edf_start": [
+    200.0,
+    304.0,
+    364.0,
+    516.0,
+    810.0,
+    2038.0
+  ],
+  "pred_probability_max": 0.7369536757469177,
+  "det_probability_mean": 0.2418704330921173,
+  "note": "Offline single-EDF inference with matching cache preprocessing and deterministic eval-mode model; not a streaming service."
+}

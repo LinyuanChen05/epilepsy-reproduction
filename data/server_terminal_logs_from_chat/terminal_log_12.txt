@@ -1,0 +1,100 @@
+(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy
+source ~/seizure-env/bin/activate
+
+FIX_REVIEW_DIR=$HOME/simulation/epilepsy_fix_20261229/p05_pdnet/smoke_review_zips \
+python -B fix_pdnet_paper_20261229.py --mode run \
+  --patients chb03 --max-folds 1 --epochs 2 --gpu 2 --workers 4 \
+  --cache-root $HOME/simulation/epilepsy_fix_20261229/p07_data/cache/pdnet \
+  --out $HOME/simulation/epilepsy_fix_20261229/p05_pdnet/smoke_cli_v1 \
+  --allow-partial
+[scope] requested_patients=1 shard=0/1 shard_patients=1 total_scope_folds=1 shard_scope_folds=1
+[scope] shard patient list: chb03
+[model profile] {'shared_macs': 1835008, 'shared_plus_pred_macs': 2424960, 'shared_plus_det_macs': 7373504, 'params_total': 59461, 'params_shared': 10336, 'params_pred_head': 4810, 'params_det_head': 44315, 'model_size_bytes_train': 237844} (paper reference: 5.34k/2.43M pred, 44.57k/7.37M det)
+[patient] chb03 (1/1 of shard) evaluable_folds_total=7 running_folds=1
+[chb03 k=0] epoch 1/2 Lp=0.0024 Ld=0.0265 Lm=0.0000 w=0.000 a=0.9929 batch_n=193 6.2s
+[chb03 k=0] epoch 2/2 Lp=0.0023 Ld=0.0171 Lm=0.0035 w=0.017 a=0.9929 batch_n=193 4.1s
+[fold done] chb03 k=0/7 train_pred=49243 test_unseen=14602 pos/neg=0/10800 AUC_oof=nan sec=11.9
+/home/xchen/code/epilepsy/fix_pdnet_paper_20261229.py:805: RuntimeWarning: Mean of empty slice
+  "auc_oof_patient_macro": float(np.nanmean([r["auc"] for r in p_recs])),
+[review published] /home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/smoke_review_zips/pdnet_summary_review.zip
+
+================ FIX PDNET SUMMARY ================
+[fixed]
+  prediction_preictal: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 19.300261096605745, 'far_pooled_fold_domains': 19.300261096605745, 'auc_oof_patient_macro': nan, 'mean_lead_sec_over_predicted': 332.0, 'total_false_events': 154, 'total_false_hours': 7.979166666666667, 'folds': 1, 'patients': 1}
+  detector_alone: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 12.62419637638808, 'far_pooled_fold_domains': 12.62419637638808, 'latency_patient_macro': 2.0, 'total_false_events': 102, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1}
+  two_stage_paper_fig5_ictal_tolerant: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 11.386530064977483, 'far_pooled_fold_domains': 11.386530064977483, 'latency_patient_macro': 2.0, 'total_false_events': 92, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.8998082454458294, 'analytical_avg_macs_paper_runtime_formula': 6877700.694151486, 'analytical_mac_reduction_vs_detector_alone': 0.06724120660252086}
+  two_stage_preictal_only: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 0.1237666311410596, 'far_pooled_fold_domains': 0.1237666311410596, 'latency_patient_macro': 2.0, 'total_false_events': 1, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.013148883714559651, 'analytical_avg_macs_paper_runtime_formula': 2490027.8296123818, 'analytical_mac_reduction_vs_detector_alone': 0.6623006063857317}
+[calibrate_oof]
+  prediction_preictal: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 19.300261096605745, 'far_pooled_fold_domains': 19.300261096605745, 'auc_oof_patient_macro': nan, 'mean_lead_sec_over_predicted': 332.0, 'total_false_events': 154, 'total_false_hours': 7.979166666666667, 'folds': 1, 'patients': 1}
+  detector_alone: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 12.62419637638808, 'far_pooled_fold_domains': 12.62419637638808, 'latency_patient_macro': 2.0, 'total_false_events': 102, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1}
+  two_stage_paper_fig5_ictal_tolerant: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 11.386530064977483, 'far_pooled_fold_domains': 11.386530064977483, 'latency_patient_macro': 2.0, 'total_false_events': 92, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.8998082454458294, 'analytical_avg_macs_paper_runtime_formula': 6877700.694151486, 'analytical_mac_reduction_vs_detector_alone': 0.06724120660252086}
+  two_stage_preictal_only: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 0.1237666311410596, 'far_pooled_fold_domains': 0.1237666311410596, 'latency_patient_macro': 2.0, 'total_false_events': 1, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.013148883714559651, 'analytical_avg_macs_paper_runtime_formula': 2490027.8296123818, 'analytical_mac_reduction_vs_detector_alone': 0.6623006063857317}
+Saved summary zip: /home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/smoke_cli_v1/pdnet_summary_review.zip
+(seizure-env) [xchen@prime-kepler epilepsy]$ mkdir -p $HOME/simulation/epilepsy_fix_20261229/p05_pdnet/infer_smoke
+python -B fix_pdnet_paper_20261229.py --mode infer-edf \
+  --checkpoint $HOME/simulation/epilepsy_fix_20261229/p05_pdnet/smoke_cli_v1/checkpoints/chb03_k000.pt \
+  --edf $HOME/chb-mit/chb03/chb03_01.edf \
+  --out-json $HOME/simulation/epilepsy_fix_20261229/p05_pdnet/infer_smoke/chb03_k000_on_chb03_01.json \
+  --gpu 2
+[infer-edf] windows=1800 det_events=14 missing_zero_filled=[] out=/home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/infer_smoke/chb03_k000_on_chb03_01.json
+(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy
+source ~/seizure-env/bin/activate
+
+FIX_REVIEW_DIR=$HOME/simulation/epilepsy_fix_20261229/p05_pdnet/pilot_review_zips \
+python -B fix_pdnet_paper_20261229.py --mode run \
+  --patients chb03 --max-folds 1 --epochs 30 --gpu 2 --workers 4 \
+  --cache-root $HOME/simulation/epilepsy_fix_20261229/p07_data/cache/pdnet \
+  --out $HOME/simulation/epilepsy_fix_20261229/p05_pdnet/pilot_chb03_e30_v1 \
+  --allow-partial
+[scope] requested_patients=1 shard=0/1 shard_patients=1 total_scope_folds=1 shard_scope_folds=1
+[scope] shard patient list: chb03
+[model profile] {'shared_macs': 1835008, 'shared_plus_pred_macs': 2424960, 'shared_plus_det_macs': 7373504, 'params_total': 59461, 'params_shared': 10336, 'params_pred_head': 4810, 'params_det_head': 44315, 'model_size_bytes_train': 237844} (paper reference: 5.34k/2.43M pred, 44.57k/7.37M det)
+[patient] chb03 (1/1 of shard) evaluable_folds_total=7 running_folds=1
+[chb03 k=0] epoch 1/30 Lp=0.0024 Ld=0.0265 Lm=0.0000 w=0.000 a=0.9929 batch_n=193 4.7s
+[chb03 k=0] epoch 2/30 Lp=0.0023 Ld=0.0171 Lm=0.0034 w=0.017 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 3/30 Lp=0.0023 Ld=0.0162 Lm=0.0016 w=0.041 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 4/30 Lp=0.0023 Ld=0.0139 Lm=0.0010 w=0.086 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 5/30 Lp=0.0022 Ld=0.0121 Lm=0.0007 w=0.165 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 6/30 Lp=0.0022 Ld=0.0127 Lm=0.0004 w=0.287 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 7/30 Lp=0.0022 Ld=0.0132 Lm=0.0004 w=0.449 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 8/30 Lp=0.0022 Ld=0.0119 Lm=0.0003 w=0.638 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 9/30 Lp=0.0022 Ld=0.0116 Lm=0.0002 w=0.819 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 10/30 Lp=0.0022 Ld=0.0166 Lm=0.0002 w=0.951 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 11/30 Lp=0.0022 Ld=0.0121 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 12/30 Lp=0.0022 Ld=0.0129 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 13/30 Lp=0.0022 Ld=0.0118 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 14/30 Lp=0.0022 Ld=0.0113 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 15/30 Lp=0.0021 Ld=0.0114 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.0s
+[chb03 k=0] epoch 16/30 Lp=0.0021 Ld=0.0097 Lm=0.0001 w=1.000 a=0.9929 batch_n=193 4.0s
+[chb03 k=0] epoch 17/30 Lp=0.0021 Ld=0.0123 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 18/30 Lp=0.0021 Ld=0.0104 Lm=0.0001 w=1.000 a=0.9929 batch_n=193 4.2s
+[chb03 k=0] epoch 19/30 Lp=0.0021 Ld=0.0084 Lm=0.0001 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 20/30 Lp=0.0021 Ld=0.0076 Lm=0.0001 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 21/30 Lp=0.0021 Ld=0.0089 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 22/30 Lp=0.0021 Ld=0.0095 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 23/30 Lp=0.0021 Ld=0.0103 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 24/30 Lp=0.0020 Ld=0.0101 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 25/30 Lp=0.0020 Ld=0.0093 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 26/30 Lp=0.0021 Ld=0.0104 Lm=0.0003 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 27/30 Lp=0.0021 Ld=0.0125 Lm=0.0003 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 28/30 Lp=0.0020 Ld=0.0123 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 29/30 Lp=0.0020 Ld=0.0106 Lm=0.0002 w=1.000 a=0.9929 batch_n=193 4.1s
+[chb03 k=0] epoch 30/30 Lp=0.0020 Ld=0.0088 Lm=0.0001 w=1.000 a=0.9929 batch_n=193 4.1s
+[fold done] chb03 k=0/7 train_pred=49243 test_unseen=14602 pos/neg=0/10800 AUC_oof=nan sec=124.2
+/home/xchen/code/epilepsy/fix_pdnet_paper_20261229.py:805: RuntimeWarning: Mean of empty slice
+  "auc_oof_patient_macro": float(np.nanmean([r["auc"] for r in p_recs])),
+[review published] /home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/pilot_review_zips/pdnet_summary_review.zip
+
+================ FIX PDNET SUMMARY ================
+[fixed]
+  prediction_preictal: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 13.284595300261095, 'far_pooled_fold_domains': 13.284595300261095, 'auc_oof_patient_macro': nan, 'mean_lead_sec_over_predicted': 332.0, 'total_false_events': 106, 'total_false_hours': 7.979166666666667, 'folds': 1, 'patients': 1}
+  detector_alone: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 4.826898614501324, 'far_pooled_fold_domains': 4.826898614501324, 'latency_patient_macro': 2.0, 'total_false_events': 39, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1}
+  two_stage_paper_fig5_ictal_tolerant: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 3.960532196513907, 'far_pooled_fold_domains': 3.960532196513907, 'latency_patient_macro': 2.0, 'total_false_events': 32, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.7942062731132722, 'analytical_avg_macs_paper_runtime_formula': 6355124.687577045, 'analytical_mac_reduction_vs_detector_alone': 0.13811334643921747}
+  two_stage_preictal_only: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 0.1237666311410596, 'far_pooled_fold_domains': 0.1237666311410596, 'latency_patient_macro': 2.0, 'total_false_events': 1, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.013148883714559651, 'analytical_avg_macs_paper_runtime_formula': 2490027.8296123818, 'analytical_mac_reduction_vs_detector_alone': 0.6623006063857317}
+[calibrate_oof]
+  prediction_preictal: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 13.284595300261095, 'far_pooled_fold_domains': 13.284595300261095, 'auc_oof_patient_macro': nan, 'mean_lead_sec_over_predicted': 332.0, 'total_false_events': 106, 'total_false_hours': 7.979166666666667, 'folds': 1, 'patients': 1}
+  detector_alone: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 4.826898614501324, 'far_pooled_fold_domains': 4.826898614501324, 'latency_patient_macro': 2.0, 'total_false_events': 39, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1}
+  two_stage_paper_fig5_ictal_tolerant: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 3.960532196513907, 'far_pooled_fold_domains': 3.960532196513907, 'latency_patient_macro': 2.0, 'total_false_events': 32, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.7942062731132722, 'analytical_avg_macs_paper_runtime_formula': 6355124.687577045, 'analytical_mac_reduction_vs_detector_alone': 0.13811334643921747}
+  two_stage_preictal_only: {'sn_patient_macro': 1.0, 'sn_fold_micro': 1.0, 'far_patient_macro': 0.1237666311410596, 'far_pooled_fold_domains': 0.1237666311410596, 'latency_patient_macro': 2.0, 'total_false_events': 1, 'total_false_monitoring_hours': 8.079722222222221, 'folds': 1, 'patients': 1, 'detector_active_fraction_patient_macro': 0.013148883714559651, 'analytical_avg_macs_paper_runtime_formula': 2490027.8296123818, 'analytical_mac_reduction_vs_detector_alone': 0.6623006063857317}
+Saved summary zip: /home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/pilot_chb03_e30_v1/pdnet_summary_review.zip
+(seizure-env) [xchen@prime-kepler epilepsy]$

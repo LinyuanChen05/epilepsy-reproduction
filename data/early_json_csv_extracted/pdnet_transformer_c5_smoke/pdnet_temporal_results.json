@@ -1,0 +1,47 @@
+{
+  "patients": [
+    {
+      "patient": "chb03",
+      "folds": [
+        {
+          "heldout": 0,
+          "success": false,
+          "far": 0.64288415479642,
+          "auc": 0.6753939241144586,
+          "false_alarms": 17,
+          "sop": 3600.0,
+          "best_epoch": 1
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/pdnet_transformer_c5_smoke",
+    "patients": "chb03",
+    "max_folds": 1,
+    "context_windows": 5,
+    "val_frac": 0.2,
+    "temporal": "transformer",
+    "hidden": 128,
+    "transformer_layers": 1,
+    "nhead": 8,
+    "dim_feedforward": 512,
+    "dropout": 0.1,
+    "epochs": 2,
+    "patience": 8,
+    "batch_size": 16,
+    "eval_batch": 32,
+    "workers": 2,
+    "lr": 0.001,
+    "pred_threshold": 0.5,
+    "gpu": 0,
+    "seed": 42
+  },
+  "overall": {
+    "folds": 1,
+    "sn": 0.0,
+    "far": 0.64288415479642,
+    "auc": 0.6753939241144586
+  }
+}

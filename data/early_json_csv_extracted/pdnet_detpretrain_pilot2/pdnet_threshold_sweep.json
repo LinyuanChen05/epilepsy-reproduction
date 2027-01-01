@@ -1,0 +1,344 @@
+{
+  "target_far": 0.01,
+  "k": 9,
+  "n": 15,
+  "patients": [
+    {
+      "patient": "chb05",
+      "folds": 5,
+      "best_threshold": 0.6500000000000001,
+      "sensitivity": 0.0,
+      "far": 0.0,
+      "false_alarms": 0,
+      "predicted": 0,
+      "auc": 0.7252122572676587,
+      "rows": [
+        {
+          "threshold": 0.05,
+          "sensitivity": 1.0,
+          "far": 1796.1997780244176,
+          "false_alarms": 202297,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.1,
+          "sensitivity": 1.0,
+          "far": 1759.6981132075475,
+          "false_alarms": 198186,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.15000000000000002,
+          "sensitivity": 1.0,
+          "far": 1586.0688124306325,
+          "false_alarms": 178631,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.2,
+          "sensitivity": 1.0,
+          "far": 1137.5183129855716,
+          "false_alarms": 128113,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.25,
+          "sensitivity": 1.0,
+          "far": 694.7658157602664,
+          "false_alarms": 78248,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.3,
+          "sensitivity": 1.0,
+          "far": 316.04883462819095,
+          "false_alarms": 35595,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.35000000000000003,
+          "sensitivity": 0.8,
+          "far": 80.21309655937847,
+          "false_alarms": 9034,
+          "predicted": 4
+        },
+        {
+          "threshold": 0.4,
+          "sensitivity": 0.4,
+          "far": 18.04217536071032,
+          "false_alarms": 2032,
+          "predicted": 2
+        },
+        {
+          "threshold": 0.45,
+          "sensitivity": 0.4,
+          "far": 2.823529411764706,
+          "false_alarms": 318,
+          "predicted": 2
+        },
+        {
+          "threshold": 0.5,
+          "sensitivity": 0.4,
+          "far": 0.43507214206437295,
+          "false_alarms": 49,
+          "predicted": 2
+        },
+        {
+          "threshold": 0.55,
+          "sensitivity": 0.2,
+          "far": 0.15094339622641512,
+          "false_alarms": 17,
+          "predicted": 1
+        },
+        {
+          "threshold": 0.6000000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0532741398446171,
+          "false_alarms": 6,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.6500000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0,
+          "false_alarms": 0,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.7000000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0,
+          "false_alarms": 0,
+          "predicted": 0
+        }
+      ]
+    },
+    {
+      "patient": "chb14",
+      "folds": 7,
+      "best_threshold": 0.7000000000000001,
+      "sensitivity": 0.0,
+      "far": 0.0,
+      "false_alarms": 0,
+      "predicted": 0,
+      "auc": 0.5559126144521627,
+      "rows": [
+        {
+          "threshold": 0.05,
+          "sensitivity": 1.0,
+          "far": 1793.6352246876136,
+          "false_alarms": 120895,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.1,
+          "sensitivity": 1.0,
+          "far": 1790.9053443671492,
+          "false_alarms": 120711,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.15000000000000002,
+          "sensitivity": 1.0,
+          "far": 1785.7126372358312,
+          "false_alarms": 120361,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.2,
+          "sensitivity": 1.0,
+          "far": 1762.6421812666906,
+          "false_alarms": 118806,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.25,
+          "sensitivity": 1.0,
+          "far": 1663.1944215489104,
+          "false_alarms": 112103,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.3,
+          "sensitivity": 1.0,
+          "far": 1391.6603474992583,
+          "false_alarms": 93801,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.35000000000000003,
+          "sensitivity": 1.0,
+          "far": 794.320991724638,
+          "false_alarms": 53539,
+          "predicted": 7
+        },
+        {
+          "threshold": 0.4,
+          "sensitivity": 0.8571428571428571,
+          "far": 331.11667930500147,
+          "false_alarms": 22318,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.45,
+          "sensitivity": 0.7142857142857143,
+          "far": 88.261184926313,
+          "false_alarms": 5949,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.5,
+          "sensitivity": 0.14285714285714285,
+          "far": 12.59602386996802,
+          "false_alarms": 849,
+          "predicted": 1
+        },
+        {
+          "threshold": 0.55,
+          "sensitivity": 0.0,
+          "far": 2.0029013220797203,
+          "false_alarms": 135,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.6000000000000001,
+          "sensitivity": 0.0,
+          "far": 0.6082885496686558,
+          "false_alarms": 41,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.6500000000000001,
+          "sensitivity": 0.0,
+          "far": 0.13352675480531467,
+          "false_alarms": 9,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.7000000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0,
+          "false_alarms": 0,
+          "predicted": 0
+        }
+      ]
+    },
+    {
+      "patient": "chb16",
+      "folds": 6,
+      "best_threshold": 0.6000000000000001,
+      "sensitivity": 0.0,
+      "far": 0.0,
+      "false_alarms": 0,
+      "predicted": 0,
+      "auc": 0.7374903251375526,
+      "rows": [
+        {
+          "threshold": 0.05,
+          "sensitivity": 1.0,
+          "far": 1662.299017824663,
+          "false_alarms": 76161,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.1,
+          "sensitivity": 1.0,
+          "far": 1632.091669698072,
+          "false_alarms": 74777,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.15000000000000002,
+          "sensitivity": 1.0,
+          "far": 1552.6664241542378,
+          "false_alarms": 71138,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.2,
+          "sensitivity": 1.0,
+          "far": 1393.4230629319754,
+          "false_alarms": 63842,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.25,
+          "sensitivity": 1.0,
+          "far": 1201.1131320480174,
+          "false_alarms": 55031,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.3,
+          "sensitivity": 1.0,
+          "far": 820.771189523463,
+          "false_alarms": 37605,
+          "predicted": 6
+        },
+        {
+          "threshold": 0.35000000000000003,
+          "sensitivity": 0.8333333333333334,
+          "far": 417.70825754819936,
+          "false_alarms": 19138,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.4,
+          "sensitivity": 0.8333333333333334,
+          "far": 132.68097489996362,
+          "false_alarms": 6079,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.45,
+          "sensitivity": 0.8333333333333334,
+          "far": 23.790469261549656,
+          "false_alarms": 1090,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.5,
+          "sensitivity": 0.8333333333333334,
+          "far": 4.627137140778465,
+          "false_alarms": 212,
+          "predicted": 5
+        },
+        {
+          "threshold": 0.55,
+          "sensitivity": 0.5,
+          "far": 0.5893052018915969,
+          "false_alarms": 27,
+          "predicted": 3
+        },
+        {
+          "threshold": 0.6000000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0,
+          "false_alarms": 0,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.6500000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0,
+          "false_alarms": 0,
+          "predicted": 0
+        },
+        {
+          "threshold": 0.7000000000000001,
+          "sensitivity": 0.0,
+          "far": 0.0,
+          "false_alarms": 0,
+          "predicted": 0
+        }
+      ]
+    }
+  ],
+  "overall": {
+    "folds": 18,
+    "predicted": 0,
+    "sensitivity": 0.0,
+    "far_mean": 0.0,
+    "auc_mean": 0.6728717322857913
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "paper": "pdnet",
+  "patient": "chb06",
+  "fs": 256,
+  "channels": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "FP2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2"
+  ],
+  "filter": "0.5-45 Hz 10th-order Butterworth",
+  "dtype": "int16",
+  "scale": 10.0,
+  "files": [
+    {
+      "file": "chb06_01.edf",
+      "offset": 0.0,
+      "duration": 14427.0,
+      "seizures": [
+        [
+          1724.0,
+          1738.0
+        ],
+        [
+          7461.0,
+          7476.0
+        ],
+        [
+          13525.0,
+          13540.0
+        ]
+      ]
+    },
+    {
+      "file": "chb06_02.edf",
+      "offset": 14427.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_03.edf",
+      "offset": 28827.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_04.edf",
+      "offset": 43227.0,
+      "duration": 13261.0,
+      "seizures": [
+        [
+          327.0,
+          347.0
+        ],
+        [
+          6211.0,
+          6231.0
+        ]
+      ]
+    },
+    {
+      "file": "chb06_05.edf",
+      "offset": 56488.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_06.edf",
+      "offset": 70888.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_07.edf",
+      "offset": 85288.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_08.edf",
+      "offset": 99688.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_09.edf",
+      "offset": 114088.0,
+      "duration": 14400.0,
+      "seizures": [
+        [
+          12500.0,
+          12516.0
+        ]
+      ]
+    },
+    {
+      "file": "chb06_10.edf",
+      "offset": 128488.0,
+      "duration": 14400.0,
+      "seizures": [
+        [
+          10833.0,
+          10845.0
+        ]
+      ]
+    },
+    {
+      "file": "chb06_12.edf",
+      "offset": 142888.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_13.edf",
+      "offset": 157288.0,
+      "duration": 14400.0,
+      "seizures": [
+        [
+          506.0,
+          519.0
+        ]
+      ]
+    },
+    {
+      "file": "chb06_14.edf",
+      "offset": 171688.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_15.edf",
+      "offset": 186088.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_16.edf",
+      "offset": 200488.0,
+      "duration": 3030.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_17.edf",
+      "offset": 203518.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb06_18.edf",
+      "offset": 217918.0,
+      "duration": 7928.0,
+      "seizures": [
+        [
+          7799.0,
+          7811.0
+        ]
+      ]
+    },
+    {
+      "file": "chb06_24.edf",
+      "offset": 225846.0,
+      "duration": 14400.0,
+      "seizures": [
+        [
+          9387.0,
+          9403.0
+        ]
+      ]
+    }
+  ],
+  "total_duration": 240246.0
+}

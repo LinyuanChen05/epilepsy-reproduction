@@ -1,0 +1,35 @@
+{
+  "patient": "chb01",
+  "n_seizures": 1,
+  "interictal_hours": 22.566111111111113,
+  "folds": [
+    {
+      "heldout": 0,
+      "onset": 10196.0,
+      "end": 10236.0,
+      "apt": 3570.0,
+      "sop": 3570.0,
+      "auc": 0.9982191421091936,
+      "predicted": true,
+      "lead": 3570.0,
+      "far": 13.161328442354563,
+      "twi": 0.024454064717648025,
+      "alarms": 18569,
+      "false_alarms": 297,
+      "inter_hours": 22.566111111111113,
+      "det_success": true,
+      "det_latency": 6.0,
+      "det_far": 36.1874922702725,
+      "train_windows": 65773,
+      "test_windows": 72993,
+      "pred_label_sec": 1800,
+      "det_pretrain": false,
+      "pretrain_epochs": 0,
+      "freeze_shared_epochs": 5,
+      "shared_lr": 0.0001,
+      "det_aux_weight": 0.1,
+      "det_pretrain_loss": NaN,
+      "det_checkpoint": null
+    }
+  ]
+}

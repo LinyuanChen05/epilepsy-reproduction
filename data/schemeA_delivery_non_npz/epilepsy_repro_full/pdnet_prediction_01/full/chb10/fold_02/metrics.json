@@ -1,0 +1,238 @@
+{
+  "patient": "chb10",
+  "fold": 2,
+  "seed": 398044,
+  "best_epoch": 1,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.1525635800860868,
+      "val_auc": 0.9465627330350485
+    },
+    {
+      "epoch": 2,
+      "loss": 0.124076439575993,
+      "val_auc": 0.9294360551826994
+    },
+    {
+      "epoch": 3,
+      "loss": 0.11190249586465781,
+      "val_auc": 0.9148499254287845
+    },
+    {
+      "epoch": 4,
+      "loss": 0.10457325597064035,
+      "val_auc": 0.9082354586129754
+    },
+    {
+      "epoch": 5,
+      "loss": 0.09805921181081897,
+      "val_auc": 0.8928066741237882
+    },
+    {
+      "epoch": 6,
+      "loss": 0.09541862017842145,
+      "val_auc": 0.8901034675615213
+    },
+    {
+      "epoch": 7,
+      "loss": 0.09279680282355532,
+      "val_auc": 0.8807513049962714
+    }
+  ],
+  "threshold": 0.39,
+  "validation": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.013325930038867296,
+    "details": [
+      {
+        "file": "chb10_30.npy",
+        "onset_sec": 3021.0,
+        "lead_sec": 197.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_30.npy",
+        "seconds": [
+          2098,
+          2130,
+          2600,
+          2670,
+          2824,
+          3024,
+          6258,
+          6382,
+          6442,
+          6446,
+          6466,
+          6480,
+          6506,
+          6626,
+          6816,
+          6830
+        ]
+      },
+      {
+        "file": "chb10_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_16.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 17,
+    "inter_hours": 4.070555555555556,
+    "far_h": 4.176334106728538,
+    "active_inter": 0.11587279923570357,
+    "active_all": 0.25338330210285237,
+    "details": [
+      {
+        "file": "chb10_27.npy",
+        "onset_sec": 2382.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_27.npy",
+        "seconds": [
+          30,
+          950,
+          1376,
+          1380,
+          1552,
+          1682,
+          1782,
+          1890,
+          2044,
+          2842,
+          2946,
+          3012,
+          3126,
+          3282,
+          3342,
+          4196,
+          4278,
+          4494,
+          4654,
+          4658
+        ]
+      },
+      {
+        "file": "chb10_03.npy",
+        "seconds": [
+          30,
+          356,
+          428,
+          544,
+          580,
+          1124,
+          1190,
+          1202,
+          1224,
+          1360,
+          1546,
+          1660,
+          2046,
+          5062,
+          5156,
+          5202
+        ]
+      },
+      {
+        "file": "chb10_15.npy",
+        "seconds": [
+          168
+        ]
+      },
+      {
+        "file": "chb10_21.npy",
+        "seconds": [
+          1128,
+          1234,
+          1294,
+          1734,
+          3068,
+          3082,
+          3094,
+          3128,
+          4318,
+          4328,
+          4614,
+          4718,
+          5354,
+          5360,
+          6188
+        ]
+      }
+    ],
+    "auc": 0.9426292200494082
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb10_12.npy",
+      "chb10_01.npy",
+      "chb10_08.npy",
+      "chb10_22.npy",
+      "chb10_20.npy",
+      "chb10_02.npy",
+      "chb10_14.npy",
+      "chb10_28.npy",
+      "chb10_31.npy",
+      "chb10_05.npy",
+      "chb10_17.npy",
+      "chb10_38.npy",
+      "chb10_06.npy",
+      "chb10_18.npy",
+      "chb10_89.npy",
+      "chb10_07.npy",
+      "chb10_19.npy",
+      "chb10_13.npy"
+    ],
+    "validation": [
+      "chb10_30.npy",
+      "chb10_04.npy",
+      "chb10_16.npy"
+    ],
+    "test": [
+      "chb10_27.npy",
+      "chb10_03.npy",
+      "chb10_15.npy",
+      "chb10_21.npy"
+    ]
+  }
+}

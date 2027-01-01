@@ -1,0 +1,255 @@
+{
+  "patient": "chb16",
+  "fold": 1,
+  "seed": 404043,
+  "best_epoch": 21,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.1383338139681208,
+      "val_auc": 0.004750186428038777
+    },
+    {
+      "epoch": 2,
+      "loss": 0.11422968444141499,
+      "val_auc": 0.002393736017897092
+    },
+    {
+      "epoch": 3,
+      "loss": 0.11097443241401006,
+      "val_auc": 0.0019202087994034302
+    },
+    {
+      "epoch": 4,
+      "loss": 0.10590849805998322,
+      "val_auc": 0.009619686800894854
+    },
+    {
+      "epoch": 5,
+      "loss": 0.10164453561940716,
+      "val_auc": 0.005853840417598807
+    },
+    {
+      "epoch": 6,
+      "loss": 0.09463324288660514,
+      "val_auc": 0.003866517524235645
+    },
+    {
+      "epoch": 7,
+      "loss": 0.09358131903663311,
+      "val_auc": 0.004392244593586876
+    },
+    {
+      "epoch": 8,
+      "loss": 0.09239083036213647,
+      "val_auc": 0.008997017151379568
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0920759708822707,
+      "val_auc": 0.006942580164056674
+    },
+    {
+      "epoch": 10,
+      "loss": 0.08928452596301734,
+      "val_auc": 0.018404175988068604
+    },
+    {
+      "epoch": 11,
+      "loss": 0.08741452893421421,
+      "val_auc": 0.005186428038777032
+    },
+    {
+      "epoch": 12,
+      "loss": 0.08544713235808166,
+      "val_auc": 0.012587621178225206
+    },
+    {
+      "epoch": 13,
+      "loss": 0.08189271794602908,
+      "val_auc": 0.010969425801640566
+    },
+    {
+      "epoch": 14,
+      "loss": 0.08649539682955816,
+      "val_auc": 0.01424310216256525
+    },
+    {
+      "epoch": 15,
+      "loss": 0.08121630640904642,
+      "val_auc": 0.00854213273676361
+    },
+    {
+      "epoch": 16,
+      "loss": 0.07780633367414709,
+      "val_auc": 0.01970917225950783
+    },
+    {
+      "epoch": 17,
+      "loss": 0.07438171250174776,
+      "val_auc": 0.04170022371364653
+    },
+    {
+      "epoch": 18,
+      "loss": 0.07264009411703021,
+      "val_auc": 0.03318046234153617
+    },
+    {
+      "epoch": 19,
+      "loss": 0.07394262531459732,
+      "val_auc": 0.01423564504101417
+    },
+    {
+      "epoch": 20,
+      "loss": 0.07357329025097875,
+      "val_auc": 0.022829977628635346
+    },
+    {
+      "epoch": 21,
+      "loss": 0.0726188970305509,
+      "val_auc": 0.050682326621923936
+    },
+    {
+      "epoch": 22,
+      "loss": 0.06928379954907718,
+      "val_auc": 0.041532438478747206
+    },
+    {
+      "epoch": 23,
+      "loss": 0.0697695738517198,
+      "val_auc": 0.019276659209545115
+    },
+    {
+      "epoch": 24,
+      "loss": 0.06791450381012304,
+      "val_auc": 0.04302386278896346
+    },
+    {
+      "epoch": 25,
+      "loss": 0.06831574100776007,
+      "val_auc": 0.028396718866517526
+    },
+    {
+      "epoch": 26,
+      "loss": 0.0662917387618848,
+      "val_auc": 0.03369127516778524
+    },
+    {
+      "epoch": 27,
+      "loss": 0.06637555491470917,
+      "val_auc": 0.04063758389261745
+    }
+  ],
+  "threshold": 0.76,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 1.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb16_14.npy",
+        "onset_sec": 1854.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb16_14.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb16_03.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb16_09.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 1.636111111111111,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb16_11.npy",
+        "onset_sec": 1120.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb16_11.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb16_02.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb16_08.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.9064550312781304
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb16_10.npy",
+      "chb16_01.npy",
+      "chb16_07.npy",
+      "chb16_19.npy",
+      "chb16_16.npy",
+      "chb16_04.npy",
+      "chb16_12.npy",
+      "chb16_17.npy",
+      "chb16_05.npy",
+      "chb16_13.npy",
+      "chb16_18.npy",
+      "chb16_06.npy",
+      "chb16_15.npy"
+    ],
+    "validation": [
+      "chb16_14.npy",
+      "chb16_03.npy",
+      "chb16_09.npy"
+    ],
+    "test": [
+      "chb16_11.npy",
+      "chb16_02.npy",
+      "chb16_08.npy"
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy
+source ~/seizure-env/bin/activate
+nohup bash -c '
+for P in chb02 chb04 chb05; do
+  case $P in
+    chb02) EXTRA=chb01,chb03,chb04,chb05;;
+    chb04) EXTRA=chb01,chb02,chb03,chb05;;
+    chb05) EXTRA=chb01,chb02,chb03,chb04;;
+  esac
+  echo "===== TARGET $P ====="
+  CUDA_VISIBLE_DEVICES=2 python train.py --patient $P --model mc --epochs 30 --extra-patients $EXTRA --extra-max 8000
+  RUN=$(ls -dt ~/simulation/epilepsy/runs/${P}_mc_extra_* | head -1)
+  echo "===== EVAL $P $RUN ====="
+  CUDA_VISIBLE_DEVICES=2 python eval_event.py --patient $P --run "$RUN" --checkpoint last.pt --mc-samples 1
+done
+' > ~/multi.log 2>&1 &
+tail -f ~/multi.log
+[1] 2522522
+nohup: ignoring input
+===== TARGET chb02 =====
+device: cuda
+gpu: NVIDIA GeForce RTX 3090 | count: 1
+run dir: /home/xchen/simulation/epilepsy/runs/chb02_mc_extra_20261206_020746
+[extra] chb01: +2000 inter-ictal windows
+[extra] chb03: +2000 inter-ictal windows
+[extra] chb04: +2000 inter-ictal windows
+[extra] chb05: +2000 inter-ictal windows
+train (chb01) 7564 + extra 8000 = 15564 | val 1341 | test 8919 | pos_weight 50.88
+model: mc
+parameters: 39,649
+epoch 01 | train_loss 0.1710 | val_loss 28.3024 | val_auc 0.6292 | sens 0.040 | spec 1.000 | lr 1.0e-03 | 3.0s
+epoch 02 | train_loss 0.0240 | val_loss 30.7635 | val_auc 0.6583 | sens 0.079 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 03 | train_loss 0.0113 | val_loss 35.3829 | val_auc 0.7358 | sens 0.073 | spec 1.000 | lr 1.0e-03 | 2.5s
+epoch 04 | train_loss 0.0288 | val_loss 37.9685 | val_auc 0.7940 | sens 0.093 | spec 1.000 | lr 1.0e-03 | 2.4s
+epoch 05 | train_loss 0.0061 | val_loss 38.5685 | val_auc 0.7720 | sens 0.093 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 06 | train_loss 0.0049 | val_loss 38.9464 | val_auc 0.8053 | sens 0.093 | spec 1.000 | lr 1.0e-03 | 2.5s
+epoch 07 | train_loss 0.0154 | val_loss 44.0929 | val_auc 0.7526 | sens 0.073 | spec 1.000 | lr 1.0e-03 | 2.5s
+epoch 08 | train_loss 0.0023 | val_loss 40.8161 | val_auc 0.8085 | sens 0.086 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 09 | train_loss 0.0022 | val_loss 46.5308 | val_auc 0.6932 | sens 0.086 | spec 1.000 | lr 1.0e-03 | 2.4s
+epoch 10 | train_loss 0.0027 | val_loss 58.6308 | val_auc 0.6178 | sens 0.066 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 11 | train_loss 0.0438 | val_loss 45.9141 | val_auc 0.7957 | sens 0.086 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 12 | train_loss 0.0015 | val_loss 47.6107 | val_auc 0.8527 | sens 0.073 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 13 | train_loss 0.0039 | val_loss 24.9981 | val_auc 0.7992 | sens 0.132 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 14 | train_loss 0.0410 | val_loss 35.2575 | val_auc 0.9383 | sens 0.093 | spec 1.000 | lr 1.0e-03 | 2.4s
+epoch 15 | train_loss 0.0027 | val_loss 36.7118 | val_auc 0.9285 | sens 0.093 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 16 | train_loss 0.0021 | val_loss 49.6131 | val_auc 0.8031 | sens 0.086 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 17 | train_loss 0.0026 | val_loss 37.0545 | val_auc 0.9196 | sens 0.093 | spec 1.000 | lr 1.0e-03 | 2.4s
+epoch 18 | train_loss 0.0304 | val_loss 53.1026 | val_auc 0.7189 | sens 0.066 | spec 1.000 | lr 1.0e-03 | 2.6s
+epoch 19 | train_loss 0.0007 | val_loss 54.1962 | val_auc 0.7002 | sens 0.086 | spec 1.000 | lr 5.0e-04 | 2.6s
+epoch 20 | train_loss 0.0004 | val_loss 53.5959 | val_auc 0.7535 | sens 0.086 | spec 1.000 | lr 5.0e-04 | 2.6s
+epoch 21 | train_loss 0.0007 | val_loss 51.4069 | val_auc 0.7946 | sens 0.086 | spec 1.000 | lr 5.0e-04 | 2.6s
+epoch 22 | train_loss 0.0004 | val_loss 51.8537 | val_auc 0.7980 | sens 0.093 | spec 1.000 | lr 5.0e-04 | 2.4s
+early stopping at epoch 22
+
+===== final =====
+run dir: /home/xchen/simulation/epilepsy/runs/chb02_mc_extra_20261206_020746
+best epoch: 14 | val AUC: 0.9383
+test AUC: 0.9769
+at 0.50: sens=0.037 spec=1.000 acc=0.968
+at 0.010: sens=0.230 spec=0.997 acc=0.971
+===== EVAL chb02 /home/xchen/simulation/epilepsy/runs/chb02_mc_extra_20261206_020746 =====
+holdout: 18.70 h -> 35.27 h | test seizures: 1
+device: cuda
+checkpoint: last.pt | model: mc | mc_samples: 1
+streamed 11841 windows | covered 16.56 h
+
+uncertainty gate: none
+  thr  sens   FAR/h     TWI  false  episodes
+ 0.05  1.00    2.29    9.2%     38        43
+ 0.10  1.00    2.17    8.3%     36        41
+ 0.15  1.00    2.29    7.7%     38        43
+ 0.20  1.00    2.17    7.3%     36        40
+ 0.25  1.00    2.17    7.1%     36        39
+ 0.30  1.00    2.23    6.8%     37        40
+ 0.35  1.00    2.17    6.6%     36        38
+ 0.40  1.00    2.17    6.4%     36        38
+ 0.45  1.00    2.23    6.4%     37        39
+ 0.50  1.00    2.17    6.1%     36        38
+ 0.55  1.00    2.17    6.1%     36        38
+ 0.60  1.00    1.99    5.8%     33        35
+ 0.65  1.00    1.99    5.8%     33        35
+ 0.70  1.00    1.87    5.6%     31        33
+ 0.75  1.00    1.87    5.5%     31        33
+ 0.80  1.00    1.81    5.3%     30        32
+ 0.85  1.00    1.69    5.1%     28        30
+ 0.90  1.00    1.57    4.8%     26        28
+ 0.95  1.00    1.51    4.5%     25        27
+
+===== selected thresholds =====
+best-sensitivity: thr=0.95 sens=1.00 FAR/h=1.51 TWI=4.5% false_episodes=25
+  seizure @ 19.20 h: detected=True lead=13.2 min
+balanced (TWI<=20%): thr=0.95 sens=1.00 FAR/h=1.51 TWI=4.5% false_episodes=25
+  seizure @ 19.20 h: detected=True lead=13.2 min
+0.50: thr=0.50 sens=1.00 FAR/h=2.17 TWI=6.1% false_episodes=36
+  seizure @ 19.20 h: detected=True lead=13.2 min
+saved: /home/xchen/simulation/epilepsy/runs/chb02_mc_extra_20261206_020746/event_trace.png
+
+saved: /home/xchen/simulation/epilepsy/runs/chb02_mc_extra_20261206_020746/event_metrics.json
+===== TARGET chb04 =====
+device: cuda
+gpu: NVIDIA GeForce RTX 3090 | count: 1
+run dir: /home/xchen/simulation/epilepsy/runs/chb04_mc_extra_20261206_020852
+[extra] chb01: +2000 inter-ictal windows
+[extra] chb02: +2000 inter-ictal windows
+[extra] chb03: +2000 inter-ictal windows
+[extra] chb05: +2000 inter-ictal windows
+train (chb01) 47877 + extra 8000 = 55877 | val 8554 | test 39176 | pos_weight 92.13
+model: mc
+parameters: 39,649
+epoch 01 | train_loss 0.6279 | val_loss 16.1355 | val_auc 0.5405 | sens 0.000 | spec 0.997 | lr 1.0e-03 | 9.3s
+epoch 02 | train_loss 0.1862 | val_loss 22.2023 | val_auc 0.6924 | sens 0.000 | spec 0.999 | lr 1.0e-03 | 8.8s
+epoch 03 | train_loss 0.1229 | val_loss 39.3753 | val_auc 0.4184 | sens 0.000 | spec 0.999 | lr 1.0e-03 | 9.4s
+epoch 04 | train_loss 0.0668 | val_loss 28.7693 | val_auc 0.7703 | sens 0.000 | spec 0.998 | lr 1.0e-03 | 9.3s
+epoch 05 | train_loss 0.0503 | val_loss 32.7562 | val_auc 0.7307 | sens 0.000 | spec 0.998 | lr 1.0e-03 | 9.2s
+epoch 06 | train_loss 0.0341 | val_loss 32.2716 | val_auc 0.6425 | sens 0.000 | spec 0.992 | lr 1.0e-03 | 9.0s
+epoch 07 | train_loss 0.0413 | val_loss 54.6012 | val_auc 0.6013 | sens 0.000 | spec 1.000 | lr 1.0e-03 | 9.1s
+epoch 08 | train_loss 0.0772 | val_loss 53.2575 | val_auc 0.5126 | sens 0.000 | spec 1.000 | lr 1.0e-03 | 9.2s
+epoch 09 | train_loss 0.0175 | val_loss 44.5234 | val_auc 0.6097 | sens 0.000 | spec 0.998 | lr 5.0e-04 | 9.2s
+epoch 10 | train_loss 0.0096 | val_loss 50.9381 | val_auc 0.6343 | sens 0.000 | spec 1.000 | lr 5.0e-04 | 9.5s
+epoch 11 | train_loss 0.0194 | val_loss 40.2654 | val_auc 0.6836 | sens 0.000 | spec 0.998 | lr 5.0e-04 | 9.0s
+epoch 12 | train_loss 0.0163 | val_loss 39.0073 | val_auc 0.6593 | sens 0.000 | spec 0.998 | lr 5.0e-04 | 8.9s
+early stopping at epoch 12
+
+===== final =====
+run dir: /home/xchen/simulation/epilepsy/runs/chb04_mc_extra_20261206_020852
+best epoch: 4 | val AUC: 0.7703
+test AUC: 0.7588
+at 0.50: sens=0.000 spec=0.989 acc=0.981
+at 0.010: sens=0.110 spec=0.972 acc=0.965
+===== EVAL chb04 /home/xchen/simulation/epilepsy/runs/chb04_mc_extra_20261206_020852 =====
+holdout: 97.43 h -> 156.06 h | test seizures: 1
+device: cuda
+checkpoint: last.pt | model: mc | mc_samples: 1
+streamed 42133 windows | covered 58.63 h
+
+uncertainty gate: none
+  thr  sens   FAR/h     TWI  false  episodes
+ 0.05  1.00    1.07    3.6%     63        65
+ 0.10  1.00    0.94    3.0%     55        57
+ 0.15  1.00    0.85    2.6%     50        52
+ 0.20  1.00    0.77    2.4%     45        47
+ 0.25  1.00    0.67    2.2%     39        40
+ 0.30  1.00    0.60    2.1%     35        36
+ 0.35  1.00    0.60    2.0%     35        36
+ 0.40  0.00    0.56    1.9%     33        33
+ 0.45  0.00    0.51    1.8%     30        30
+ 0.50  0.00    0.48    1.8%     28        28
+ 0.55  0.00    0.46    1.7%     27        27
+ 0.60  0.00    0.44    1.7%     26        26
+ 0.65  0.00    0.41    1.6%     24        24
+ 0.70  0.00    0.43    1.6%     25        25
+ 0.75  0.00    0.43    1.5%     25        25
+ 0.80  0.00    0.43    1.4%     25        25
+ 0.85  0.00    0.39    1.4%     23        23
+ 0.90  0.00    0.34    1.2%     20        20
+ 0.95  0.00    0.26    1.0%     15        15
+
+===== selected thresholds =====
+best-sensitivity: thr=0.30 sens=1.00 FAR/h=0.60 TWI=2.1% false_episodes=35
+  seizure @ 97.93 h: detected=True lead=13.5 min
+balanced (TWI<=20%): thr=0.30 sens=1.00 FAR/h=0.60 TWI=2.1% false_episodes=35
+  seizure @ 97.93 h: detected=True lead=13.5 min
+0.50: thr=0.50 sens=0.00 FAR/h=0.48 TWI=1.8% false_episodes=28
+  seizure @ 97.93 h: detected=False lead=missed
+saved: /home/xchen/simulation/epilepsy/runs/chb04_mc_extra_20261206_020852/event_trace.png
+
+saved: /home/xchen/simulation/epilepsy/runs/chb04_mc_extra_20261206_020852/event_metrics.json
+===== TARGET chb05 =====
+device: cuda
+gpu: NVIDIA GeForce RTX 3090 | count: 1
+run dir: /home/xchen/simulation/epilepsy/runs/chb05_mc_extra_20261206_021101
+[extra] chb01: +2000 inter-ictal windows
+[extra] chb02: +2000 inter-ictal windows
+[extra] chb03: +2000 inter-ictal windows
+[extra] chb04: +2000 inter-ictal windows
+train (chb01) 1565 + extra 8000 = 9565 | val 420 | test 9817 | pos_weight 9.75
+model: mc
+parameters: 39,649
+epoch 01 | train_loss 0.3335 | val_loss 1.1872 | val_auc 0.9992 | sens 0.957 | spec 1.000 | lr 1.0e-03 | 2.2s
+epoch 02 | train_loss 0.0910 | val_loss 0.5363 | val_auc 0.9972 | sens 0.973 | spec 0.992 | lr 1.0e-03 | 1.6s
+epoch 03 | train_loss 0.0454 | val_loss 0.4483 | val_auc 0.9979 | sens 0.977 | spec 1.000 | lr 1.0e-03 | 1.6s
+epoch 04 | train_loss 0.0339 | val_loss 0.6888 | val_auc 0.9978 | sens 0.963 | spec 1.000 | lr 1.0e-03 | 1.6s
+epoch 05 | train_loss 0.0279 | val_loss 0.8901 | val_auc 0.9959 | sens 0.960 | spec 1.000 | lr 1.0e-03 | 1.5s
+epoch 06 | train_loss 0.0135 | val_loss 0.3478 | val_auc 0.9984 | sens 0.977 | spec 0.992 | lr 5.0e-04 | 1.6s
+epoch 07 | train_loss 0.0089 | val_loss 0.7237 | val_auc 0.9989 | sens 0.963 | spec 1.000 | lr 5.0e-04 | 1.5s
+epoch 08 | train_loss 0.0117 | val_loss 0.3905 | val_auc 0.9994 | sens 0.973 | spec 1.000 | lr 5.0e-04 | 1.6s
+epoch 09 | train_loss 0.0105 | val_loss 0.3600 | val_auc 0.9982 | sens 0.977 | spec 0.975 | lr 5.0e-04 | 1.6s
+epoch 10 | train_loss 0.0078 | val_loss 0.6683 | val_auc 0.9978 | sens 0.973 | spec 1.000 | lr 5.0e-04 | 1.6s
+epoch 11 | train_loss 0.0066 | val_loss 0.2752 | val_auc 0.9995 | sens 0.980 | spec 1.000 | lr 5.0e-04 | 1.6s
+epoch 12 | train_loss 0.0080 | val_loss 0.0790 | val_auc 0.9996 | sens 1.000 | spec 0.942 | lr 5.0e-04 | 1.6s
+epoch 13 | train_loss 0.0082 | val_loss 0.3829 | val_auc 0.9988 | sens 0.977 | spec 1.000 | lr 5.0e-04 | 1.6s
+epoch 14 | train_loss 0.0063 | val_loss 0.0719 | val_auc 0.9996 | sens 1.000 | spec 0.950 | lr 5.0e-04 | 1.6s
+epoch 15 | train_loss 0.0119 | val_loss 0.3585 | val_auc 0.9980 | sens 0.980 | spec 0.975 | lr 5.0e-04 | 1.6s
+epoch 16 | train_loss 0.0064 | val_loss 0.0716 | val_auc 0.9997 | sens 1.000 | spec 0.950 | lr 5.0e-04 | 1.6s
+epoch 17 | train_loss 0.0038 | val_loss 0.6376 | val_auc 0.9986 | sens 0.970 | spec 1.000 | lr 2.5e-04 | 1.6s
+epoch 18 | train_loss 0.0026 | val_loss 0.0746 | val_auc 0.9997 | sens 1.000 | spec 0.942 | lr 2.5e-04 | 1.5s
+epoch 19 | train_loss 0.0041 | val_loss 0.3130 | val_auc 0.9994 | sens 0.980 | spec 1.000 | lr 2.5e-04 | 1.6s
+epoch 20 | train_loss 0.0049 | val_loss 0.4382 | val_auc 0.9969 | sens 0.973 | spec 0.975 | lr 2.5e-04 | 1.6s
+early stopping at epoch 20
+
+===== final =====
+run dir: /home/xchen/simulation/epilepsy/runs/chb05_mc_extra_20261206_021101
+best epoch: 12 | val AUC: 0.9996
+test AUC: 0.6573
+at 0.50: sens=0.877 spec=0.308 acc=0.325
+at 0.815: sens=0.807 spec=0.422 acc=0.434
+===== EVAL chb05 /home/xchen/simulation/epilepsy/runs/chb05_mc_extra_20261206_021101 =====
+holdout: 21.16 h -> 39.00 h | test seizures: 1
+device: cuda
+checkpoint: last.pt | model: mc | mc_samples: 1
+streamed 12760 windows | covered 17.85 h
+
+uncertainty gate: none
+  thr  sens   FAR/h     TWI  false  episodes
+ 0.05  1.00    3.31   84.1%     59        61
+ 0.10  1.00    3.64   81.1%     65        67
+ 0.15  1.00    3.81   79.5%     68        70
+ 0.20  1.00    3.92   78.3%     70        72
+ 0.25  1.00    3.70   76.8%     66        68
+ 0.30  1.00    3.64   75.5%     65        67
+ 0.35  1.00    3.98   74.4%     71        74
+ 0.40  1.00    3.75   73.5%     67        70
+ 0.45  1.00    3.64   72.3%     65        68
+ 0.50  1.00    3.81   71.1%     68        71
+ 0.55  1.00    3.92   70.5%     70        73
+ 0.60  1.00    4.09   69.4%     73        77
+ 0.65  1.00    4.15   68.4%     74        78
+ 0.70  1.00    4.20   67.5%     75        79
+ 0.75  1.00    4.54   66.5%     81        85
+ 0.80  1.00    4.76   65.0%     85        89
+ 0.85  1.00    5.04   62.8%     90        95
+ 0.90  1.00    5.10   60.0%     91        96
+ 0.95  1.00    5.38   55.5%     96       102
+
+===== selected thresholds =====
+best-sensitivity: thr=0.05 sens=1.00 FAR/h=3.31 TWI=84.1% false_episodes=59
+  seizure @ 21.66 h: detected=True lead=29.1 min
+balanced (TWI<=20%): thr=0.95 sens=1.00 FAR/h=5.38 TWI=55.5% false_episodes=96
+  seizure @ 21.66 h: detected=True lead=27.6 min
+0.50: thr=0.50 sens=1.00 FAR/h=3.81 TWI=71.1% false_episodes=68
+  seizure @ 21.66 h: detected=True lead=27.9 min
+saved: /home/xchen/simulation/epilepsy/runs/chb05_mc_extra_20261206_021101/event_trace.png
+
+saved: /home/xchen/simulation/epilepsy/runs/chb05_mc_extra_20261206_021101/event_metrics.json

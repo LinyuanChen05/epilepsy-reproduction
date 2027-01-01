@@ -1,0 +1,158 @@
+{
+  "threshold": 0.71,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.23924510608369476,
+    "details": [
+      {
+        "file": "chb01_15.npy",
+        "onset_sec": 1732.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_15.npy",
+        "seconds": [
+          30
+        ]
+      },
+      {
+        "file": "chb01_09.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_34.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_42.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_20.npy",
+        "seconds": [
+          1742,
+          1886,
+          2130,
+          2200,
+          2218
+        ]
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.2672222222222222,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.15583333333333332,
+    "details": [
+      {
+        "file": "chb01_04.npy",
+        "onset_sec": 1467.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_04.npy",
+        "seconds": [
+          750,
+          800,
+          1516,
+          1736,
+          1916,
+          2740,
+          2894
+        ]
+      },
+      {
+        "file": "chb01_08.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_33.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_41.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_30.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_19.npy",
+        "seconds": [
+          30,
+          56,
+          158,
+          262,
+          358,
+          362,
+          398,
+          454,
+          548,
+          618,
+          654,
+          662,
+          766,
+          948,
+          962,
+          1030,
+          1092,
+          1130,
+          1134,
+          1142,
+          1146,
+          1268,
+          1278,
+          1390,
+          1450,
+          1512,
+          1532,
+          1636,
+          1692,
+          1756,
+          1766,
+          1926,
+          1982,
+          2054,
+          2090,
+          2136,
+          2400,
+          2432,
+          2450
+        ]
+      }
+    ],
+    "auc": 1.0
+  },
+  "curve": {
+    "best_epoch": 2,
+    "val_auc": [
+      0.9993114591101169,
+      0.9994910514541387,
+      0.9973042505592841,
+      0.9987024608501118,
+      0.9990193885160328,
+      0.9985396470295799,
+      0.9987049465572956
+    ]
+  }
+}

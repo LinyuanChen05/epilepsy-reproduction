@@ -1,0 +1,38 @@
+{
+  "base": {
+    "folds": 18,
+    "seizures": 93,
+    "predicted": 33,
+    "sensitivity": 0.3548387096774194,
+    "mean_patient_sensitivity": 0.3175044091710758,
+    "false_alarms": 269,
+    "interictal_hours": 308.5791666666666,
+    "fpr": 0.8717373985606073,
+    "auc_mean": 0.47679895386349563,
+    "auc_std": 0.23186775475208105
+  },
+  "mcd": {
+    "folds": 18,
+    "seizures": 93,
+    "predicted": 33,
+    "sensitivity": 0.3548387096774194,
+    "mean_patient_sensitivity": 0.31750440917107586,
+    "false_alarms": 271,
+    "interictal_hours": 308.5791666666666,
+    "fpr": 0.8782187175090133,
+    "auc_mean": 0.47684204544648384,
+    "auc_std": 0.23187655231723056
+  },
+  "mmcd": {
+    "folds": 18,
+    "seizures": 93,
+    "predicted": 39,
+    "sensitivity": 0.41935483870967744,
+    "mean_patient_sensitivity": 0.3798941798941799,
+    "false_alarms": 283,
+    "interictal_hours": 308.5791666666666,
+    "fpr": 0.9171066311994494,
+    "auc_mean": 0.4771313355737663,
+    "auc_std": 0.23692613966301815
+  }
+}

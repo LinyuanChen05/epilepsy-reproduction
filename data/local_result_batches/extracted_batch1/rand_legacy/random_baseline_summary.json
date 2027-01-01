@@ -1,0 +1,5589 @@
+{
+  "created": "2026-12-29 10:17:30",
+  "results": [
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 38,
+      "observed_sensitivity": 0.4367816091954023,
+      "n_targets": 87,
+      "null_expected_success": 45.948,
+      "null_success_quantiles_2.5_50_97.5": [
+        38.0,
+        46.0,
+        53.0
+      ],
+      "null_sd_success": 3.8808280576710175,
+      "p_upper_one_sided_better_than_random": 0.9860069965017492,
+      "p_lower_one_sided_worse_than_random": 0.02848575712143928,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.986007",
+      "observed_false_events": 149,
+      "observed_far_per_hour": 0.38053515842649155,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.34040529973954214,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.31668697748244934,
+        0.3396723226223045,
+        0.36265766776215974
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9860069965017492,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 7,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.2356615824862297
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 16,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.374509918661127
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 10,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5007598334973553
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 4,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.4732588178121078
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 15,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.0634736199460386
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 14,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.1807841437557838
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 10,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.28219137278264206
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 15,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.6528835690968444
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 6,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.5478479214751313
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 38,
+      "observed_sensitivity": 0.4367816091954023,
+      "n_targets": 87,
+      "null_expected_success": 46.1275,
+      "null_success_quantiles_2.5_50_97.5": [
+        37.0,
+        46.0,
+        55.0
+      ],
+      "null_sd_success": 4.48199597210294,
+      "p_upper_one_sided_better_than_random": 0.9700149925037481,
+      "p_lower_one_sided_worse_than_random": 0.04897551224387806,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.970015",
+      "observed_false_events": 149,
+      "observed_far_per_hour": 0.38053515842649155,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.34018949288795125,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.31413305024468763,
+        0.3396723226223045,
+        0.3652115949999214
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9700149925037481,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 7,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.2356615824862297
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 16,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.374509918661127
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 10,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5007598334973553
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 4,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.4732588178121078
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 15,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.0634736199460386
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 14,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.1807841437557838
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 10,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.28219137278264206
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 15,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.6528835690968444
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 6,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.5478479214751313
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 34,
+      "observed_sensitivity": 0.39080459770114945,
+      "n_targets": 87,
+      "null_expected_success": 43.21,
+      "null_success_quantiles_2.5_50_97.5": [
+        37.975,
+        43.0,
+        49.0
+      ],
+      "null_sd_success": 2.949618640614839,
+      "p_upper_one_sided_better_than_random": 0.999000499750125,
+      "p_lower_one_sided_worse_than_random": 0.0024987506246876563,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.999",
+      "observed_false_events": 420,
+      "observed_far_per_hour": 1.0726494398599091,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.1466201114108199,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.0368306103503013,
+        1.1492672569927598,
+        1.2488704192654656
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.999000499750125,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 63,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.1209542423760674
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 11,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.2574755690795248
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.05007598334973554
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 25,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 9.207867611325673
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 4,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.07775671866647228
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 4,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.10062189923834812
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 4,
+          "obs_sn": 0.5714285714285714,
+          "obs_fa": 87,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 6.168146995687024
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 80,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 6.747337964318764
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.8696527428283846
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 34,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.959450667460983
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 52,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 2.1920939415301097
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 33,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.4363438520130578
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 5,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.4565399345626094
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 12,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.42524289047042496
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 34,
+      "observed_sensitivity": 0.39080459770114945,
+      "n_targets": 87,
+      "null_expected_success": 43.263,
+      "null_success_quantiles_2.5_50_97.5": [
+        37.0,
+        43.0,
+        50.0
+      ],
+      "null_sd_success": 3.5104120123210785,
+      "p_upper_one_sided_better_than_random": 0.9980009995002499,
+      "p_lower_one_sided_worse_than_random": 0.00399800099950025,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.998001",
+      "observed_false_events": 420,
+      "observed_far_per_hour": 1.0726494398599091,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.1469840460422007,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.0292326768179603,
+        1.1492672569927598,
+        1.2590861282165122
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9980009995002499,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 63,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.1209542423760674
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 11,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.2574755690795248
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.05007598334973554
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 25,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 9.207867611325673
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 4,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.07775671866647228
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 4,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.10062189923834812
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 4,
+          "obs_sn": 0.5714285714285714,
+          "obs_fa": 87,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 6.168146995687024
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 80,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 6.747337964318764
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.8696527428283846
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 34,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.959450667460983
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 52,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 2.1920939415301097
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 33,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.4363438520130578
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 5,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.4565399345626094
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 12,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.42524289047042496
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 44,
+      "observed_sensitivity": 0.5057471264367817,
+      "n_targets": 87,
+      "null_expected_success": 49.7675,
+      "null_success_quantiles_2.5_50_97.5": [
+        42.0,
+        50.0,
+        57.0
+      ],
+      "null_sd_success": 3.8078463200079913,
+      "p_upper_one_sided_better_than_random": 0.9500249875062469,
+      "p_lower_one_sided_worse_than_random": 0.08445777111444278,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.950025",
+      "observed_false_events": 169,
+      "observed_far_per_hour": 0.4316137031817253,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.3938896439527474,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.3703194494754448,
+        0.3933047946153,
+        0.41629013975515516
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9500249875062469,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 6,
+          "obs_sn": 0.75,
+          "obs_fa": 9,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.30299346319658105
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 18,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.4213236584937679
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 11,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5508358168470909
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 5,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.8415735222651348
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 22,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.55976130925419
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 16,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.349467592863753
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.31041051006090625
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 17,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.7399347116430904
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 8,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.730463895300175
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 44,
+      "observed_sensitivity": 0.5057471264367817,
+      "n_targets": 87,
+      "null_expected_success": 50.0035,
+      "null_success_quantiles_2.5_50_97.5": [
+        42.0,
+        50.0,
+        58.0
+      ],
+      "null_sd_success": 4.273829729912054,
+      "p_upper_one_sided_better_than_random": 0.9345327336331835,
+      "p_lower_one_sided_worse_than_random": 0.09845077461269365,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.934533",
+      "observed_false_events": 169,
+      "observed_far_per_hour": 0.4316137031817253,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.3934567532859468,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.3677655222376831,
+        0.3933047946153,
+        0.4188440669929169
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9345327336331835,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 6,
+          "obs_sn": 0.75,
+          "obs_fa": 9,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.30299346319658105
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 18,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.4213236584937679
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 11,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5508358168470909
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 5,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.8415735222651348
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 22,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.55976130925419
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 16,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.349467592863753
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.31041051006090625
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 17,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.7399347116430904
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 8,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.730463895300175
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 43,
+      "observed_sensitivity": 0.4942528735632184,
+      "n_targets": 87,
+      "null_expected_success": 53.3395,
+      "null_success_quantiles_2.5_50_97.5": [
+        47.0,
+        53.0,
+        59.0
+      ],
+      "null_sd_success": 3.04727463339714,
+      "p_upper_one_sided_better_than_random": 0.999000499750125,
+      "p_lower_one_sided_worse_than_random": 0.0014992503748125937,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.999",
+      "observed_false_events": 627,
+      "observed_far_per_hour": 1.6013123780765786,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.6858346000103015,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.5655573967479148,
+        1.6881459041604758,
+        1.8005187026219902
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.999000499750125,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 7,
+          "obs_sn": 0.875,
+          "obs_fa": 88,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.962602751255459
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 15,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.3511030487448066
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 2,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.10015196669947107
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 41,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 15.100902882574106
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 7,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.1360742576663265
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 6,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.15093284885752217
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 149,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 10.56383795813065
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 104,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 8.771539353614394
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 1.5943633618520383
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 57,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 1.6084908248610597
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 76,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 3.2038296068516985
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 42,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.8280739934711645
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 9,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.8217718822126968
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 17,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.6024274281664354
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_fixed_gate_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 43,
+      "observed_sensitivity": 0.4942528735632184,
+      "n_targets": 87,
+      "null_expected_success": 53.2955,
+      "null_success_quantiles_2.5_50_97.5": [
+        46.0,
+        53.0,
+        61.0
+      ],
+      "null_sd_success": 3.918782742011803,
+      "p_upper_one_sided_better_than_random": 0.9975012493753124,
+      "p_lower_one_sided_worse_than_random": 0.005997001499250375,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.997501",
+      "observed_false_events": 627,
+      "observed_far_per_hour": 1.6013123780765786,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.6882046444869443,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.5603856940914473,
+        1.6881459041604758,
+        1.810734411573037
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9975012493753124,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 7,
+          "obs_sn": 0.875,
+          "obs_fa": 88,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.962602751255459
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 15,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.3511030487448066
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 2,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.10015196669947107
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 41,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 15.100902882574106
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 7,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.1360742576663265
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 6,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.15093284885752217
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 149,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 10.56383795813065
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 104,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 8.771539353614394
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 1.5943633618520383
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 57,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 1.6084908248610597
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 76,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 3.2038296068516985
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 42,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.8280739934711645
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 9,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.8217718822126968
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 17,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.6024274281664354
+        }
+      ],
+      "bundle_tag": "hetero_causal_mmcd_seg_reset_fixed_gate_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 38,
+      "observed_sensitivity": 0.4367816091954023,
+      "n_targets": 87,
+      "null_expected_success": 45.948,
+      "null_success_quantiles_2.5_50_97.5": [
+        38.0,
+        46.0,
+        53.0
+      ],
+      "null_sd_success": 3.8808280576710175,
+      "p_upper_one_sided_better_than_random": 0.9860069965017492,
+      "p_lower_one_sided_worse_than_random": 0.02848575712143928,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.986007",
+      "observed_false_events": 149,
+      "observed_far_per_hour": 0.38053515842649155,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.34040529973954214,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.31668697748244934,
+        0.3396723226223045,
+        0.36265766776215974
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9860069965017492,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 7,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.2356615824862297
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 16,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.374509918661127
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 10,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5007598334973553
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 4,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.4732588178121078
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 15,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.0634736199460386
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 14,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.1807841437557838
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 10,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.28219137278264206
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 15,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.6528835690968444
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 6,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.5478479214751313
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_confidence_c_0.15_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 38,
+      "observed_sensitivity": 0.4367816091954023,
+      "n_targets": 87,
+      "null_expected_success": 46.1275,
+      "null_success_quantiles_2.5_50_97.5": [
+        37.0,
+        46.0,
+        55.0
+      ],
+      "null_sd_success": 4.48199597210294,
+      "p_upper_one_sided_better_than_random": 0.9700149925037481,
+      "p_lower_one_sided_worse_than_random": 0.04897551224387806,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.970015",
+      "observed_false_events": 149,
+      "observed_far_per_hour": 0.38053515842649155,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.34018949288795125,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.31413305024468763,
+        0.3396723226223045,
+        0.3652115949999214
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9700149925037481,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 7,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.2356615824862297
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 16,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.374509918661127
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 10,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5007598334973553
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 4,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.4732588178121078
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 15,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.0634736199460386
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 14,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.1807841437557838
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 10,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.28219137278264206
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 15,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.6528835690968444
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 6,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.5478479214751313
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_confidence_c_0.15_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 34,
+      "observed_sensitivity": 0.39080459770114945,
+      "n_targets": 87,
+      "null_expected_success": 43.21,
+      "null_success_quantiles_2.5_50_97.5": [
+        37.975,
+        43.0,
+        49.0
+      ],
+      "null_sd_success": 2.949618640614839,
+      "p_upper_one_sided_better_than_random": 0.999000499750125,
+      "p_lower_one_sided_worse_than_random": 0.0024987506246876563,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.999",
+      "observed_false_events": 420,
+      "observed_far_per_hour": 1.0726494398599091,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.1466201114108199,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.0368306103503013,
+        1.1492672569927598,
+        1.2488704192654656
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.999000499750125,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 63,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.1209542423760674
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 11,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.2574755690795248
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.05007598334973554
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 25,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 9.207867611325673
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 4,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.07775671866647228
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 4,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.10062189923834812
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 4,
+          "obs_sn": 0.5714285714285714,
+          "obs_fa": 87,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 6.168146995687024
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 80,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 6.747337964318764
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.8696527428283846
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 34,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.959450667460983
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 52,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 2.1920939415301097
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 33,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.4363438520130578
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 5,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.4565399345626094
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 12,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.42524289047042496
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_confidence_c_0.15_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 34,
+      "observed_sensitivity": 0.39080459770114945,
+      "n_targets": 87,
+      "null_expected_success": 43.263,
+      "null_success_quantiles_2.5_50_97.5": [
+        37.0,
+        43.0,
+        50.0
+      ],
+      "null_sd_success": 3.5104120123210785,
+      "p_upper_one_sided_better_than_random": 0.9980009995002499,
+      "p_lower_one_sided_worse_than_random": 0.00399800099950025,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.998001",
+      "observed_false_events": 420,
+      "observed_far_per_hour": 1.0726494398599091,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.1469840460422007,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.0292326768179603,
+        1.1492672569927598,
+        1.2590861282165122
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9980009995002499,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 63,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.1209542423760674
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 11,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.2574755690795248
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.05007598334973554
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 25,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 9.207867611325673
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 4,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.07775671866647228
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 4,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.10062189923834812
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 4,
+          "obs_sn": 0.5714285714285714,
+          "obs_fa": 87,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 6.168146995687024
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 80,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 6.747337964318764
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.8696527428283846
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 34,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.959450667460983
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 52,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 2.1920939415301097
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 33,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.4363438520130578
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 5,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.4565399345626094
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 12,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.42524289047042496
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_confidence_c_0.15_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 44,
+      "observed_sensitivity": 0.5057471264367817,
+      "n_targets": 87,
+      "null_expected_success": 49.7675,
+      "null_success_quantiles_2.5_50_97.5": [
+        42.0,
+        50.0,
+        57.0
+      ],
+      "null_sd_success": 3.8078463200079913,
+      "p_upper_one_sided_better_than_random": 0.9500249875062469,
+      "p_lower_one_sided_worse_than_random": 0.08445777111444278,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.950025",
+      "observed_false_events": 169,
+      "observed_far_per_hour": 0.4316137031817253,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.3938896439527474,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.3703194494754448,
+        0.3933047946153,
+        0.41629013975515516
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9500249875062469,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 6,
+          "obs_sn": 0.75,
+          "obs_fa": 9,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.30299346319658105
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 18,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.4213236584937679
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 11,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5508358168470909
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 5,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.8415735222651348
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 22,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.55976130925419
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 16,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.349467592863753
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.31041051006090625
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 17,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.7399347116430904
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 8,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.730463895300175
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_fixed_gate_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 44,
+      "observed_sensitivity": 0.5057471264367817,
+      "n_targets": 87,
+      "null_expected_success": 50.0035,
+      "null_success_quantiles_2.5_50_97.5": [
+        42.0,
+        50.0,
+        58.0
+      ],
+      "null_sd_success": 4.273829729912054,
+      "p_upper_one_sided_better_than_random": 0.9345327336331835,
+      "p_lower_one_sided_worse_than_random": 0.09845077461269365,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.934533",
+      "observed_false_events": 169,
+      "observed_far_per_hour": 0.4316137031817253,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 0.3934567532859468,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.3677655222376831,
+        0.3933047946153,
+        0.4188440669929169
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9345327336331835,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 6,
+          "obs_sn": 0.75,
+          "obs_fa": 9,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 0.30299346319658105
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 2,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.12938819153046463
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 3,
+          "obs_sn": 0.42857142857142855,
+          "obs_fa": 18,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.4213236584937679
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 11,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.5508358168470909
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 5,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 1.8415735222651348
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 13,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.25270933566603493
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 12,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.30186569771504435
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 3,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.14901895852305655
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 22,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 1.55976130925419
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 16,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 1.349467592863753
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 5,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 0.7247106190236537
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 0.31041051006090625
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 2,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.12908662250230832
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 3,
+          "obs_sn": 0.5,
+          "obs_fa": 11,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 0.4637121799390616
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 17,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 0.7399347116430904
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 8,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.730463895300175
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 4,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.14174763015680833
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_fixed_gate_policyA_immediate"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 43,
+      "observed_sensitivity": 0.4942528735632184,
+      "n_targets": 87,
+      "null_expected_success": 53.3395,
+      "null_success_quantiles_2.5_50_97.5": [
+        47.0,
+        53.0,
+        59.0
+      ],
+      "null_sd_success": 3.04727463339714,
+      "p_upper_one_sided_better_than_random": 0.999000499750125,
+      "p_lower_one_sided_worse_than_random": 0.0014992503748125937,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.999",
+      "observed_false_events": 627,
+      "observed_far_per_hour": 1.6013123780765786,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.6858346000103015,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.5655573967479148,
+        1.6881459041604758,
+        1.8005187026219902
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.999000499750125,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 7,
+          "obs_sn": 0.875,
+          "obs_fa": 88,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.962602751255459
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 15,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.3511030487448066
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 2,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.10015196669947107
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 41,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 15.100902882574106
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 7,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.1360742576663265
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 6,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.15093284885752217
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 149,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 10.56383795813065
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 104,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 8.771539353614394
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 1.5943633618520383
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 57,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 1.6084908248610597
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 76,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 3.2038296068516985
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 42,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.8280739934711645
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 9,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.8217718822126968
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 17,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.6024274281664354
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_fixed_gate_policyB_confirmed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 366,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 43,
+      "observed_sensitivity": 0.4942528735632184,
+      "n_targets": 87,
+      "null_expected_success": 53.2955,
+      "null_success_quantiles_2.5_50_97.5": [
+        46.0,
+        53.0,
+        61.0
+      ],
+      "null_sd_success": 3.918782742011803,
+      "p_upper_one_sided_better_than_random": 0.9975012493753124,
+      "p_lower_one_sided_worse_than_random": 0.005997001499250375,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.997501",
+      "observed_false_events": 627,
+      "observed_far_per_hour": 1.6013123780765786,
+      "fa_domain_hours_fixed_for_all_replicates": 391.55383333333316,
+      "null_mean_far_per_hour": 1.6882046444869443,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        1.5603856940914473,
+        1.6881459041604758,
+        1.810734411573037
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.9975012493753124,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_below_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 7,
+          "obs_sn": 0.875,
+          "obs_fa": 88,
+          "fa_hours": 29.70361111111111,
+          "obs_far": 2.962602751255459
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 3,
+          "fa_hours": 15.45736111111111,
+          "obs_far": 0.19408228729569696
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 15,
+          "fa_hours": 42.722500000000004,
+          "obs_far": 0.3511030487448066
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 2,
+          "fa_hours": 19.969652777777778,
+          "obs_far": 0.10015196669947107
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 5,
+          "obs_sn": 1.0,
+          "obs_fa": 41,
+          "fa_hours": 2.7150694444444454,
+          "obs_far": 15.100902882574106
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 7,
+          "fa_hours": 51.442499999999995,
+          "obs_far": 0.1360742576663265
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 2,
+          "obs_sn": 0.2857142857142857,
+          "obs_fa": 6,
+          "fa_hours": 39.75277777777778,
+          "obs_far": 0.15093284885752217
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 20.131666666666664,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 149,
+          "fa_hours": 14.104722222222222,
+          "obs_far": 10.56383795813065
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 104,
+          "fa_hours": 11.856527777777778,
+          "obs_far": 8.771539353614394
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 11,
+          "fa_hours": 6.899305555555555,
+          "obs_far": 1.5943633618520383
+        },
+        {
+          "patient": "chb18",
+          "n_target": 6,
+          "obs_hits": 5,
+          "obs_sn": 0.8333333333333334,
+          "obs_fa": 57,
+          "fa_hours": 35.43694444444445,
+          "obs_far": 1.6084908248610597
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 15.493472222222222,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 76,
+          "fa_hours": 23.721611111111113,
+          "obs_far": 3.2038296068516985
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 42,
+          "fa_hours": 22.974999999999998,
+          "obs_far": 1.8280739934711645
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 9,
+          "fa_hours": 10.951944444444445,
+          "obs_far": 0.8217718822126968
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 17,
+          "fa_hours": 28.219166666666666,
+          "obs_far": 0.6024274281664354
+        }
+      ],
+      "bundle_tag": "hetero_saved_mmcd_fixed_gate_policyB_confirmed"
+    },
+    {
+      "task_type": "detection",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 112,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 29,
+      "observed_sensitivity": 0.90625,
+      "n_targets": 32,
+      "null_expected_success": 6.009,
+      "null_success_quantiles_2.5_50_97.5": [
+        3.0,
+        6.0,
+        9.0
+      ],
+      "null_sd_success": 1.547616411866694,
+      "p_upper_one_sided_better_than_random": 0.0004997501249375312,
+      "p_lower_one_sided_worse_than_random": 1.0,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "<=0.0004998",
+      "observed_false_events": 1941,
+      "observed_far_per_hour": 5.64743535344964,
+      "fa_domain_hours_fixed_for_all_replicates": 343.695833333333,
+      "null_mean_far_per_hour": 6.109132833052486,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        6.066410464679289,
+        6.110053705432377,
+        6.147877847418387
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.0004997501249375312,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_above_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 364,
+          "fa_hours": 27.998055555555556,
+          "obs_far": 13.000902840475034
+        },
+        {
+          "patient": "chb02",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 9,
+          "fa_hours": 12.000833333333333,
+          "obs_far": 0.7499479202833137
+        },
+        {
+          "patient": "chb03",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 49,
+          "fa_hours": 27.78611111111111,
+          "obs_far": 1.7634709587123862
+        },
+        {
+          "patient": "chb04",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 12,
+          "fa_hours": 15.886666666666665,
+          "obs_far": 0.7553503986571549
+        },
+        {
+          "patient": "chb05",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 50,
+          "fa_hours": 20.00138888888889,
+          "obs_far": 2.4998264009443787
+        },
+        {
+          "patient": "chb06",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 80,
+          "fa_hours": 33.883333333333326,
+          "obs_far": 2.3610427939006398
+        },
+        {
+          "patient": "chb07",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 18,
+          "fa_hours": 6.4825,
+          "obs_far": 2.7767065175472427
+        },
+        {
+          "patient": "chb08",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 250,
+          "fa_hours": 20.00277777777778,
+          "obs_far": 12.498264129981946
+        },
+        {
+          "patient": "chb09",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 64,
+          "fa_hours": 8.377777777777778,
+          "obs_far": 7.639257294429708
+        },
+        {
+          "patient": "chb10",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 21,
+          "fa_hours": 25.03472222222222,
+          "obs_far": 0.8388349514563107
+        },
+        {
+          "patient": "chb11",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 3,
+          "fa_hours": 6.516666666666666,
+          "obs_far": 0.4603580562659847
+        },
+        {
+          "patient": "chb14",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 252,
+          "fa_hours": 28.003888888888895,
+          "obs_far": 8.998750173587
+        },
+        {
+          "patient": "chb16",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 30,
+          "fa_hours": 15.68,
+          "obs_far": 1.913265306122449
+        },
+        {
+          "patient": "chb17",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 162,
+          "fa_hours": 12.0,
+          "obs_far": 13.5
+        },
+        {
+          "patient": "chb18",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 300,
+          "fa_hours": 17.04,
+          "obs_far": 17.605633802816904
+        },
+        {
+          "patient": "chb19",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 3,
+          "fa_hours": 6.015,
+          "obs_far": 0.49875311720698257
+        },
+        {
+          "patient": "chb20",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 150,
+          "fa_hours": 13.224999999999998,
+          "obs_far": 11.342155009451798
+        },
+        {
+          "patient": "chb21",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 16,
+          "fa_hours": 15.856666666666667,
+          "obs_far": 1.0090393104898046
+        },
+        {
+          "patient": "chb22",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 33,
+          "fa_hours": 12.001666666666667,
+          "obs_far": 2.749618108596028
+        },
+        {
+          "patient": "chb23",
+          "n_target": 2,
+          "obs_hits": 1,
+          "obs_sn": 0.5,
+          "obs_fa": 75,
+          "fa_hours": 19.90277777777778,
+          "obs_far": 3.768318213538032
+        }
+      ],
+      "bundle_tag": "pdnet_det_clean_unseen"
+    },
+    {
+      "task_type": "detection",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 112,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 29,
+      "observed_sensitivity": 0.90625,
+      "n_targets": 32,
+      "null_expected_success": 5.999,
+      "null_success_quantiles_2.5_50_97.5": [
+        3.0,
+        6.0,
+        9.0
+      ],
+      "null_sd_success": 1.562440273996066,
+      "p_upper_one_sided_better_than_random": 0.0004997501249375312,
+      "p_lower_one_sided_worse_than_random": 1.0,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "<=0.0004998",
+      "observed_false_events": 1941,
+      "observed_far_per_hour": 5.64743535344964,
+      "fa_domain_hours_fixed_for_all_replicates": 343.695833333333,
+      "null_mean_far_per_hour": 6.109970783274947,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        6.014038575775583,
+        6.1129632548159165,
+        6.188611538787937
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.0004997501249375312,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_above_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 364,
+          "fa_hours": 27.998055555555556,
+          "obs_far": 13.000902840475034
+        },
+        {
+          "patient": "chb02",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 9,
+          "fa_hours": 12.000833333333333,
+          "obs_far": 0.7499479202833137
+        },
+        {
+          "patient": "chb03",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 49,
+          "fa_hours": 27.78611111111111,
+          "obs_far": 1.7634709587123862
+        },
+        {
+          "patient": "chb04",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 12,
+          "fa_hours": 15.886666666666665,
+          "obs_far": 0.7553503986571549
+        },
+        {
+          "patient": "chb05",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 50,
+          "fa_hours": 20.00138888888889,
+          "obs_far": 2.4998264009443787
+        },
+        {
+          "patient": "chb06",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 80,
+          "fa_hours": 33.883333333333326,
+          "obs_far": 2.3610427939006398
+        },
+        {
+          "patient": "chb07",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 18,
+          "fa_hours": 6.4825,
+          "obs_far": 2.7767065175472427
+        },
+        {
+          "patient": "chb08",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 250,
+          "fa_hours": 20.00277777777778,
+          "obs_far": 12.498264129981946
+        },
+        {
+          "patient": "chb09",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 64,
+          "fa_hours": 8.377777777777778,
+          "obs_far": 7.639257294429708
+        },
+        {
+          "patient": "chb10",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 21,
+          "fa_hours": 25.03472222222222,
+          "obs_far": 0.8388349514563107
+        },
+        {
+          "patient": "chb11",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 3,
+          "fa_hours": 6.516666666666666,
+          "obs_far": 0.4603580562659847
+        },
+        {
+          "patient": "chb14",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 252,
+          "fa_hours": 28.003888888888895,
+          "obs_far": 8.998750173587
+        },
+        {
+          "patient": "chb16",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 30,
+          "fa_hours": 15.68,
+          "obs_far": 1.913265306122449
+        },
+        {
+          "patient": "chb17",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 162,
+          "fa_hours": 12.0,
+          "obs_far": 13.5
+        },
+        {
+          "patient": "chb18",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 300,
+          "fa_hours": 17.04,
+          "obs_far": 17.605633802816904
+        },
+        {
+          "patient": "chb19",
+          "n_target": 2,
+          "obs_hits": 2,
+          "obs_sn": 1.0,
+          "obs_fa": 3,
+          "fa_hours": 6.015,
+          "obs_far": 0.49875311720698257
+        },
+        {
+          "patient": "chb20",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 150,
+          "fa_hours": 13.224999999999998,
+          "obs_far": 11.342155009451798
+        },
+        {
+          "patient": "chb21",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 16,
+          "fa_hours": 15.856666666666667,
+          "obs_far": 1.0090393104898046
+        },
+        {
+          "patient": "chb22",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 33,
+          "fa_hours": 12.001666666666667,
+          "obs_far": 2.749618108596028
+        },
+        {
+          "patient": "chb23",
+          "n_target": 2,
+          "obs_hits": 1,
+          "obs_sn": 0.5,
+          "obs_fa": 75,
+          "fa_hours": 19.90277777777778,
+          "obs_far": 3.768318213538032
+        }
+      ],
+      "bundle_tag": "pdnet_det_clean_unseen"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 112,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 8,
+      "observed_sensitivity": 0.24242424242424243,
+      "n_targets": 33,
+      "null_expected_success": 7.582,
+      "null_success_quantiles_2.5_50_97.5": [
+        5.0,
+        8.0,
+        11.0
+      ],
+      "null_sd_success": 1.5951640273454855,
+      "p_upper_one_sided_better_than_random": 0.5197401299350325,
+      "p_lower_one_sided_worse_than_random": 0.7236381809095452,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.51974",
+      "observed_false_events": 233,
+      "observed_far_per_hour": 0.7116419737261754,
+      "fa_domain_hours_fixed_for_all_replicates": 327.41182870370346,
+      "null_mean_far_per_hour": 0.7783072499515885,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.6199378953522338,
+        0.7818898938794031,
+        0.9223857341858583
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 1849,
+      "p_upper_matched_far_subset": 0.5318918918918919,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 4,
+          "fa_hours": 27.11740740740741,
+          "obs_far": 0.14750672657989264
+        },
+        {
+          "patient": "chb02",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 2,
+          "fa_hours": 11.696388888888889,
+          "obs_far": 0.1709929465409552
+        },
+        {
+          "patient": "chb03",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 26.211111111111112,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb04",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.886944444444444,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb05",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 19.50138888888889,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb06",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 2,
+          "fa_hours": 33.383333333333326,
+          "obs_far": 0.059910134797803306
+        },
+        {
+          "patient": "chb07",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 5.9825,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb08",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 23,
+          "fa_hours": 19.342291666666668,
+          "obs_far": 1.189104186637657
+        },
+        {
+          "patient": "chb09",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 7.877777777777778,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb10",
+          "n_target": 2,
+          "obs_hits": 1,
+          "obs_sn": 0.5,
+          "obs_fa": 38,
+          "fa_hours": 24.014629629629635,
+          "obs_far": 1.5823687721219315
+        },
+        {
+          "patient": "chb11",
+          "n_target": 2,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 5,
+          "fa_hours": 5.516666666666667,
+          "obs_far": 0.9063444108761329
+        },
+        {
+          "patient": "chb14",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 23,
+          "fa_hours": 27.359375000000004,
+          "obs_far": 0.8406624785836664
+        },
+        {
+          "patient": "chb16",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 90,
+          "fa_hours": 14.692847222222222,
+          "obs_far": 6.125429512659694
+        },
+        {
+          "patient": "chb17",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 11.5,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb18",
+          "n_target": 2,
+          "obs_hits": 1,
+          "obs_sn": 0.5,
+          "obs_fa": 2,
+          "fa_hours": 16.420555555555556,
+          "obs_far": 0.12179855871705518
+        },
+        {
+          "patient": "chb19",
+          "n_target": 2,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 5.015,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 26,
+          "fa_hours": 12.560277777777777,
+          "obs_far": 2.07001791361656
+        },
+        {
+          "patient": "chb21",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.666388888888891,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb22",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 9,
+          "fa_hours": 11.501666666666667,
+          "obs_far": 0.7824952905376032
+        },
+        {
+          "patient": "chb23",
+          "n_target": 2,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 9,
+          "fa_hours": 18.165277777777778,
+          "obs_far": 0.4954507225323037
+        }
+      ],
+      "bundle_tag": "pdnet_pred_event_dedup_fixed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 112,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 8,
+      "observed_sensitivity": 0.24242424242424243,
+      "n_targets": 33,
+      "null_expected_success": 7.493,
+      "null_success_quantiles_2.5_50_97.5": [
+        5.0,
+        7.0,
+        10.0
+      ],
+      "null_sd_success": 1.448102033611539,
+      "p_upper_one_sided_better_than_random": 0.49025487256371814,
+      "p_lower_one_sided_worse_than_random": 0.7591204397801099,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.490255",
+      "observed_false_events": 233,
+      "observed_far_per_hour": 0.7116419737261754,
+      "fa_domain_hours_fixed_for_all_replicates": 327.41182870370346,
+      "null_mean_far_per_hour": 0.7789883493513351,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.5864174204095524,
+        0.7757813790834702,
+        0.9559825655634889
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 1651,
+      "p_upper_matched_far_subset": 0.4812348668280872,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 4,
+          "fa_hours": 27.11740740740741,
+          "obs_far": 0.14750672657989264
+        },
+        {
+          "patient": "chb02",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 2,
+          "fa_hours": 11.696388888888889,
+          "obs_far": 0.1709929465409552
+        },
+        {
+          "patient": "chb03",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 26.211111111111112,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb04",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.886944444444444,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb05",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 19.50138888888889,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb06",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 2,
+          "fa_hours": 33.383333333333326,
+          "obs_far": 0.059910134797803306
+        },
+        {
+          "patient": "chb07",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 5.9825,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb08",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 23,
+          "fa_hours": 19.342291666666668,
+          "obs_far": 1.189104186637657
+        },
+        {
+          "patient": "chb09",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 7.877777777777778,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb10",
+          "n_target": 2,
+          "obs_hits": 1,
+          "obs_sn": 0.5,
+          "obs_fa": 38,
+          "fa_hours": 24.014629629629635,
+          "obs_far": 1.5823687721219315
+        },
+        {
+          "patient": "chb11",
+          "n_target": 2,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 5,
+          "fa_hours": 5.516666666666667,
+          "obs_far": 0.9063444108761329
+        },
+        {
+          "patient": "chb14",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 23,
+          "fa_hours": 27.359375000000004,
+          "obs_far": 0.8406624785836664
+        },
+        {
+          "patient": "chb16",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 90,
+          "fa_hours": 14.692847222222222,
+          "obs_far": 6.125429512659694
+        },
+        {
+          "patient": "chb17",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 11.5,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb18",
+          "n_target": 2,
+          "obs_hits": 1,
+          "obs_sn": 0.5,
+          "obs_fa": 2,
+          "fa_hours": 16.420555555555556,
+          "obs_far": 0.12179855871705518
+        },
+        {
+          "patient": "chb19",
+          "n_target": 2,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 5.015,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 1,
+          "obs_hits": 1,
+          "obs_sn": 1.0,
+          "obs_fa": 26,
+          "fa_hours": 12.560277777777777,
+          "obs_far": 2.07001791361656
+        },
+        {
+          "patient": "chb21",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.666388888888891,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb22",
+          "n_target": 1,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 9,
+          "fa_hours": 11.501666666666667,
+          "obs_far": 0.7824952905376032
+        },
+        {
+          "patient": "chb23",
+          "n_target": 2,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 9,
+          "fa_hours": 18.165277777777778,
+          "obs_far": 0.4954507225323037
+        }
+      ],
+      "bundle_tag": "pdnet_pred_event_dedup_fixed"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 269,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 51,
+      "observed_sensitivity": 0.5257731958762887,
+      "n_targets": 97,
+      "null_expected_success": 31.5215,
+      "null_success_quantiles_2.5_50_97.5": [
+        24.0,
+        31.0,
+        40.0
+      ],
+      "null_sd_success": 4.167639903012326,
+      "p_upper_one_sided_better_than_random": 0.0004997501249375312,
+      "p_lower_one_sided_worse_than_random": 1.0,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "<=0.0004998",
+      "observed_false_events": 0,
+      "observed_far_per_hour": 0.0,
+      "fa_domain_hours_fixed_for_all_replicates": 308.5791666666664,
+      "null_mean_far_per_hour": 0.29536504678702136,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.2202838277589491,
+        0.29165935267827026,
+        0.3888791369043603
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 0,
+      "p_upper_matched_far_subset": null,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_above_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 14.32916666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 23.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 21.933333333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 0,
+          "fa_hours": 14.424999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 0,
+          "fa_hours": 0.35,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 0,
+          "fa_hours": 48.562500000000014,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 21.9,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 28.075000000000003,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 0,
+          "fa_hours": 12.575000000000001,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 0,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 5.633333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 7.1083333333333325,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 24.962500000000002,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 23.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 10.774999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 4,
+          "obs_sn": 0.8,
+          "obs_fa": 0,
+          "fa_hours": 21.641666666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 12.933333333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_orig_repnet_causal_mmcd_seg_reset"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 269,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 51,
+      "observed_sensitivity": 0.5257731958762887,
+      "n_targets": 97,
+      "null_expected_success": 31.4345,
+      "null_success_quantiles_2.5_50_97.5": [
+        22.0,
+        31.0,
+        41.0
+      ],
+      "null_sd_success": 4.972330619125497,
+      "p_upper_one_sided_better_than_random": 0.0004997501249375312,
+      "p_lower_one_sided_worse_than_random": 1.0,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "<=0.0004998",
+      "observed_false_events": 0,
+      "observed_far_per_hour": 0.0,
+      "fa_domain_hours_fixed_for_all_replicates": 308.5791666666664,
+      "null_mean_far_per_hour": 0.294193548387097,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.20416154687478918,
+        0.29490001215247325,
+        0.38563847743015733
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 0,
+      "p_upper_matched_far_subset": null,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_above_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 14.32916666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 23.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 21.933333333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 0,
+          "fa_hours": 14.424999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 0,
+          "fa_hours": 0.35,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 0,
+          "fa_hours": 48.562500000000014,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 21.9,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 28.075000000000003,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 0,
+          "fa_hours": 12.575000000000001,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 0,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 5.633333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 7.1083333333333325,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 24.962500000000002,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 23.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 10.774999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 4,
+          "obs_sn": 0.8,
+          "obs_fa": 0,
+          "fa_hours": 21.641666666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 12.933333333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_orig_repnet_causal_mmcd_seg_reset"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 269,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 50,
+      "observed_sensitivity": 0.5154639175257731,
+      "n_targets": 97,
+      "null_expected_success": 31.705,
+      "null_success_quantiles_2.5_50_97.5": [
+        24.0,
+        32.0,
+        40.0
+      ],
+      "null_sd_success": 4.144823854205532,
+      "p_upper_one_sided_better_than_random": 0.0004997501249375312,
+      "p_lower_one_sided_worse_than_random": 1.0,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "<=0.0004998",
+      "observed_false_events": 2,
+      "observed_far_per_hour": 0.0064813189484060054,
+      "fa_domain_hours_fixed_for_all_replicates": 308.5791666666664,
+      "null_mean_far_per_hour": 0.2997723436719375,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.21388352529739818,
+        0.2981406716266763,
+        0.39211979637856337
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 0,
+      "p_upper_matched_far_subset": null,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_above_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 14.32916666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 23.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 21.933333333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 0,
+          "fa_hours": 14.424999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 0,
+          "fa_hours": 0.35,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 0,
+          "fa_hours": 48.562500000000014,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 21.9,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 28.075000000000003,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 0,
+          "fa_hours": 12.575000000000001,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 0,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 5.633333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 7.1083333333333325,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 24.962500000000002,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 23.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 10.774999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 1,
+          "fa_hours": 21.641666666666666,
+          "obs_far": 0.04620716211012707
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 1,
+          "fa_hours": 12.933333333333334,
+          "obs_far": 0.07731958762886598
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_orig_repnet_saved_mmcd"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 269,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 50,
+      "observed_sensitivity": 0.5154639175257731,
+      "n_targets": 97,
+      "null_expected_success": 31.6135,
+      "null_success_quantiles_2.5_50_97.5": [
+        22.0,
+        31.0,
+        41.0
+      ],
+      "null_sd_success": 4.902258032469165,
+      "p_upper_one_sided_better_than_random": 0.0004997501249375312,
+      "p_lower_one_sided_worse_than_random": 1.0,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "<=0.0004998",
+      "observed_false_events": 2,
+      "observed_far_per_hour": 0.0064813189484060054,
+      "fa_domain_hours_fixed_for_all_replicates": 308.5791666666664,
+      "null_mean_far_per_hour": 0.2984631172443594,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.20740220634899217,
+        0.2981406716266763,
+        0.388960153391215
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 1,
+      "p_upper_matched_far_subset": null,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "significantly_above_null_p_lt_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 14.32916666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 23.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 21.933333333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 0,
+          "fa_hours": 14.424999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 1,
+          "obs_sn": 0.2,
+          "obs_fa": 0,
+          "fa_hours": 0.35,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 2,
+          "obs_sn": 0.5,
+          "obs_fa": 0,
+          "fa_hours": 48.562500000000014,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 21.9,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 28.075000000000003,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 0,
+          "fa_hours": 12.575000000000001,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 0,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 5.633333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 7.1083333333333325,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 0,
+          "fa_hours": 24.962500000000002,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 23.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 10.774999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 1,
+          "fa_hours": 21.641666666666666,
+          "obs_far": 0.04620716211012707
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 2,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 1,
+          "fa_hours": 12.933333333333334,
+          "obs_far": 0.07731958762886598
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_orig_repnet_saved_mmcd"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 398,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 46,
+      "observed_sensitivity": 0.4742268041237113,
+      "n_targets": 97,
+      "null_expected_success": 49.6115,
+      "null_success_quantiles_2.5_50_97.5": [
+        41.0,
+        50.0,
+        58.0
+      ],
+      "null_sd_success": 4.311480277247078,
+      "p_upper_one_sided_better_than_random": 0.8255872063968016,
+      "p_lower_one_sided_worse_than_random": 0.23488255872063968,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.825587",
+      "observed_false_events": 41,
+      "observed_far_per_hour": 0.2063325644789263,
+      "fa_domain_hours_fixed_for_all_replicates": 198.70833333333343,
+      "null_mean_far_per_hour": 0.18243573076116576,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.14594254560704542,
+        0.18117005661564262,
+        0.2214300691968965
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.8255872063968016,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 10.329166666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 9.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 20.933333333333334,
+          "obs_far": 0.09554140127388534
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 2,
+          "fa_hours": 9.3125,
+          "obs_far": 0.21476510067114093
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 0,
+          "fa_hours": 0.22916666666666688,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 4,
+          "fa_hours": 29.1375,
+          "obs_far": 0.13728013728013727
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 13.895833333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 13.0,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 5,
+          "fa_hours": 11.575,
+          "obs_far": 0.4319654427645789
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 7,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 3.1698113207547176
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 3.6333333333333333,
+          "obs_far": 1.651376146788991
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 4.0,
+          "obs_far": 0.25
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 16.962500000000002,
+          "obs_far": 0.11790714812085482
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 10.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 7.749999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 8,
+          "fa_hours": 14.641666666666666,
+          "obs_far": 0.5463858850313034
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 4,
+          "fa_hours": 6.933333333333334,
+          "obs_far": 0.5769230769230769
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_strict_v2_repnet_causal_mmcd_seg_reset"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 398,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 46,
+      "observed_sensitivity": 0.4742268041237113,
+      "n_targets": 97,
+      "null_expected_success": 49.683,
+      "null_success_quantiles_2.5_50_97.5": [
+        40.0,
+        50.0,
+        59.0
+      ],
+      "null_sd_success": 4.837893509245879,
+      "p_upper_one_sided_better_than_random": 0.8045977011494253,
+      "p_lower_one_sided_worse_than_random": 0.2538730634682659,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.804598",
+      "observed_false_events": 41,
+      "observed_far_per_hour": 0.2063325644789263,
+      "fa_domain_hours_fixed_for_all_replicates": 198.70833333333343,
+      "null_mean_far_per_hour": 0.18281065212832867,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.15588173621304252,
+        0.18117005661564262,
+        0.21639756762423978
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.8045977011494253,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 10.329166666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 9.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 20.933333333333334,
+          "obs_far": 0.09554140127388534
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 2,
+          "fa_hours": 9.3125,
+          "obs_far": 0.21476510067114093
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 0,
+          "fa_hours": 0.22916666666666688,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 4,
+          "fa_hours": 29.1375,
+          "obs_far": 0.13728013728013727
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 13.895833333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 13.0,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 5,
+          "fa_hours": 11.575,
+          "obs_far": 0.4319654427645789
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 7,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 3.1698113207547176
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 3.6333333333333333,
+          "obs_far": 1.651376146788991
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 4.0,
+          "obs_far": 0.25
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 16.962500000000002,
+          "obs_far": 0.11790714812085482
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 10.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 7.749999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 8,
+          "fa_hours": 14.641666666666666,
+          "obs_far": 0.5463858850313034
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 4,
+          "fa_hours": 6.933333333333334,
+          "obs_far": 0.5769230769230769
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_strict_v2_repnet_causal_mmcd_seg_reset"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "fold",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 398,
+      "n_replicates": 2000,
+      "seed": 20261229,
+      "observed_success": 46,
+      "observed_sensitivity": 0.4742268041237113,
+      "n_targets": 97,
+      "null_expected_success": 49.6115,
+      "null_success_quantiles_2.5_50_97.5": [
+        41.0,
+        50.0,
+        58.0
+      ],
+      "null_sd_success": 4.311480277247078,
+      "p_upper_one_sided_better_than_random": 0.8255872063968016,
+      "p_lower_one_sided_worse_than_random": 0.23488255872063968,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.825587",
+      "observed_false_events": 41,
+      "observed_far_per_hour": 0.2063325644789263,
+      "fa_domain_hours_fixed_for_all_replicates": 198.70833333333343,
+      "null_mean_far_per_hour": 0.18243573076116576,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.14594254560704542,
+        0.18117005661564262,
+        0.2214300691968965
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.8255872063968016,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 10.329166666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 9.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 20.933333333333334,
+          "obs_far": 0.09554140127388534
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 2,
+          "fa_hours": 9.3125,
+          "obs_far": 0.21476510067114093
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 0,
+          "fa_hours": 0.22916666666666688,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 4,
+          "fa_hours": 29.1375,
+          "obs_far": 0.13728013728013727
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 13.895833333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 13.0,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 5,
+          "fa_hours": 11.575,
+          "obs_far": 0.4319654427645789
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 7,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 3.1698113207547176
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 3.6333333333333333,
+          "obs_far": 1.651376146788991
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 4.0,
+          "obs_far": 0.25
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 16.962500000000002,
+          "obs_far": 0.11790714812085482
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 10.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 7.749999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 8,
+          "fa_hours": 14.641666666666666,
+          "obs_far": 0.5463858850313034
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 4,
+          "fa_hours": 6.933333333333334,
+          "obs_far": 0.5769230769230769
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_strict_v2_repnet_saved_mmcd"
+    },
+    {
+      "task_type": "prediction",
+      "shift_scope": "patient",
+      "null_model": "circular_rotation_of_postprocessed_alert_stream_within_each_segment",
+      "n_segments": 398,
+      "n_replicates": 2000,
+      "seed": 20361229,
+      "observed_success": 46,
+      "observed_sensitivity": 0.4742268041237113,
+      "n_targets": 97,
+      "null_expected_success": 49.683,
+      "null_success_quantiles_2.5_50_97.5": [
+        40.0,
+        50.0,
+        59.0
+      ],
+      "null_sd_success": 4.837893509245879,
+      "p_upper_one_sided_better_than_random": 0.8045977011494253,
+      "p_lower_one_sided_worse_than_random": 0.2538730634682659,
+      "p_min_resolution_plus_one": 0.0004997501249375312,
+      "p_display_upper": "0.804598",
+      "observed_false_events": 41,
+      "observed_far_per_hour": 0.2063325644789263,
+      "fa_domain_hours_fixed_for_all_replicates": 198.70833333333343,
+      "null_mean_far_per_hour": 0.18281065212832867,
+      "null_far_quantiles_2.5_50_97.5_per_h": [
+        0.15588173621304252,
+        0.18117005661564262,
+        0.21639756762423978
+      ],
+      "matched_far_rule": "abs(FAR_null-FAR_obs) <= max(0.1/h, 0.25*FAR_obs)",
+      "matched_far_replicates_count": 2000,
+      "p_upper_matched_far_subset": 0.8045977011494253,
+      "matched_far_note": "None when fewer than 50 matching null replicates (reported explicitly, never cherry-picked)",
+      "verdict_diagnostic": "not_significant_at_0.05",
+      "independence_caveat": "Shifts are independent across segments for fold scope; LOSO fold models can still share training seizures, so p values measure alert-timing alignment against time-shift null, not clinical trial significance.",
+      "patient_rows": [
+        {
+          "patient": "chb01",
+          "n_target": 8,
+          "obs_hits": 5,
+          "obs_sn": 0.625,
+          "obs_fa": 0,
+          "fa_hours": 10.329166666666667,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb02",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 9.883333333333333,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb03",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 20.933333333333334,
+          "obs_far": 0.09554140127388534
+        },
+        {
+          "patient": "chb05",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 2,
+          "fa_hours": 9.3125,
+          "obs_far": 0.21476510067114093
+        },
+        {
+          "patient": "chb08",
+          "n_target": 5,
+          "obs_hits": 2,
+          "obs_sn": 0.4,
+          "obs_fa": 0,
+          "fa_hours": 0.22916666666666688,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb09",
+          "n_target": 4,
+          "obs_hits": 1,
+          "obs_sn": 0.25,
+          "obs_fa": 4,
+          "fa_hours": 29.1375,
+          "obs_far": 0.13728013728013727
+        },
+        {
+          "patient": "chb10",
+          "n_target": 7,
+          "obs_hits": 1,
+          "obs_sn": 0.14285714285714285,
+          "obs_fa": 0,
+          "fa_hours": 13.895833333333334,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb11",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 13.0,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb13",
+          "n_target": 9,
+          "obs_hits": 5,
+          "obs_sn": 0.5555555555555556,
+          "obs_fa": 5,
+          "fa_hours": 11.575,
+          "obs_far": 0.4319654427645789
+        },
+        {
+          "patient": "chb14",
+          "n_target": 7,
+          "obs_hits": 6,
+          "obs_sn": 0.8571428571428571,
+          "obs_fa": 7,
+          "fa_hours": 2.208333333333333,
+          "obs_far": 3.1698113207547176
+        },
+        {
+          "patient": "chb16",
+          "n_target": 6,
+          "obs_hits": 2,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 6,
+          "fa_hours": 3.6333333333333333,
+          "obs_far": 1.651376146788991
+        },
+        {
+          "patient": "chb17",
+          "n_target": 3,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 1,
+          "fa_hours": 4.0,
+          "obs_far": 0.25
+        },
+        {
+          "patient": "chb18",
+          "n_target": 7,
+          "obs_hits": 5,
+          "obs_sn": 0.7142857142857143,
+          "obs_fa": 2,
+          "fa_hours": 16.962500000000002,
+          "obs_far": 0.11790714812085482
+        },
+        {
+          "patient": "chb19",
+          "n_target": 3,
+          "obs_hits": 1,
+          "obs_sn": 0.3333333333333333,
+          "obs_fa": 0,
+          "fa_hours": 10.079166666666666,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb20",
+          "n_target": 6,
+          "obs_hits": 4,
+          "obs_sn": 0.6666666666666666,
+          "obs_fa": 0,
+          "fa_hours": 7.749999999999999,
+          "obs_far": 0.0
+        },
+        {
+          "patient": "chb21",
+          "n_target": 5,
+          "obs_hits": 3,
+          "obs_sn": 0.6,
+          "obs_fa": 8,
+          "fa_hours": 14.641666666666666,
+          "obs_far": 0.5463858850313034
+        },
+        {
+          "patient": "chb22",
+          "n_target": 3,
+          "obs_hits": 3,
+          "obs_sn": 1.0,
+          "obs_fa": 4,
+          "fa_hours": 6.933333333333334,
+          "obs_far": 0.5769230769230769
+        },
+        {
+          "patient": "chb23",
+          "n_target": 6,
+          "obs_hits": 0,
+          "obs_sn": 0.0,
+          "obs_fa": 0,
+          "fa_hours": 14.204166666666666,
+          "obs_far": 0.0
+        }
+      ],
+      "bundle_tag": "repnet_strict_v2_repnet_saved_mmcd"
+    }
+  ]
+}

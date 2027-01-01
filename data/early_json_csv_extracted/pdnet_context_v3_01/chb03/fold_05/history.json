@@ -1,0 +1,134 @@
+{
+  "threshold": 0.68,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.506111111111111,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.05311111111111111,
+    "details": [
+      {
+        "file": "chb03_36.npy",
+        "onset_sec": 1725.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_36.npy",
+        "seconds": [
+          932,
+          982,
+          1082,
+          1860,
+          2158,
+          2582,
+          2654,
+          2810,
+          3160,
+          3200
+        ]
+      },
+      {
+        "file": "chb03_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_18.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_26.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_38.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 11,
+    "inter_hours": 3.5505555555555555,
+    "far_h": 3.098106712564544,
+    "active_inter": 0.028008136441871383,
+    "active_all": 0.11755555555555555,
+    "details": [
+      {
+        "file": "chb03_35.npy",
+        "onset_sec": 2592.0,
+        "lead_sec": 280.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_35.npy",
+        "seconds": [
+          896,
+          1324,
+          2204,
+          2312,
+          2740,
+          2896
+        ]
+      },
+      {
+        "file": "chb03_11.npy",
+        "seconds": [
+          2942
+        ]
+      },
+      {
+        "file": "chb03_17.npy",
+        "seconds": [
+          1340
+        ]
+      },
+      {
+        "file": "chb03_25.npy",
+        "seconds": [
+          2552
+        ]
+      },
+      {
+        "file": "chb03_32.npy",
+        "seconds": [
+          216,
+          224,
+          228,
+          232,
+          236,
+          344,
+          484,
+          1584,
+          2092
+        ]
+      }
+    ],
+    "auc": 0.8580879781656041
+  },
+  "curve": {
+    "best_epoch": 4,
+    "val_auc": [
+      0.931028065410453,
+      0.9699618967202254,
+      0.9815747299644064,
+      0.9838770911341548,
+      0.98377393684618,
+      0.9838026498954101,
+      0.9828817054275107,
+      0.9822181149564146,
+      0.98135246969444
+    ]
+  }
+}

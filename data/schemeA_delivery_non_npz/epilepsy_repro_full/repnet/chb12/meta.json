@@ -1,0 +1,279 @@
+{
+  "paper": "repnet",
+  "patient": "chb12",
+  "fs": 256,
+  "channels": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "FP2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2",
+    "FZ-CZ",
+    "CZ-PZ",
+    "P7-T7",
+    "T7-FT9",
+    "FT9-FT10",
+    "FT10-T8"
+  ],
+  "filter": "none",
+  "dtype": "int16",
+  "scale": 10.0,
+  "files": [
+    {
+      "file": "chb12_06.edf",
+      "offset": 0.0,
+      "duration": 3606.0,
+      "seizures": [
+        [
+          1665.0,
+          1726.0
+        ],
+        [
+          3415.0,
+          3447.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_08.edf",
+      "offset": 3606.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          1426.0,
+          1439.0
+        ],
+        [
+          1591.0,
+          1614.0
+        ],
+        [
+          1957.0,
+          1977.0
+        ],
+        [
+          2798.0,
+          2824.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_09.edf",
+      "offset": 7206.0,
+      "duration": 3612.0,
+      "seizures": [
+        [
+          3082.0,
+          3114.0
+        ],
+        [
+          3503.0,
+          3535.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_10.edf",
+      "offset": 10818.0,
+      "duration": 3611.0,
+      "seizures": [
+        [
+          593.0,
+          625.0
+        ],
+        [
+          811.0,
+          856.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_11.edf",
+      "offset": 14429.0,
+      "duration": 2431.0,
+      "seizures": [
+        [
+          1085.0,
+          1122.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_19.edf",
+      "offset": 16860.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_20.edf",
+      "offset": 20460.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_21.edf",
+      "offset": 24060.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_23.edf",
+      "offset": 27660.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          253.0,
+          333.0
+        ],
+        [
+          425.0,
+          522.0
+        ],
+        [
+          630.0,
+          670.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_24.edf",
+      "offset": 31260.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_32.edf",
+      "offset": 34860.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_33.edf",
+      "offset": 38460.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          2185.0,
+          2206.0
+        ],
+        [
+          2427.0,
+          2450.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_34.edf",
+      "offset": 42060.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_35.edf",
+      "offset": 45660.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_36.edf",
+      "offset": 49260.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          653.0,
+          680.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_37.edf",
+      "offset": 52860.0,
+      "duration": 3616.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_38.edf",
+      "offset": 56476.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          1548.0,
+          1573.0
+        ],
+        [
+          2798.0,
+          2821.0
+        ],
+        [
+          2966.0,
+          3009.0
+        ],
+        [
+          3146.0,
+          3201.0
+        ],
+        [
+          3364.0,
+          3410.0
+        ]
+      ]
+    },
+    {
+      "file": "chb12_39.edf",
+      "offset": 60076.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_40.edf",
+      "offset": 63676.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_41.edf",
+      "offset": 67276.0,
+      "duration": 3600.0,
+      "seizures": []
+    },
+    {
+      "file": "chb12_42.edf",
+      "offset": 70876.0,
+      "duration": 3600.0,
+      "seizures": [
+        [
+          699.0,
+          750.0
+        ],
+        [
+          945.0,
+          973.0
+        ],
+        [
+          1170.0,
+          1199.0
+        ],
+        [
+          1676.0,
+          1701.0
+        ],
+        [
+          2213.0,
+          2236.0
+        ]
+      ]
+    }
+  ],
+  "total_duration": 74476.0
+}

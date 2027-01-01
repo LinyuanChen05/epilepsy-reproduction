@@ -1,0 +1,219 @@
+{
+  "mode": "pdnet",
+  "status": "COMPLETE for requested patients",
+  "rate_definition": "pooled event FAR",
+  "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet_prediction_01/full",
+  "overall": {
+    "patient": "TOTAL",
+    "predicted": 16,
+    "events": 101,
+    "sensitivity": 0.15841584158415842,
+    "false_alarms": 311,
+    "inter_hours": 618.9527777777779,
+    "rate_h": 0.5024615950777073,
+    "auc": 0.7273779556988628,
+    "patient_mean_sensitivity": 0.1276190476190476
+  },
+  "patients": [
+    {
+      "patient": "chb01",
+      "predicted": 6,
+      "events": 7,
+      "sensitivity": 0.8571428571428571,
+      "false_alarms": 28,
+      "inter_hours": 22.56611111111111,
+      "rate_h": 1.24079864103006,
+      "auc": 0.9916047393463163
+    },
+    {
+      "patient": "chb02",
+      "predicted": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "false_alarms": 16,
+      "inter_hours": 27.88722222222222,
+      "rate_h": 0.5737394665019823,
+      "auc": 0.8172225429916289
+    },
+    {
+      "patient": "chb03",
+      "predicted": 0,
+      "events": 7,
+      "sensitivity": 0.0,
+      "false_alarms": 8,
+      "inter_hours": 26.44333333333333,
+      "rate_h": 0.3025337199041977,
+      "auc": 0.7205511199140615
+    },
+    {
+      "patient": "chb04",
+      "predicted": 0,
+      "events": 4,
+      "sensitivity": 0.0,
+      "false_alarms": 6,
+      "inter_hours": 143.40222222222224,
+      "rate_h": 0.04184035579798856,
+      "auc": 0.5869442200064169
+    },
+    {
+      "patient": "chb05",
+      "predicted": 1,
+      "events": 5,
+      "sensitivity": 0.2,
+      "false_alarms": 26,
+      "inter_hours": 22.525,
+      "rate_h": 1.1542730299667037,
+      "auc": 0.7215086024546346
+    },
+    {
+      "patient": "chb06",
+      "predicted": 0,
+      "events": 10,
+      "sensitivity": 0.0,
+      "false_alarms": 46,
+      "inter_hours": 37.75277777777778,
+      "rate_h": 1.2184533882716504,
+      "auc": 0.7233176922757308
+    },
+    {
+      "patient": "chb07",
+      "predicted": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "false_alarms": 2,
+      "inter_hours": 57.27833333333333,
+      "rate_h": 0.034917217097797305,
+      "auc": 0.6710886804588851
+    },
+    {
+      "patient": "chb08",
+      "predicted": 0,
+      "events": 5,
+      "sensitivity": 0.0,
+      "false_alarms": 9,
+      "inter_hours": 6.216111111111111,
+      "rate_h": 1.447850567521673,
+      "auc": 0.7306838829143902
+    },
+    {
+      "patient": "chb09",
+      "predicted": 0,
+      "events": 4,
+      "sensitivity": 0.0,
+      "false_alarms": 11,
+      "inter_hours": 55.985,
+      "rate_h": 0.1964812003215147,
+      "auc": 0.5415804514911149
+    },
+    {
+      "patient": "chb10",
+      "predicted": 2,
+      "events": 7,
+      "sensitivity": 0.2857142857142857,
+      "false_alarms": 39,
+      "inter_hours": 28.805,
+      "rate_h": 1.353931609095643,
+      "auc": 0.7578396825280027
+    },
+    {
+      "patient": "chb11",
+      "predicted": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "false_alarms": 0,
+      "inter_hours": 30.08222222222222,
+      "rate_h": 0.0,
+      "auc": 0.8384202222619417
+    },
+    {
+      "patient": "chb14",
+      "predicted": 1,
+      "events": 7,
+      "sensitivity": 0.14285714285714285,
+      "false_alarms": 34,
+      "inter_hours": 9.62888888888889,
+      "rate_h": 3.5310408492960996,
+      "auc": 0.6493026478597399
+    },
+    {
+      "patient": "chb16",
+      "predicted": 1,
+      "events": 6,
+      "sensitivity": 0.16666666666666666,
+      "false_alarms": 30,
+      "inter_hours": 7.636111111111111,
+      "rate_h": 3.9287013459439795,
+      "auc": 0.5828097746636804
+    },
+    {
+      "patient": "chb17",
+      "predicted": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "false_alarms": 19,
+      "inter_hours": 13.11,
+      "rate_h": 1.4492753623188406,
+      "auc": 0.7499712790674418
+    },
+    {
+      "patient": "chb18",
+      "predicted": 0,
+      "events": 6,
+      "sensitivity": 0.0,
+      "false_alarms": 4,
+      "inter_hours": 26.968333333333334,
+      "rate_h": 0.14832210617390768,
+      "auc": 0.4513284843391316
+    },
+    {
+      "patient": "chb19",
+      "predicted": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "false_alarms": 2,
+      "inter_hours": 25.08277777777778,
+      "rate_h": 0.0797359852931405,
+      "auc": 0.6882124858051286
+    },
+    {
+      "patient": "chb20",
+      "predicted": 3,
+      "events": 6,
+      "sensitivity": 0.5,
+      "false_alarms": 9,
+      "inter_hours": 16.784444444444443,
+      "rate_h": 0.5362107771746326,
+      "auc": 0.985681314075836
+    },
+    {
+      "patient": "chb21",
+      "predicted": 0,
+      "events": 4,
+      "sensitivity": 0.0,
+      "false_alarms": 2,
+      "inter_hours": 25.644444444444446,
+      "rate_h": 0.0779896013864818,
+      "auc": 0.7938487947339472
+    },
+    {
+      "patient": "chb22",
+      "predicted": 0,
+      "events": 3,
+      "sensitivity": 0.0,
+      "false_alarms": 4,
+      "inter_hours": 18.944444444444443,
+      "rate_h": 0.21114369501466276,
+      "auc": 0.6503665111654232
+    },
+    {
+      "patient": "chb23",
+      "predicted": 2,
+      "events": 5,
+      "sensitivity": 0.4,
+      "false_alarms": 16,
+      "inter_hours": 16.21,
+      "rate_h": 0.987045033929673,
+      "auc": 0.895275985623803
+    }
+  ]
+}

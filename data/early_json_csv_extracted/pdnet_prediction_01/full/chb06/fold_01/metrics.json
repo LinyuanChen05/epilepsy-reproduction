@@ -1,0 +1,160 @@
+{
+  "patient": "chb06",
+  "fold": 1,
+  "seed": 403043,
+  "best_epoch": 1,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.1449585659734041,
+      "val_auc": 0.771986168364392
+    },
+    {
+      "epoch": 2,
+      "loss": 0.12755239780436767,
+      "val_auc": 0.7581977992028072
+    },
+    {
+      "epoch": 3,
+      "loss": 0.12824679759298513,
+      "val_auc": 0.7160957994072156
+    },
+    {
+      "epoch": 4,
+      "loss": 0.12288041033212009,
+      "val_auc": 0.7037825775900248
+    },
+    {
+      "epoch": 5,
+      "loss": 0.1196077685989572,
+      "val_auc": 0.6924900350901101
+    },
+    {
+      "epoch": 6,
+      "loss": 0.11776419223289987,
+      "val_auc": 0.6871917691547712
+    },
+    {
+      "epoch": 7,
+      "loss": 0.1160324082042733,
+      "val_auc": 0.7006752291077573
+    }
+  ],
+  "threshold": 0.58,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 5.472222222222222,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb06_09.npy",
+        "onset_sec": 12500.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb06_09.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb06_17.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 2,
+    "sensitivity": 0.0,
+    "false_alarms": 2,
+    "inter_hours": 6.0905555555555555,
+    "far_h": 0.32837726899571285,
+    "active_inter": 0.0030101249657940345,
+    "active_all": 0.0015691868758915834,
+    "details": [
+      {
+        "file": "chb06_04.npy",
+        "onset_sec": 327.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      },
+      {
+        "file": "chb06_04.npy",
+        "onset_sec": 6211.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb06_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb06_07.npy",
+        "seconds": [
+          292,
+          388
+        ]
+      },
+      {
+        "file": "chb06_03.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.7655579750558161
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb06_01.npy",
+      "chb06_06.npy",
+      "chb06_02.npy",
+      "chb06_10.npy",
+      "chb06_08.npy",
+      "chb06_12.npy",
+      "chb06_13.npy",
+      "chb06_05.npy",
+      "chb06_18.npy",
+      "chb06_15.npy",
+      "chb06_24.npy",
+      "chb06_14.npy",
+      "chb06_16.npy"
+    ],
+    "validation": [
+      "chb06_09.npy",
+      "chb06_17.npy"
+    ],
+    "test": [
+      "chb06_04.npy",
+      "chb06_07.npy",
+      "chb06_03.npy"
+    ]
+  }
+}

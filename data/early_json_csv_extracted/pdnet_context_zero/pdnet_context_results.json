@@ -1,0 +1,269 @@
+{
+  "patients": [
+    {
+      "patient": "chb01",
+      "folds": [
+        {
+          "heldout": 0,
+          "stageA_det": true,
+          "stageA_latency": 6.0,
+          "stageA_false": 147,
+          "stageA_far": 3.636063816630251,
+          "stageB_det": true,
+          "stageB_latency": 6.0,
+          "stageB_false": 113,
+          "stageB_far": 2.7950694644844787
+        },
+        {
+          "heldout": 1,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 1424,
+          "stageA_far": 35.22282227810529,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 123,
+          "stageB_far": 3.042420744527353
+        },
+        {
+          "heldout": 2,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 528,
+          "stageA_far": 13.060147586263758,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 330,
+          "stageB_far": 8.162592241414849
+        },
+        {
+          "heldout": 3,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 885,
+          "stageA_far": 21.89058828379437,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 257,
+          "stageB_far": 6.356927897101867
+        },
+        {
+          "heldout": 4,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 357,
+          "stageA_far": 8.830440697530609,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 150,
+          "stageB_far": 3.710269200643113
+        },
+        {
+          "heldout": 5,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 107,
+          "stageA_far": 2.646658696458754,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 133,
+          "stageB_far": 3.289772024570227
+        },
+        {
+          "heldout": 6,
+          "stageA_det": true,
+          "stageA_latency": 4.0,
+          "stageA_false": 556,
+          "stageA_far": 13.752731170383806,
+          "stageB_det": true,
+          "stageB_latency": 4.0,
+          "stageB_false": 200,
+          "stageB_far": 4.947025600857485
+        }
+      ]
+    },
+    {
+      "patient": "chb03",
+      "folds": [
+        {
+          "heldout": 0,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 390,
+          "stageA_far": 10.292953285827394,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 259,
+          "stageB_far": 6.835576669305885
+        },
+        {
+          "heldout": 1,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 182,
+          "stageA_far": 4.8033782000527845,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 182,
+          "stageB_far": 4.8033782000527845
+        },
+        {
+          "heldout": 2,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 114,
+          "stageA_far": 3.008709422011085,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 150,
+          "stageB_far": 3.9588281868566906
+        },
+        {
+          "heldout": 3,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 3251,
+          "stageA_far": 85.80100290314067,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 271,
+          "stageB_far": 7.152282924254421
+        },
+        {
+          "heldout": 4,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 2288,
+          "stageA_far": 60.38532594352072,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 119,
+          "stageB_far": 3.1406703615729743
+        },
+        {
+          "heldout": 5,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 80,
+          "stageA_far": 2.1113750329902348,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 140,
+          "stageB_far": 3.694906307732911
+        },
+        {
+          "heldout": 6,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 123,
+          "stageA_far": 3.246239113222486,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 122,
+          "stageB_far": 3.219846925310108
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "folds": [
+        {
+          "heldout": 0,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 410,
+          "stageA_far": 8.216615823108953,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 74,
+          "stageB_far": 1.482998953439177
+        },
+        {
+          "heldout": 1,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 434,
+          "stageA_far": 8.697588456656794,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 240,
+          "stageB_far": 4.809726335478412
+        },
+        {
+          "heldout": 2,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 39,
+          "stageA_far": 0.7815805295152419,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 72,
+          "stageB_far": 1.4429179006435235
+        },
+        {
+          "heldout": 3,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 30,
+          "stageA_far": 0.6012157919348015,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 109,
+          "stageB_far": 2.184417377363112
+        },
+        {
+          "heldout": 4,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 43,
+          "stageA_far": 0.8617426351065488,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 46,
+          "stageB_far": 0.921864214300029
+        },
+        {
+          "heldout": 5,
+          "stageA_det": true,
+          "stageA_latency": 2.0,
+          "stageA_false": 44,
+          "stageA_far": 0.8817831615043755,
+          "stageB_det": true,
+          "stageB_latency": 2.0,
+          "stageB_false": 79,
+          "stageB_far": 1.5832015854283106
+        },
+        {
+          "heldout": 6,
+          "stageA_det": true,
+          "stageA_latency": 3.0,
+          "stageA_false": 6,
+          "stageA_far": 0.12024315838696029,
+          "stageB_det": true,
+          "stageB_latency": 3.0,
+          "stageB_false": 51,
+          "stageB_far": 1.0220668462891624
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet",
+    "repnet_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/pdnet_context_zero",
+    "patients": "chb01,chb03,chb10",
+    "max_folds": 0,
+    "pretrain_epochs": 20,
+    "finetune_epochs": 10,
+    "batch_size": 256,
+    "workers": 2,
+    "lr": 0.001,
+    "finetune_lr": 0.0001,
+    "gpu": 0,
+    "noise_std": 0.05,
+    "window_norm": false,
+    "context_mode": "zero",
+    "max_batches": 0,
+    "seed": 42
+  }
+}

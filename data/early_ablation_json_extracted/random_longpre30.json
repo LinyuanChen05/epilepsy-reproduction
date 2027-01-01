@@ -1,0 +1,1266 @@
+{
+  "method": {
+    "name": "matched Poisson random predictor",
+    "formula": "p = 1 - exp(-lambda * T / 3600)",
+    "test": "exact one-sided Poisson-binomial upper tail",
+    "rate_matching": "primary: reported mean FPR/FAR for prediction (RepNet fpr_mean, PDNet mean per-fold FAR); pooled event FAR for detection; pooled-rate and row-rate variants are also reported.",
+    "note": "Folds are not independent; p-values are an event-level baseline comparison, not a replacement for patient-level validation."
+  },
+  "alpha": 0.05,
+  "methods": {
+    "repnet_prediction": {
+      "name": "RepNet-MMCD (repnet_final_threshold01.json) prediction",
+      "n_folds": 93,
+      "observed_success": 83,
+      "observed_sensitivity": 0.8924731182795699,
+      "observed_false_alarms": 4,
+      "observed_hours": 308.5791666666666,
+      "observed_pooled_rate_per_hour": 0.012962637896812004,
+      "observed_reported_rate_per_hour": 0.03525148631714892,
+      "primary_rate_basis": "mean_patient_fpr",
+      "random_expected_success": 1.6248326077236595,
+      "random_sensitivity": 0.017471318362619993,
+      "random_minus_observed": -0.8750017999169499,
+      "p_value_upper": 8.806107049824973e-134,
+      "z_score": 64.40431469475477,
+      "verdict": "significantly better than random",
+      "pooled_rate_sensitivity": {
+        "rate_per_hour": 0.012962637896812004,
+        "random_expected_success": 0.6008135269323301,
+        "random_sensitivity": 0.006460360504648711,
+        "p_value_upper": 1.3516960575616544e-169
+      },
+      "row_rate_sensitivity": {
+        "random_expected_success": 4.116317771419102,
+        "random_sensitivity": 0.04426148141310863,
+        "p_value_upper": 0.0
+      },
+      "rows_detail": [
+        {
+          "patient": "chb01",
+          "heldout": "all",
+          "n_folds": 7,
+          "n_success": 7,
+          "false_alarms": 0,
+          "hours": 14.329166666666667,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb02",
+          "heldout": "all",
+          "n_folds": 3,
+          "n_success": 3,
+          "false_alarms": 0,
+          "hours": 23.883333333333333,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb03",
+          "heldout": "all",
+          "n_folds": 7,
+          "n_success": 6,
+          "false_alarms": 0,
+          "hours": 21.933333333333334,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb05",
+          "heldout": "all",
+          "n_folds": 5,
+          "n_success": 5,
+          "false_alarms": 0,
+          "hours": 14.425,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb08",
+          "heldout": "all",
+          "n_folds": 5,
+          "n_success": 4,
+          "false_alarms": 1,
+          "hours": 0.35,
+          "far": 0.5714285714285714,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb09",
+          "heldout": "all",
+          "n_folds": 4,
+          "n_success": 2,
+          "false_alarms": 0,
+          "hours": 48.5625,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb10",
+          "heldout": "all",
+          "n_folds": 7,
+          "n_success": 5,
+          "false_alarms": 0,
+          "hours": 21.9,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb11",
+          "heldout": "all",
+          "n_folds": 3,
+          "n_success": 2,
+          "false_alarms": 0,
+          "hours": 28.075,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb13",
+          "heldout": "all",
+          "n_folds": 9,
+          "n_success": 9,
+          "false_alarms": 0,
+          "hours": 12.575,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb14",
+          "heldout": "all",
+          "n_folds": 7,
+          "n_success": 6,
+          "false_alarms": 0,
+          "hours": 2.2083333333333335,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb16",
+          "heldout": "all",
+          "n_folds": 6,
+          "n_success": 5,
+          "false_alarms": 0,
+          "hours": 5.633333333333334,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb17",
+          "heldout": "all",
+          "n_folds": 3,
+          "n_success": 3,
+          "false_alarms": 0,
+          "hours": 7.108333333333333,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb18",
+          "heldout": "all",
+          "n_folds": 6,
+          "n_success": 6,
+          "false_alarms": 0,
+          "hours": 24.9625,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb19",
+          "heldout": "all",
+          "n_folds": 3,
+          "n_success": 3,
+          "false_alarms": 0,
+          "hours": 23.079166666666666,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb20",
+          "heldout": "all",
+          "n_folds": 6,
+          "n_success": 6,
+          "false_alarms": 0,
+          "hours": 10.775,
+          "far": 0.0,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb21",
+          "heldout": "all",
+          "n_folds": 4,
+          "n_success": 4,
+          "false_alarms": 1,
+          "hours": 21.641666666666666,
+          "far": 0.011551790527531768,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb22",
+          "heldout": "all",
+          "n_folds": 3,
+          "n_success": 2,
+          "false_alarms": 2,
+          "hours": 12.933333333333334,
+          "far": 0.051546391752577324,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb23",
+          "heldout": "all",
+          "n_folds": 5,
+          "n_success": 5,
+          "false_alarms": 0,
+          "hours": 14.204166666666667,
+          "far": 0.0,
+          "target_sec": 1800.0
+        }
+      ]
+    },
+    "pdnet_prediction": {
+      "name": "PDNet prediction",
+      "n_folds": 101,
+      "observed_success": 73,
+      "observed_sensitivity": 0.7227722772277227,
+      "observed_false_alarms": 379178,
+      "observed_hours": 2940.001666666666,
+      "observed_pooled_rate_per_hour": 128.9720357301385,
+      "observed_reported_rate_per_hour": 211.93578101480455,
+      "primary_rate_basis": "mean_fold_far",
+      "random_expected_success": 101.0,
+      "random_sensitivity": 1.0,
+      "random_minus_observed": 0.27722772277227725,
+      "p_value_upper": 1.0,
+      "z_score": NaN,
+      "verdict": "not better than random (observed below random expectation)",
+      "pooled_rate_sensitivity": {
+        "rate_per_hour": 128.9720357301385,
+        "random_expected_success": 101.0,
+        "random_sensitivity": 1.0,
+        "p_value_upper": 1.0
+      },
+      "row_rate_sensitivity": {
+        "random_expected_success": 86.48905961040111,
+        "random_sensitivity": 0.8563273228752586,
+        "p_value_upper": 0.9999999999999911
+      },
+      "rows_detail": [
+        {
+          "patient": "chb01",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 95,
+          "hours": 22.566111111111113,
+          "far": 4.209852532066274,
+          "target_sec": 3573.3333333333335
+        },
+        {
+          "patient": "chb01",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 105,
+          "hours": 22.566111111111113,
+          "far": 4.652994903862724,
+          "target_sec": 3573.8333333333335
+        },
+        {
+          "patient": "chb01",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 61,
+          "hours": 22.566111111111113,
+          "far": 2.7031684679583443,
+          "target_sec": 3574.3333333333335
+        },
+        {
+          "patient": "chb01",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 452,
+          "hours": 22.566111111111113,
+          "far": 20.030035205199535,
+          "target_sec": 3574.5
+        },
+        {
+          "patient": "chb01",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 195,
+          "hours": 22.566111111111113,
+          "far": 8.641276250030772,
+          "target_sec": 3479.6666666666665
+        },
+        {
+          "patient": "chb01",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 76,
+          "hours": 22.566111111111113,
+          "far": 3.367882025653019,
+          "target_sec": 3487.3333333333335
+        },
+        {
+          "patient": "chb01",
+          "heldout": 6,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 87,
+          "hours": 22.566111111111113,
+          "far": 3.8553386346291143,
+          "target_sec": 3599.6666666666665
+        },
+        {
+          "patient": "chb02",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 82,
+          "hours": 27.88722222222222,
+          "far": 2.9404147658226587,
+          "target_sec": 2641.5
+        },
+        {
+          "patient": "chb02",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 50,
+          "hours": 27.88722222222222,
+          "far": 1.7929358328186944,
+          "target_sec": 1952.5
+        },
+        {
+          "patient": "chb02",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 27.88722222222222,
+          "far": 0.0,
+          "target_sec": 3385.0
+        },
+        {
+          "patient": "chb03",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 431,
+          "hours": 26.44333333333333,
+          "far": 16.29900415983865,
+          "target_sec": 3489.3333333333335
+        },
+        {
+          "patient": "chb03",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 227,
+          "hours": 26.44333333333333,
+          "far": 8.58439430228161,
+          "target_sec": 3137.0
+        },
+        {
+          "patient": "chb03",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 124,
+          "hours": 26.44333333333333,
+          "far": 4.689272658515064,
+          "target_sec": 3585.0
+        },
+        {
+          "patient": "chb03",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 26.44333333333333,
+          "far": 0.0,
+          "target_sec": 2588.3333333333335
+        },
+        {
+          "patient": "chb03",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 286,
+          "hours": 26.44333333333333,
+          "far": 10.815580486575067,
+          "target_sec": 2869.0
+        },
+        {
+          "patient": "chb03",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 199,
+          "hours": 26.44333333333333,
+          "far": 7.525526282616918,
+          "target_sec": 3327.5
+        },
+        {
+          "patient": "chb03",
+          "heldout": 6,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 143,
+          "hours": 26.44333333333333,
+          "far": 5.4077902432875335,
+          "target_sec": 2760.5
+        },
+        {
+          "patient": "chb04",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 143.40222222222224,
+          "far": 0.0,
+          "target_sec": 1416.5
+        },
+        {
+          "patient": "chb04",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 208,
+          "hours": 143.40222222222224,
+          "far": 1.4504656676636034,
+          "target_sec": 2407.0
+        },
+        {
+          "patient": "chb04",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 199,
+          "hours": 143.40222222222224,
+          "far": 1.3877051339666207,
+          "target_sec": 3600.0
+        },
+        {
+          "patient": "chb04",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 231,
+          "hours": 143.40222222222224,
+          "far": 1.6108536982225596,
+          "target_sec": 3600.0
+        },
+        {
+          "patient": "chb05",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 3716,
+          "hours": 22.525,
+          "far": 164.97225305216426,
+          "target_sec": 3526.5
+        },
+        {
+          "patient": "chb05",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 5014,
+          "hours": 22.525,
+          "far": 222.5971143174251,
+          "target_sec": 3543.25
+        },
+        {
+          "patient": "chb05",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 2330,
+          "hours": 22.525,
+          "far": 103.44062153163152,
+          "target_sec": 2420.5
+        },
+        {
+          "patient": "chb05",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 2451,
+          "hours": 22.525,
+          "far": 108.81243063263042,
+          "target_sec": 2342.0
+        },
+        {
+          "patient": "chb05",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 4287,
+          "hours": 22.525,
+          "far": 190.32186459489458,
+          "target_sec": 3581.75
+        },
+        {
+          "patient": "chb06",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 22251,
+          "hours": 37.75277777777778,
+          "far": 589.3870944007064,
+          "target_sec": 3419.0
+        },
+        {
+          "patient": "chb06",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 8985,
+          "hours": 37.75277777777778,
+          "far": 237.99573247001692,
+          "target_sec": 3093.3333333333335
+        },
+        {
+          "patient": "chb06",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 15566,
+          "hours": 37.75277777777778,
+          "far": 412.31403134427194,
+          "target_sec": 3104.4444444444443
+        },
+        {
+          "patient": "chb06",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 23610,
+          "hours": 37.75277777777778,
+          "far": 625.3844455889927,
+          "target_sec": 3258.6666666666665
+        },
+        {
+          "patient": "chb06",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 27767,
+          "hours": 37.75277777777778,
+          "far": 735.495548524759,
+          "target_sec": 3170.8888888888887
+        },
+        {
+          "patient": "chb06",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 23911,
+          "hours": 37.75277777777778,
+          "far": 633.3573688470311,
+          "target_sec": 3168.3333333333335
+        },
+        {
+          "patient": "chb06",
+          "heldout": 6,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 23916,
+          "hours": 37.75277777777778,
+          "far": 633.4898094327128,
+          "target_sec": 3103.3333333333335
+        },
+        {
+          "patient": "chb06",
+          "heldout": 7,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 17046,
+          "hours": 37.75277777777778,
+          "far": 451.51644470605544,
+          "target_sec": 3167.8888888888887
+        },
+        {
+          "patient": "chb06",
+          "heldout": 8,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 19050,
+          "hours": 37.75277777777778,
+          "far": 504.59863144728126,
+          "target_sec": 3157.777777777778
+        },
+        {
+          "patient": "chb06",
+          "heldout": 9,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 22022,
+          "hours": 37.75277777777778,
+          "far": 583.3213155764844,
+          "target_sec": 3185.1111111111113
+        },
+        {
+          "patient": "chb07",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 94,
+          "hours": 57.278333333333336,
+          "far": 1.6411092035964734,
+          "target_sec": 2712.5
+        },
+        {
+          "patient": "chb07",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 26,
+          "hours": 57.278333333333336,
+          "far": 0.45392382227136496,
+          "target_sec": 2164.0
+        },
+        {
+          "patient": "chb07",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 96,
+          "hours": 57.278333333333336,
+          "far": 1.6760264206942705,
+          "target_sec": 3302.5
+        },
+        {
+          "patient": "chb08",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 3379,
+          "hours": 6.216111111111111,
+          "far": 543.5874519617481,
+          "target_sec": 3172.0
+        },
+        {
+          "patient": "chb08",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 2268,
+          "hours": 6.216111111111111,
+          "far": 364.8583430154616,
+          "target_sec": 3359.5
+        },
+        {
+          "patient": "chb08",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 713,
+          "hours": 6.216111111111111,
+          "far": 114.70193940477255,
+          "target_sec": 2893.5
+        },
+        {
+          "patient": "chb08",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 2627,
+          "hours": 6.216111111111111,
+          "far": 422.61149343104836,
+          "target_sec": 2932.75
+        },
+        {
+          "patient": "chb08",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1428,
+          "hours": 6.216111111111111,
+          "far": 229.72562338010545,
+          "target_sec": 2933.25
+        },
+        {
+          "patient": "chb09",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 853,
+          "hours": 55.985,
+          "far": 15.236223988568367,
+          "target_sec": 3364.6666666666665
+        },
+        {
+          "patient": "chb09",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 70,
+          "hours": 55.985,
+          "far": 1.2503349111369118,
+          "target_sec": 3514.0
+        },
+        {
+          "patient": "chb09",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 112,
+          "hours": 55.985,
+          "far": 2.0005358578190586,
+          "target_sec": 3530.3333333333335
+        },
+        {
+          "patient": "chb09",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 713,
+          "hours": 55.985,
+          "far": 12.735554166294543,
+          "target_sec": 2721.3333333333335
+        },
+        {
+          "patient": "chb10",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 678,
+          "hours": 28.805,
+          "far": 23.53758028120118,
+          "target_sec": 3259.1666666666665
+        },
+        {
+          "patient": "chb10",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1218,
+          "hours": 28.805,
+          "far": 42.28432563791009,
+          "target_sec": 3034.6666666666665
+        },
+        {
+          "patient": "chb10",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 3052,
+          "hours": 28.805,
+          "far": 105.95382746051033,
+          "target_sec": 3352.3333333333335
+        },
+        {
+          "patient": "chb10",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1988,
+          "hours": 28.805,
+          "far": 69.01579586877278,
+          "target_sec": 2603.8333333333335
+        },
+        {
+          "patient": "chb10",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 2049,
+          "hours": 28.805,
+          "far": 71.13348377017878,
+          "target_sec": 3178.1666666666665
+        },
+        {
+          "patient": "chb10",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 2447,
+          "hours": 28.805,
+          "far": 84.95052942197535,
+          "target_sec": 3304.6666666666665
+        },
+        {
+          "patient": "chb10",
+          "heldout": 6,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 4597,
+          "hours": 28.805,
+          "far": 159.5903488977608,
+          "target_sec": 3464.5
+        },
+        {
+          "patient": "chb11",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 5,
+          "hours": 30.08222222222222,
+          "far": 0.16621112506463767,
+          "target_sec": 2711.5
+        },
+        {
+          "patient": "chb11",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 30.08222222222222,
+          "far": 0.0,
+          "target_sec": 1686.0
+        },
+        {
+          "patient": "chb11",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 126,
+          "hours": 30.08222222222222,
+          "far": 4.18852035162887,
+          "target_sec": 2159.5
+        },
+        {
+          "patient": "chb14",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 16655,
+          "hours": 9.62888888888889,
+          "far": 1729.690745441957,
+          "target_sec": 3599.3333333333335
+        },
+        {
+          "patient": "chb14",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 11338,
+          "hours": 9.62888888888889,
+          "far": 1177.4982690976228,
+          "target_sec": 3599.3333333333335
+        },
+        {
+          "patient": "chb14",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 8924,
+          "hours": 9.62888888888889,
+          "far": 926.7943687975998,
+          "target_sec": 3595.8333333333335
+        },
+        {
+          "patient": "chb14",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 13211,
+          "hours": 9.62888888888889,
+          "far": 1372.0170782367873,
+          "target_sec": 3599.3333333333335
+        },
+        {
+          "patient": "chb14",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 16687,
+          "hours": 9.62888888888889,
+          "far": 1733.0140780060003,
+          "target_sec": 3599.5
+        },
+        {
+          "patient": "chb14",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 10806,
+          "hours": 9.62888888888889,
+          "far": 1122.2478652204015,
+          "target_sec": 3598.5
+        },
+        {
+          "patient": "chb14",
+          "heldout": 6,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 10371,
+          "hours": 9.62888888888889,
+          "far": 1077.0713131779366,
+          "target_sec": 3594.8333333333335
+        },
+        {
+          "patient": "chb16",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 5054,
+          "hours": 7.636111111111111,
+          "far": 661.8552200800291,
+          "target_sec": 3599.6
+        },
+        {
+          "patient": "chb16",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 3236,
+          "hours": 7.636111111111111,
+          "far": 423.77591851582395,
+          "target_sec": 3503.2
+        },
+        {
+          "patient": "chb16",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 5214,
+          "hours": 7.636111111111111,
+          "far": 682.8082939250637,
+          "target_sec": 3317.6
+        },
+        {
+          "patient": "chb16",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1845,
+          "hours": 7.636111111111111,
+          "far": 241.61513277555474,
+          "target_sec": 3502.4
+        },
+        {
+          "patient": "chb16",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1365,
+          "hours": 7.636111111111111,
+          "far": 178.75591124045107,
+          "target_sec": 3504.6
+        },
+        {
+          "patient": "chb16",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 4683,
+          "hours": 7.636111111111111,
+          "far": 613.2702801018552,
+          "target_sec": 3581.4
+        },
+        {
+          "patient": "chb17",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 215,
+          "hours": 13.11,
+          "far": 16.399694889397406,
+          "target_sec": 1728.0
+        },
+        {
+          "patient": "chb17",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 561,
+          "hours": 13.11,
+          "far": 42.79176201372998,
+          "target_sec": 2348.0
+        },
+        {
+          "patient": "chb17",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 90,
+          "hours": 13.11,
+          "far": 6.864988558352403,
+          "target_sec": 2925.5
+        },
+        {
+          "patient": "chb18",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 7,
+          "hours": 26.968333333333334,
+          "far": 0.2595636858043384,
+          "target_sec": 2506.5
+        },
+        {
+          "patient": "chb18",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 26.968333333333334,
+          "far": 0.0,
+          "target_sec": 2888.5
+        },
+        {
+          "patient": "chb18",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 26.968333333333334,
+          "far": 0.0,
+          "target_sec": 2295.75
+        },
+        {
+          "patient": "chb18",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 689,
+          "hours": 26.968333333333334,
+          "far": 25.548482788455594,
+          "target_sec": 3240.0
+        },
+        {
+          "patient": "chb18",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 706,
+          "hours": 26.968333333333334,
+          "far": 26.178851739694704,
+          "target_sec": 3513.2
+        },
+        {
+          "patient": "chb18",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1504,
+          "hours": 26.968333333333334,
+          "far": 55.76911192138928,
+          "target_sec": 3212.6
+        },
+        {
+          "patient": "chb19",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 0,
+          "hours": 25.08277777777778,
+          "far": 0.0,
+          "target_sec": 3273.5
+        },
+        {
+          "patient": "chb19",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 25.08277777777778,
+          "far": 0.0,
+          "target_sec": 3599.0
+        },
+        {
+          "patient": "chb19",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 46,
+          "hours": 25.08277777777778,
+          "far": 1.8339276617422313,
+          "target_sec": 3599.5
+        },
+        {
+          "patient": "chb20",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1012,
+          "hours": 16.784444444444443,
+          "far": 60.29392294452536,
+          "target_sec": 3594.4
+        },
+        {
+          "patient": "chb20",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 898,
+          "hours": 16.784444444444443,
+          "far": 53.501919766980016,
+          "target_sec": 3586.4
+        },
+        {
+          "patient": "chb20",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 690,
+          "hours": 16.784444444444443,
+          "far": 41.109492916721834,
+          "target_sec": 3551.0
+        },
+        {
+          "patient": "chb20",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 982,
+          "hours": 16.784444444444443,
+          "far": 58.506553687276586,
+          "target_sec": 3596.8
+        },
+        {
+          "patient": "chb20",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1003,
+          "hours": 16.784444444444443,
+          "far": 59.757712167350725,
+          "target_sec": 3599.6
+        },
+        {
+          "patient": "chb20",
+          "heldout": 5,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1090,
+          "hours": 16.784444444444443,
+          "far": 64.94108301337218,
+          "target_sec": 3599.8
+        },
+        {
+          "patient": "chb21",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 71,
+          "hours": 25.644444444444446,
+          "far": 2.768630849220104,
+          "target_sec": 1800.0
+        },
+        {
+          "patient": "chb21",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 0,
+          "false_alarms": 0,
+          "hours": 25.644444444444446,
+          "far": 0.0,
+          "target_sec": 3600.0
+        },
+        {
+          "patient": "chb21",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 185,
+          "hours": 25.644444444444446,
+          "far": 7.214038128249566,
+          "target_sec": 2964.6666666666665
+        },
+        {
+          "patient": "chb21",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 66,
+          "hours": 25.644444444444446,
+          "far": 2.5736568457538995,
+          "target_sec": 3350.6666666666665
+        },
+        {
+          "patient": "chb22",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 738,
+          "hours": 18.944444444444443,
+          "far": 38.95601173020528,
+          "target_sec": 2406.0
+        },
+        {
+          "patient": "chb22",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 921,
+          "hours": 18.944444444444443,
+          "far": 48.6158357771261,
+          "target_sec": 2437.0
+        },
+        {
+          "patient": "chb22",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1237,
+          "hours": 18.944444444444443,
+          "far": 65.29618768328446,
+          "target_sec": 3596.0
+        },
+        {
+          "patient": "chb23",
+          "heldout": 0,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 1434,
+          "hours": 16.21,
+          "far": 88.46391116594694,
+          "target_sec": 3599.25
+        },
+        {
+          "patient": "chb23",
+          "heldout": 1,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 413,
+          "hours": 16.21,
+          "far": 25.478099938309683,
+          "target_sec": 3581.0
+        },
+        {
+          "patient": "chb23",
+          "heldout": 2,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 320,
+          "hours": 16.21,
+          "far": 19.74090067859346,
+          "target_sec": 3578.25
+        },
+        {
+          "patient": "chb23",
+          "heldout": 3,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 661,
+          "hours": 16.21,
+          "far": 40.77729796421961,
+          "target_sec": 3583.0
+        },
+        {
+          "patient": "chb23",
+          "heldout": 4,
+          "n_folds": 1,
+          "n_success": 1,
+          "false_alarms": 538,
+          "hours": 16.21,
+          "far": 33.189389265885254,
+          "target_sec": 3583.5
+        }
+      ]
+    },
+    "pdnet_detection": {
+      "name": "PDNet detection",
+      "n_folds": 0
+    }
+  }
+}

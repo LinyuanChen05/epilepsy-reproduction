@@ -1,0 +1,137 @@
+[xchen@prime-kepler ~]$ echo "=== now: $(date '+%F %T') ==="
+if grep -q "WIDTH_ABLATION_ALL_DONE" ~/width_ablation_master_20261230.log 2>/dev/null; then
+  echo "MASTER_STATUS=DONE"
+elif pgrep -f "run_repnet_width_ablation_20261230.sh" >/dev/null; then
+  echo "MASTER_STATUS=RUNNING"
+else
+  echo "MASTER_STATUS=NOT_RUNNING_NO_DONE_MARKER"
+fi
+echo "--- master log tail 30 ---"
+tail -n 30 ~/width_ablation_master_20261230.log 2>/dev/null || echo "no master log"
+echo "--- running training / eval python processes ---"
+ps -eo pid,ppid,etime,stat,args | grep -E '[f]ix_repnet_loso_v4|[f]ix_width_ablation' || echo "(none running)"
+echo "--- fold counts (target 100 each) ---"
+R="$HOME/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230"
+echo "w8 folds:  $(ls $R/w8_16_32/folds/*.json 2>/dev/null | wc -l)"
+echo "w32 folds: $(ls $R/w32_64_128/folds/*.json 2>/dev/null | wc -l)"
+echo "--- shard logs tail ---"
+tail -n 6 "$R/w8_16_32/train_shard0_gpu2.log" 2>/dev/null
+tail -n 6 "$R/w8_16_32/train_shard1_gpu3.log" 2>/dev/null
+tail -n 6 "$R/w32_64_128/train_shard0_gpu2.log" 2>/dev/null
+tail -n 6 "$R/w32_64_128/train_shard1_gpu3.log" 2>/dev/null
+echo "--- postprocess & eval logs if present ---"
+tail -n 15 "$R/w8_16_32/postprocess.log" 2>/dev/null
+tail -n 15 "$R/w32_64_128/postprocess.log" 2>/dev/null
+tail -n 25 "$R/width_4emit_eval.log" 2>/dev/null
+echo "--- zip on server? ---"
+ls -la ~/simulation/epilepsy_fix_20261229/review_zips/width_ablation_4emit_review.zip 2>&1
+nvidia-smi --query-gpu=index,utilization.gpu,memory.used --format=csv,noheader -i 2,3
+=== now: 2026-12-30 09:26:26 ===
+MASTER_STATUS=NOT_RUNNING_NO_DONE_MARKER
+--- master log tail 30 ---
+[gpus allowed] physical GPU 2 and GPU 3 only:
+2, NVIDIA GeForce RTX 3090, 0 %, 18 MiB
+3, NVIDIA GeForce RTX 3090, 0 %, 18 MiB
+[disk free] /dev/sdb1       1.8T  1.7T  108G  94% /disks/cache0
+[baseline ref] main_v4 fold JSONs=100, mean train+eval=70.9s/fold -> 50-fold shard baseline estimate ~59.1 min (narrow faster, wide slower).
+[pre-flight OK] parser defaults match formal main_v4 train_config on EVERY key except widths (no non-default hidden flags in formal baseline).
+=== TRAIN START 8,16,32 -> /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/w8_16_32 : 2026-12-30 06:32:06 ===
+  shard0 PID=565186 on physical GPU 2 ; shard1 PID=565187 on physical GPU 3 (each 9 patients / 50 folds)
+  shard exit codes for 8,16,32: shard0=0 shard1=0 at 2026-12-30 07:35:49
+=== POSTPROCESS AGGREGATION for 8,16,32 : 2026-12-30 07:35:49 ===
+  [isolated review] /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/w8_16_32/review_zips_isolated
+[validated] w8_16_32: 100 folds complete, widths=[8, 16, 32], C0@0.5 hits=41/100, AUC causal MMCD=0.9176
+=== TRAIN START 32,64,128 -> /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/w32_64_128 : 2026-12-30 07:35:56 ===
+  shard0 PID=569624 on physical GPU 2 ; shard1 PID=569625 on physical GPU 3 (each 9 patients / 50 folds)
+  shard exit codes for 32,64,128: shard0=0 shard1=0 at 2026-12-30 09:22:16
+=== POSTPROCESS AGGREGATION for 32,64,128 : 2026-12-30 09:22:16 ===
+  [isolated review] /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/w32_64_128/review_zips_isolated
+[validated] w32_64_128: 100 folds complete, widths=[32, 64, 128], C0@0.5 hits=39/100, AUC causal MMCD=0.9036
+=== WIDTH 4-EMITTER OFFLINE EVAL START 2026-12-30 09:22:23 ===
+ERROR: width 4-emitter eval failed; see /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/width_4emit_eval.log
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 377, in <module>
+    main()
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 373, in main
+    main_eval(args)
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 157, in main_eval
+    assert_single_variable_tc(base_tc, tc_w, exp_w)
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 70, in assert_single_variable_tc
+    assert diff_keys == ["widths"], ("width ablation must differ ONLY in 'widths' train_config key", diff_keys)
+AssertionError: ("width ablation must differ ONLY in 'widths' train_config key", [])
+--- running training / eval python processes ---
+(none running)
+--- fold counts (target 100 each) ---
+w8 folds:  100
+w32 folds: 100
+--- shard logs tail ---
+[chb22 k=2] epoch 12/40 L=0.0050 acc=1.000 valL=1.1944 ep_n=5028 1.9s
+[chb22 k=2] epoch 13/40 L=0.0038 acc=1.000 valL=0.7286 ep_n=5028 1.9s
+[chb22 k=2] epoch 14/40 L=0.0027 acc=1.000 valL=0.6295 ep_n=5028 1.9s
+[chb22 k=2] early stop at epoch 14 (patience=10, best_epoch=4)
+[fold done] chb22 k=2/3 pos/neg=64/840 train_pos/neg=3572/3222 es=True epochs=14 AUC_eval=0.9768 sec=29.5
+[train done] 本 shard 完成；所有 shard 完成后单独运行 --mode postprocess（不要合并部分 fold 当全量）。
+[chb23 k=6] epoch 35/40 L=0.0001 acc=1.000 valL=0.0028 ep_n=4290 2.3s
+[chb23 k=6] epoch 36/40 L=0.0001 acc=1.000 valL=0.0042 ep_n=4290 2.3s
+[chb23 k=6] epoch 37/40 L=0.0001 acc=1.000 valL=0.0027 ep_n=4290 2.3s
+[chb23 k=6] early stop at epoch 37 (patience=10, best_epoch=27)
+[fold done] chb23 k=6/7 pos/neg=119/652 train_pos/neg=9472/2729 es=True epochs=37 AUC_eval=1.0000 sec=87.1
+[train done] 本 shard 完成；所有 shard 完成后单独运行 --mode postprocess（不要合并部分 fold 当全量）。
+[chb22 k=2] epoch 13/40 L=0.0007 acc=1.000 valL=0.9060 ep_n=5028 3.5s
+[chb22 k=2] epoch 14/40 L=0.0006 acc=1.000 valL=0.9834 ep_n=5028 3.5s
+[chb22 k=2] epoch 15/40 L=0.0006 acc=1.000 valL=1.1023 ep_n=5028 3.5s
+[chb22 k=2] early stop at epoch 15 (patience=10, best_epoch=5)
+[fold done] chb22 k=2/3 pos/neg=64/840 train_pos/neg=3572/3222 es=True epochs=15 AUC_eval=0.9669 sec=55.4
+[train done] 本 shard 完成；所有 shard 完成后单独运行 --mode postprocess（不要合并部分 fold 当全量）。
+[chb23 k=6] epoch 27/40 L=0.0001 acc=1.000 valL=0.0158 ep_n=4290 3.7s
+[chb23 k=6] epoch 28/40 L=0.0001 acc=1.000 valL=0.0178 ep_n=4290 3.7s
+[chb23 k=6] epoch 29/40 L=0.0001 acc=1.000 valL=0.0127 ep_n=4290 3.7s
+[chb23 k=6] early stop at epoch 29 (patience=10, best_epoch=19)
+[fold done] chb23 k=6/7 pos/neg=119/652 train_pos/neg=9472/2729 es=True epochs=29 AUC_eval=1.0000 sec=111.7
+[train done] 本 shard 完成；所有 shard 完成后单独运行 --mode postprocess（不要合并部分 fold 当全量）。
+--- postprocess & eval logs if present ---
+[fixed]
+  base_eval: {'sn_fold_micro': 0.4, 'sn_patient_macro': 0.3847883597883598, 'fpr_pooled_per_h': 0.1732519774867103, 'fpr_patient_macro_per_h': 0.3543475734384358, 'auc_window_oof_fold_macro': 0.9073150169793031, 'folds': 100}
+  mcd_t5: {'sn_fold_micro': 0.4, 'sn_patient_macro': 0.3847883597883598, 'fpr_pooled_per_h': 0.17609217383895145, 'fpr_patient_macro_per_h': 0.35732349820705767, 'auc_window_oof_fold_macro': 0.9071527234841633, 'folds': 100}
+  mmcd_causal_mc: {'sn_fold_micro': 0.41, 'sn_patient_macro': 0.4033068783068783, 'fpr_pooled_per_h': 0.18745295924791608, 'fpr_patient_macro_per_h': 0.37180658006325795, 'auc_window_oof_fold_macro': 0.9175982634620834, 'folds': 100}
+  mmcd_paper_mc: {'sn_fold_micro': 0.41, 'sn_patient_macro': 0.4005291005291005, 'fpr_pooled_per_h': 0.20165394100912185, 'fpr_patient_macro_per_h': 0.39401390545821274, 'auc_window_oof_fold_macro': 0.9175632401284247, 'folds': 100}
+  mmcd_causal_eval: {'sn_fold_micro': 0.42, 'sn_patient_macro': 0.4171957671957672, 'fpr_pooled_per_h': 0.18461276289567494, 'fpr_patient_macro_per_h': 0.36651557477225266, 'auc_window_oof_fold_macro': 0.917999397190982, 'folds': 100}
+  mmcd_paper_eval: {'sn_fold_micro': 0.41, 'sn_patient_macro': 0.4005291005291005, 'fpr_pooled_per_h': 0.20165394100912185, 'fpr_patient_macro_per_h': 0.39401390545821274, 'auc_window_oof_fold_macro': 0.9179864555635481, 'folds': 100}
+[calibrate_oof]
+  base_eval: {'sn_fold_micro': 0.41, 'sn_patient_macro': 0.39126984126984127, 'fpr_pooled_per_h': 0.13632942490757533, 'fpr_patient_macro_per_h': 0.2771138133668716, 'auc_window_oof_fold_macro': 0.9073150169793031, 'folds': 100}
+  mcd_t5: {'sn_fold_micro': 0.41, 'sn_patient_macro': 0.39126984126984127, 'fpr_pooled_per_h': 0.1391696212598165, 'fpr_patient_macro_per_h': 0.2800897381354934, 'auc_window_oof_fold_macro': 0.9071527234841633, 'folds': 100}
+  mmcd_causal_mc: {'sn_fold_micro': 0.42, 'sn_patient_macro': 0.4213624338624339, 'fpr_pooled_per_h': 0.13632942490757533, 'fpr_patient_macro_per_h': 0.2739023139743163, 'auc_window_oof_fold_macro': 0.9175982634620834, 'folds': 100}
+  mmcd_paper_mc: {'sn_fold_micro': 0.42, 'sn_patient_macro': 0.4144179894179894, 'fpr_pooled_per_h': 0.19029315560015722, 'fpr_patient_macro_per_h': 0.3665070672464743, 'auc_window_oof_fold_macro': 0.9175632401284247, 'folds': 100}
+  mmcd_causal_eval: {'sn_fold_micro': 0.42, 'sn_patient_macro': 0.4213624338624339, 'fpr_pooled_per_h': 0.13632942490757533, 'fpr_patient_macro_per_h': 0.2740723577003795, 'auc_window_oof_fold_macro': 0.917999397190982, 'folds': 100}
+  mmcd_paper_eval: {'sn_fold_micro': 0.43, 'sn_patient_macro': 0.4283068783068783, 'fpr_pooled_per_h': 0.1988137446568807, 'fpr_patient_macro_per_h': 0.3889300833620276, 'auc_window_oof_fold_macro': 0.9179864555635481, 'folds': 100}
+Saved RepNet LOSO review zip: /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/w8_16_32/repnet_loso_summary_review.zip
+[fixed]
+  base_eval: {'sn_fold_micro': 0.4, 'sn_patient_macro': 0.3844797178130511, 'fpr_pooled_per_h': 0.1562107993732634, 'fpr_patient_macro_per_h': 0.3101114320057413, 'auc_window_oof_fold_macro': 0.8942624856054738, 'folds': 100}
+  mcd_t5: {'sn_fold_micro': 0.39, 'sn_patient_macro': 0.3659611992945326, 'fpr_pooled_per_h': 0.15905099572550455, 'fpr_patient_macro_per_h': 0.3154018774612487, 'auc_window_oof_fold_macro': 0.8941946533085694, 'folds': 100}
+  mmcd_causal_mc: {'sn_fold_micro': 0.39, 'sn_patient_macro': 0.3659611992945326, 'fpr_pooled_per_h': 0.1732519774867103, 'fpr_patient_macro_per_h': 0.3452965235497729, 'auc_window_oof_fold_macro': 0.9035599633375011, 'folds': 100}
+  mmcd_paper_mc: {'sn_fold_micro': 0.38, 'sn_patient_macro': 0.3590167548500881, 'fpr_pooled_per_h': 0.18177256654343377, 'fpr_patient_macro_per_h': 0.3510377560638723, 'auc_window_oof_fold_macro': 0.9035507056566656, 'folds': 100}
+  mmcd_causal_eval: {'sn_fold_micro': 0.39, 'sn_patient_macro': 0.3659611992945326, 'fpr_pooled_per_h': 0.17041178113446917, 'fpr_patient_macro_per_h': 0.3383235091156331, 'auc_window_oof_fold_macro': 0.9036402898510421, 'folds': 100}
+  mmcd_paper_eval: {'sn_fold_micro': 0.38, 'sn_patient_macro': 0.3590167548500881, 'fpr_pooled_per_h': 0.17893237019119262, 'fpr_patient_macro_per_h': 0.34406474162973244, 'auc_window_oof_fold_macro': 0.9036194585789402, 'folds': 100}
+[calibrate_oof]
+  base_eval: {'sn_fold_micro': 0.41, 'sn_patient_macro': 0.40114638447971784, 'fpr_pooled_per_h': 0.11928824679412842, 'fpr_patient_macro_per_h': 0.231453513358477, 'auc_window_oof_fold_macro': 0.8942624856054738, 'folds': 100}
+  mcd_t5: {'sn_fold_micro': 0.4, 'sn_patient_macro': 0.38262786596119924, 'fpr_pooled_per_h': 0.130649032203093, 'fpr_patient_macro_per_h': 0.2526152951805064, 'auc_window_oof_fold_macro': 0.8941946533085694, 'folds': 100}
+  mmcd_causal_mc: {'sn_fold_micro': 0.4, 'sn_patient_macro': 0.38262786596119924, 'fpr_pooled_per_h': 0.1079274613851638, 'fpr_patient_macro_per_h': 0.19757493834030038, 'auc_window_oof_fold_macro': 0.9035599633375011, 'folds': 100}
+  mmcd_paper_mc: {'sn_fold_micro': 0.42, 'sn_patient_macro': 0.4006834215167548, 'fpr_pooled_per_h': 0.1136078540896461, 'fpr_patient_macro_per_h': 0.21931894262512464, 'auc_window_oof_fold_macro': 0.9035507056566656, 'folds': 100}
+  mmcd_causal_eval: {'sn_fold_micro': 0.39, 'sn_patient_macro': 0.37151675485008817, 'fpr_pooled_per_h': 0.11076765773740496, 'fpr_patient_macro_per_h': 0.20454795277444027, 'auc_window_oof_fold_macro': 0.9036402898510421, 'folds': 100}
+  mmcd_paper_eval: {'sn_fold_micro': 0.42, 'sn_patient_macro': 0.4006834215167548, 'fpr_pooled_per_h': 0.1136078540896461, 'fpr_patient_macro_per_h': 0.21931894262512464, 'auc_window_oof_fold_macro': 0.9036194585789402, 'folds': 100}
+Saved RepNet LOSO review zip: /home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/width_ablation_20261230/w32_64_128/repnet_loso_summary_review.zip
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 377, in <module>
+    main()
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 373, in main
+    main_eval(args)
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 157, in main_eval
+    assert_single_variable_tc(base_tc, tc_w, exp_w)
+  File "/home/xchen/code/epilepsy/fix_width_ablation_4emit_eval_20261230.py", line 70, in assert_single_variable_tc
+    assert diff_keys == ["widths"], ("width ablation must differ ONLY in 'widths' train_config key", diff_keys)
+AssertionError: ("width ablation must differ ONLY in 'widths' train_config key", [])
+--- zip on server? ---
+ls: cannot access '/home/xchen/simulation/epilepsy_fix_20261229/review_zips/width_ablation_4emit_review.zip': No such file or directory
+2, 0 %, 18 MiB
+3, 0 %, 18 MiB
+[xchen@prime-kepler ~]$

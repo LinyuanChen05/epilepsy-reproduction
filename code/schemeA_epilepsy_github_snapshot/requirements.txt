@@ -1,0 +1,4 @@
+numpy
+torch
+mne
+scikit-learn

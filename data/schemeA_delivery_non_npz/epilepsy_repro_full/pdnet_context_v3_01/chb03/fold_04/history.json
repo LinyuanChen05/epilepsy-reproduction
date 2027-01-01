@@ -1,0 +1,104 @@
+{
+  "threshold": 1.0,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.5505555555555555,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb03_35.npy",
+        "onset_sec": 2592.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_35.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_11.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_17.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_25.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_32.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb03_34.npy",
+        "onset_sec": 1982.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_34.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_10.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_16.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_31.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.6970143549589858
+  },
+  "curve": {
+    "best_epoch": 8,
+    "val_auc": [
+      0.9065107286988099,
+      0.9164702040096234,
+      0.9166665791554609,
+      0.9165479139603826,
+      0.9174100743600218,
+      0.9183845991479209,
+      0.9201299226365937,
+      0.92034887567353,
+      0.9200490622824252,
+      0.9199724024661358,
+      0.9200427614756069,
+      0.9200123075759851,
+      0.9195765017710518
+    ]
+  }
+}

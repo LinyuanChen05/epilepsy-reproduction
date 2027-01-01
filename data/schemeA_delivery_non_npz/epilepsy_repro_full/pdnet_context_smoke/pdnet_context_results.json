@@ -1,0 +1,38 @@
+{
+  "patients": [
+    {
+      "patient": "chb01",
+      "folds": [
+        {
+          "heldout": 0,
+          "stageA_det": true,
+          "stageA_latency": 6.0,
+          "stageA_false": 133,
+          "stageA_far": 3.289772024570227,
+          "stageB_det": true,
+          "stageB_latency": 6.0,
+          "stageB_false": 153,
+          "stageB_far": 3.7844745846559755
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet",
+    "repnet_root": "/home/xchen/simulation/epilepsy_repro_full/repnet_patient_runs",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/pdnet_context_smoke",
+    "patients": "chb01",
+    "max_folds": 1,
+    "pretrain_epochs": 2,
+    "finetune_epochs": 2,
+    "batch_size": 64,
+    "workers": 2,
+    "lr": 0.001,
+    "finetune_lr": 0.0001,
+    "gpu": 0,
+    "noise_std": 0.05,
+    "window_norm": false,
+    "max_batches": 0,
+    "seed": 42
+  }
+}

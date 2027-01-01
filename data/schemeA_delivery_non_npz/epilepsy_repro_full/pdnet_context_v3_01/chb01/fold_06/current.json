@@ -1,0 +1,132 @@
+{
+  "threshold": 0.5,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.4811111111111113,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.30314814814814817,
+    "details": [
+      {
+        "file": "chb01_03.npy",
+        "onset_sec": 2996.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_03.npy",
+        "seconds": [
+          30
+        ]
+      },
+      {
+        "file": "chb01_07.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_32.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_40.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_13.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_17.npy",
+        "seconds": [
+          30,
+          3394
+        ]
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.417222222222222,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.14077913392409297,
+    "details": [
+      {
+        "file": "chb01_26.npy",
+        "onset_sec": 1862.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_26.npy",
+        "seconds": [
+          30,
+          112,
+          118,
+          446,
+          452,
+          560,
+          630,
+          704,
+          1922
+        ]
+      },
+      {
+        "file": "chb01_31.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_39.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_06.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_14.npy",
+        "seconds": [
+          1896,
+          1908,
+          1936,
+          1992,
+          2228
+        ]
+      },
+      {
+        "file": "chb01_29.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.9991882151535354
+  },
+  "curve": {
+    "best_epoch": 3,
+    "val_auc": [
+      0.9995640690034853,
+      0.9994558895670038,
+      0.9996090545117251,
+      0.9995533581681901,
+      0.9967492614879064,
+      0.9992438150281587,
+      0.9991324223410887,
+      0.9967824650773215
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "threshold": 0.99,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb01_16.npy",
+        "onset_sec": 1015.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_16.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_10.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_36.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_43.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_22.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb01_15.npy",
+        "onset_sec": 1732.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_15.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_09.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_34.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_42.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_20.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 1.0
+  },
+  "curve": {
+    "best_epoch": 18,
+    "val_auc": [
+      0.9756512552821278,
+      0.9758078548347004,
+      0.981851230425056,
+      0.9819637086751181,
+      0.9842269450658713,
+      0.9842990305741983,
+      0.9853032562764107,
+      0.986866766094954,
+      0.9878610489684315,
+      0.9884563758389262,
+      0.9883296047725578,
+      0.9898719860800398,
+      0.990308227690778,
+      0.9920202585135471,
+      0.9917921948794433,
+      0.9914951528709918,
+      0.9934650758140691,
+      0.9937534178473776,
+      0.9933407904548844,
+      0.9933457618692518
+    ]
+  }
+}

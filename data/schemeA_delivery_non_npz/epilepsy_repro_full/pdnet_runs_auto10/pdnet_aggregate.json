@@ -1,0 +1,10 @@
+{
+  "patients": 20,
+  "folds": 101,
+  "predicted": 0,
+  "sensitivity": 0.0,
+  "far_mean": 0.0,
+  "auc_mean": 0.6754374048483028,
+  "detection_sensitivity": 0.8870238095238095,
+  "detection_latency": 5.681318681318682
+}

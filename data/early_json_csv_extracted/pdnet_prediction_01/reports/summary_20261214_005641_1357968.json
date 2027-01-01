@@ -1,0 +1,219 @@
+{
+  "mode": "pdnet",
+  "status": "PARTIAL - only completed folds, missing patients shown as --",
+  "rate_definition": "pooled event FAR",
+  "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet_prediction_01/full",
+  "overall": {
+    "patient": "TOTAL",
+    "predicted": 0,
+    "events": 0,
+    "sensitivity": null,
+    "false_alarms": 0,
+    "inter_hours": 0,
+    "rate_h": null,
+    "auc": null,
+    "patient_mean_sensitivity": null
+  },
+  "patients": [
+    {
+      "patient": "chb01",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb02",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb03",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb04",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb05",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb06",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb07",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb08",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb09",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb10",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb11",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb14",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb16",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb17",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb18",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb19",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb20",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb21",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb22",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    },
+    {
+      "patient": "chb23",
+      "predicted": 0,
+      "events": 0,
+      "sensitivity": null,
+      "false_alarms": 0,
+      "inter_hours": 0,
+      "rate_h": null,
+      "auc": null
+    }
+  ]
+}

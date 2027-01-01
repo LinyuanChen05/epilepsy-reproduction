@@ -1,0 +1,151 @@
+{
+  "patients": [
+    {
+      "patient": "chb03",
+      "folds": [
+        {
+          "heldout": 0,
+          "meta_vals": [
+            1,
+            2
+          ],
+          "base_success": false,
+          "base_auc": 0.9981003039513678,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.9905965045592705,
+          "meta_fpr": 0.0,
+          "meta_alarms": 226,
+          "meta_positive": 196
+        },
+        {
+          "heldout": 1,
+          "meta_vals": [
+            2,
+            3
+          ],
+          "base_success": false,
+          "base_auc": 0.8243563382799929,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.07539877653188935,
+          "meta_fpr": 2.0060790273556233,
+          "meta_alarms": 8,
+          "meta_positive": 4
+        },
+        {
+          "heldout": 2,
+          "meta_vals": [
+            3,
+            4
+          ],
+          "base_success": true,
+          "base_auc": 0.9807987024597073,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.9970674439988761,
+          "meta_fpr": 0.0,
+          "meta_alarms": 505,
+          "meta_positive": 240
+        },
+        {
+          "heldout": 3,
+          "meta_vals": [
+            4,
+            5
+          ],
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "meta_alarms": 419,
+          "meta_positive": 240
+        },
+        {
+          "heldout": 4,
+          "meta_vals": [
+            5,
+            6
+          ],
+          "base_success": true,
+          "base_auc": 0.9964496436872622,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.9999616868023805,
+          "meta_fpr": 0.04559270516717325,
+          "meta_alarms": 362,
+          "meta_positive": 220
+        },
+        {
+          "heldout": 5,
+          "meta_vals": [
+            6,
+            0
+          ],
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "meta_alarms": 655,
+          "meta_positive": 124
+        },
+        {
+          "heldout": 6,
+          "meta_vals": [
+            0,
+            1
+          ],
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "meta_alarms": 278,
+          "meta_positive": 122
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/repnet",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/repnet_meta_event_chb03_v3",
+    "patients": "chb03",
+    "max_folds": 0,
+    "epochs": 10,
+    "patience": 10,
+    "batch_size": 128,
+    "eval_batch": 256,
+    "workers": 2,
+    "lr": 0.004,
+    "fc_lr": 0.0003,
+    "weight_decay": 0.01,
+    "widths": [
+      16,
+      32,
+      64
+    ],
+    "pred_threshold": 0.1,
+    "meta_alarm_threshold": 0.001,
+    "meta_k": 1,
+    "meta_n": 1,
+    "meta_refractory": 0.0,
+    "meta_threshold": 0.5,
+    "meta_val_count": 2,
+    "meta_C": 0.1,
+    "gpu": 0,
+    "seed": 42,
+    "max_batches": 0
+  },
+  "overall": {
+    "folds": 7,
+    "base_sn": 0.7142857142857143,
+    "meta_sn": 0.8571428571428571,
+    "base_auc": 0.97138642691119,
+    "meta_auc": 0.8661463445560595
+  }
+}

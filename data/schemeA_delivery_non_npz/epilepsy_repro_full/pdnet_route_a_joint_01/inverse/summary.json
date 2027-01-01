@@ -1,0 +1,112 @@
+{
+  "complete": true,
+  "folds": 21,
+  "mean_fold_auc": 0.7364653173164685,
+  "fixed050": {
+    "fixed": {
+      "hits": 7,
+      "events": 21,
+      "sensitivity": 0.3333333333333333,
+      "macro_sn": 0.3333333333333333,
+      "median_lead_sec": 297.0,
+      "matched_lead_fraction": 0.00375264110751522,
+      "all_warning_fraction": 0.36419846437691467
+    },
+    "adaptive": {
+      "hits": 15,
+      "events": 21,
+      "sensitivity": 0.7142857142857143,
+      "macro_sn": 0.7142857142857143,
+      "median_lead_sec": 1158.0,
+      "matched_lead_fraction": 0.043661990088015315,
+      "all_warning_fraction": 0.6205554859421787
+    },
+    "max60": {
+      "hits": 17,
+      "events": 21,
+      "sensitivity": 0.8095238095238095,
+      "macro_sn": 0.8095238095238095,
+      "median_lead_sec": 1693.0,
+      "matched_lead_fraction": 0.06579328283723,
+      "all_warning_fraction": 0.6584988571403881
+    },
+    "folds": 21,
+    "gained": 8,
+    "lost": 0,
+    "inter_hours": 77.81444444444445,
+    "false_alarms": 1115,
+    "far_h": 14.328959204946239,
+    "median_apt_sec": 1729.4,
+    "no_apt_folds": 0,
+    "fallback_events": 0,
+    "incomplete_context": 9,
+    "old_fallback_hits": 15,
+    "two_stage": {
+      "hits": 10,
+      "events": 21,
+      "sn": 0.47619047619047616,
+      "fa": 491,
+      "far_h": 3.8294221636798507,
+      "mean_latency_sec": 15.5,
+      "detector_fraction": 0.3448065780320346
+    }
+  },
+  "validation": {
+    "fixed": {
+      "hits": 6,
+      "events": 21,
+      "sensitivity": 0.2857142857142857,
+      "macro_sn": 0.2857142857142857,
+      "median_lead_sec": 195.0,
+      "matched_lead_fraction": 0.0021690568059558324,
+      "all_warning_fraction": 0.0937317714972109
+    },
+    "adaptive": {
+      "hits": 11,
+      "events": 21,
+      "sensitivity": 0.5238095238095238,
+      "macro_sn": 0.5238095238095238,
+      "median_lead_sec": 985.0,
+      "matched_lead_fraction": 0.022593621590324797,
+      "all_warning_fraction": 0.18224794076429726
+    },
+    "max60": {
+      "hits": 11,
+      "events": 21,
+      "sensitivity": 0.5238095238095238,
+      "macro_sn": 0.5238095238095238,
+      "median_lead_sec": 1428.0,
+      "matched_lead_fraction": 0.03743135280875573,
+      "all_warning_fraction": 0.2164131059424379
+    },
+    "folds": 21,
+    "gained": 5,
+    "lost": 0,
+    "inter_hours": 77.81444444444445,
+    "false_alarms": 111,
+    "far_h": 1.4264703782502535,
+    "median_apt_sec": 1360.5,
+    "no_apt_folds": 4,
+    "fallback_events": 4,
+    "incomplete_context": 6,
+    "old_fallback_hits": 11,
+    "two_stage": {
+      "hits": 11,
+      "events": 21,
+      "sn": 0.5238095238095238,
+      "fa": 183,
+      "far_h": 1.4272591770945269,
+      "mean_latency_sec": 19.363636363636363,
+      "detector_fraction": 0.05377705379865795
+    }
+  },
+  "detection": {
+    "hits": 16,
+    "events": 21,
+    "sn": 0.7619047619047619,
+    "fa": 6570,
+    "far_h": 51.24094422683629,
+    "mean_latency_sec": 5.25,
+    "detector_fraction": 1.0
+  }
+}

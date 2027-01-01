@@ -1,0 +1,120 @@
+{
+  "paper": "repnet",
+  "patient": "chb23",
+  "fs": 256,
+  "channels": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "FP2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2",
+    "FZ-CZ",
+    "CZ-PZ",
+    "P7-T7",
+    "T7-FT9",
+    "FT9-FT10",
+    "FT10-T8"
+  ],
+  "filter": "none",
+  "dtype": "int16",
+  "scale": 10.0,
+  "files": [
+    {
+      "file": "chb23_06.edf",
+      "offset": 0.0,
+      "duration": 7486.0,
+      "seizures": [
+        [
+          3962.0,
+          4075.0
+        ]
+      ]
+    },
+    {
+      "file": "chb23_07.edf",
+      "offset": 7486.0,
+      "duration": 2560.0,
+      "seizures": []
+    },
+    {
+      "file": "chb23_08.edf",
+      "offset": 10046.0,
+      "duration": 10342.0,
+      "seizures": [
+        [
+          325.0,
+          345.0
+        ],
+        [
+          5104.0,
+          5151.0
+        ]
+      ]
+    },
+    {
+      "file": "chb23_09.edf",
+      "offset": 20388.0,
+      "duration": 14426.0,
+      "seizures": [
+        [
+          2589.0,
+          2660.0
+        ],
+        [
+          6885.0,
+          6947.0
+        ],
+        [
+          8505.0,
+          8532.0
+        ],
+        [
+          9580.0,
+          9664.0
+        ]
+      ]
+    },
+    {
+      "file": "chb23_10.edf",
+      "offset": 34814.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb23_16.edf",
+      "offset": 49214.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb23_17.edf",
+      "offset": 63614.0,
+      "duration": 12587.0,
+      "seizures": []
+    },
+    {
+      "file": "chb23_19.edf",
+      "offset": 76201.0,
+      "duration": 14400.0,
+      "seizures": []
+    },
+    {
+      "file": "chb23_20.edf",
+      "offset": 90601.0,
+      "duration": 5009.0,
+      "seizures": []
+    }
+  ],
+  "total_duration": 95610.0
+}

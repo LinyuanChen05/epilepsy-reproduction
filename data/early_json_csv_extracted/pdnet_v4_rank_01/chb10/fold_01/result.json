@@ -1,0 +1,307 @@
+{
+  "V2": {
+    "test": {
+      "hits": 1,
+      "events": 1,
+      "sensitivity": 1.0,
+      "false_alarms": 17,
+      "inter_hours": 4.163888888888889,
+      "far_h": 4.082721814543029,
+      "active_inter": 0.03922615076717812,
+      "active_all": 0.037553797029015686,
+      "details": [
+        {
+          "file": "chb10_20.npy",
+          "onset_sec": 6888.0,
+          "lead_sec": 286.0,
+          "full_history": true,
+          "hit": true
+        }
+      ],
+      "alarms": [
+        {
+          "file": "chb10_20.npy",
+          "seconds": [
+            2728,
+            2788,
+            2834,
+            2890,
+            3706,
+            4712,
+            4854,
+            5748,
+            5860,
+            6602,
+            6732,
+            6748,
+            6900
+          ]
+        },
+        {
+          "file": "chb10_02.npy",
+          "seconds": [
+            3200,
+            3256,
+            3482
+          ]
+        },
+        {
+          "file": "chb10_14.npy",
+          "seconds": [
+            72,
+            190,
+            234,
+            326,
+            344,
+            500,
+            506,
+            534,
+            542,
+            702,
+            718,
+            776,
+            800,
+            838
+          ]
+        },
+        {
+          "file": "chb10_28.npy",
+          "seconds": []
+        }
+      ],
+      "auc": 0.7757010266352065
+    },
+    "timing": [
+      {
+        "file": "chb10_20.npy",
+        "onset": 6888.0,
+        "local_auc": 0.5171839106346561,
+        "difference": -0.0019161701202392578
+      }
+    ]
+  },
+  "control": {
+    "test": {
+      "hits": 0,
+      "events": 1,
+      "sensitivity": 0.0,
+      "false_alarms": 3,
+      "inter_hours": 4.163888888888889,
+      "far_h": 0.7204803202134756,
+      "active_inter": 0.0037358238825883922,
+      "active_all": 0.013952519783423574,
+      "details": [
+        {
+          "file": "chb10_20.npy",
+          "onset_sec": 6888.0,
+          "lead_sec": null,
+          "full_history": true,
+          "hit": false
+        }
+      ],
+      "alarms": [
+        {
+          "file": "chb10_20.npy",
+          "seconds": [
+            3706,
+            6900
+          ]
+        },
+        {
+          "file": "chb10_02.npy",
+          "seconds": []
+        },
+        {
+          "file": "chb10_14.npy",
+          "seconds": [
+            404,
+            572,
+            596
+          ]
+        },
+        {
+          "file": "chb10_28.npy",
+          "seconds": []
+        }
+      ],
+      "auc": 0.7210990772371738
+    },
+    "timing": [
+      {
+        "file": "chb10_20.npy",
+        "onset": 6888.0,
+        "local_auc": 0.44507004189000493,
+        "difference": -0.03657031059265137
+      }
+    ],
+    "threshold": 0.7,
+    "validation": {
+      "hits": 0,
+      "events": 1,
+      "sensitivity": 0.0,
+      "false_alarms": 0,
+      "inter_hours": 4.070555555555556,
+      "far_h": 0.0,
+      "active_inter": 0.0,
+      "active_all": 0.003470053438822958,
+      "details": [
+        {
+          "file": "chb10_27.npy",
+          "onset_sec": 2382.0,
+          "lead_sec": null,
+          "full_history": true,
+          "hit": false
+        }
+      ],
+      "alarms": [
+        {
+          "file": "chb10_27.npy",
+          "seconds": [
+            2396,
+            4346,
+            4364,
+            4368,
+            4392
+          ]
+        },
+        {
+          "file": "chb10_03.npy",
+          "seconds": []
+        },
+        {
+          "file": "chb10_15.npy",
+          "seconds": []
+        },
+        {
+          "file": "chb10_21.npy",
+          "seconds": []
+        }
+      ]
+    },
+    "val_auc": [
+      0.9121553727456507,
+      0.9037200828415266,
+      0.9023964870209751,
+      0.9038125971514752,
+      0.9009767129574077,
+      0.9042788326342854
+    ],
+    "best_epoch": 1,
+    "positive_windows": 745,
+    "pairable": 745,
+    "rank_weight": 0.0
+  },
+  "rank": {
+    "test": {
+      "hits": 0,
+      "events": 1,
+      "sensitivity": 0.0,
+      "false_alarms": 6,
+      "inter_hours": 4.163888888888889,
+      "far_h": 1.4409606404269513,
+      "active_inter": 0.004269513008672448,
+      "active_all": 0.014230181868665833,
+      "details": [
+        {
+          "file": "chb10_20.npy",
+          "onset_sec": 6888.0,
+          "lead_sec": null,
+          "full_history": true,
+          "hit": false
+        }
+      ],
+      "alarms": [
+        {
+          "file": "chb10_20.npy",
+          "seconds": [
+            3706,
+            6900
+          ]
+        },
+        {
+          "file": "chb10_02.npy",
+          "seconds": []
+        },
+        {
+          "file": "chb10_14.npy",
+          "seconds": [
+            404,
+            554,
+            558,
+            564,
+            572,
+            596
+          ]
+        },
+        {
+          "file": "chb10_28.npy",
+          "seconds": []
+        }
+      ],
+      "auc": 0.7146625714682271
+    },
+    "timing": [
+      {
+        "file": "chb10_20.npy",
+        "onset": 6888.0,
+        "local_auc": 0.4422323318769425,
+        "difference": -0.03859424591064453
+      }
+    ],
+    "threshold": 0.69,
+    "validation": {
+      "hits": 0,
+      "events": 1,
+      "sensitivity": 0.0,
+      "false_alarms": 0,
+      "inter_hours": 4.070555555555556,
+      "far_h": 0.0,
+      "active_inter": 0.0,
+      "active_all": 0.003123048094940662,
+      "details": [
+        {
+          "file": "chb10_27.npy",
+          "onset_sec": 2382.0,
+          "lead_sec": null,
+          "full_history": true,
+          "hit": false
+        }
+      ],
+      "alarms": [
+        {
+          "file": "chb10_27.npy",
+          "seconds": [
+            2396,
+            4348,
+            4372,
+            4392
+          ]
+        },
+        {
+          "file": "chb10_03.npy",
+          "seconds": []
+        },
+        {
+          "file": "chb10_15.npy",
+          "seconds": []
+        },
+        {
+          "file": "chb10_21.npy",
+          "seconds": []
+        }
+      ]
+    },
+    "val_auc": [
+      0.9151039228815367,
+      0.9089805747428606,
+      0.9072173069542365,
+      0.9083870175859627,
+      0.9046736214222838,
+      0.9091930828607623
+    ],
+    "best_epoch": 1,
+    "positive_windows": 745,
+    "pairable": 745,
+    "rank_weight": 0.1
+  }
+}

@@ -1,0 +1,24 @@
+﻿table_caption_prefix,row_key_substr,row_col1_equals,col_header,new_text,job_id
+表 3-1 ,事件级重叠豁免,,随机p(fold/pat),≤0.0002 / ≤0.0002,PD_DET_OV_MAIN
+表 3-1 ,窗口级检测参考,,随机p(fold/pat),≤0.0002 / ≤0.0002,PD_DET_AGG_DETSUCCESS
+表 3-1 ,paper-style 回放内 detector-only,,随机p(fold/pat),≤0.0002 / ≤0.0002,PD_DET_PAPER_DETONLY
+表 3-1 ,ResConv+GFL 变体事件级检测,,随机p(fold/pat),≤0.0002 / ≤0.0002,PD_DET_RESCONV
+表 3-3 ,主运行固定 0.5,,随机p(fold/pat),≤0.0002 / 0.0005999,PD_PRED_MAIN05
+表 3-3 ,paper-style 回放内 predictor,,随机p(fold/pat),≤0.0002 / ≤0.0002,PD_PRED_PAPER_PRED
+表 3-7 ,原协议默认聚合,base,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_AGG_原协议_base
+表 3-7 ,原协议默认聚合,mcd,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_AGG_原协议_mcd
+表 3-7 ,原协议默认聚合,mmcd,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_AGG_原协议_mmcd
+表 3-7 ,原协议主结果固化,,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_SWEEP_ORIG
+表 3-7 ,strict_v2 默认聚合,base,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_AGG_strict_v2_base
+表 3-7 ,strict_v2 默认聚合,mcd,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_AGG_strict_v2_mcd
+表 3-7 ,strict_v2 默认聚合,mmcd,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_AGG_strict_v2_mmcd
+表 3-7 ,strict_v2 主结果固化,,随机p(fold/pat),≤0.0002 / ≤0.0002,REP_SWEEP_STRICT
+表 A-3 ,早期主报告事件级重叠豁免,,随机期望命中,14.62,PD_DET_OV_MAIN
+表 A-3 ,早期主报告事件级重叠豁免,,p_fold,≤0.0002,PD_DET_OV_MAIN
+表 A-3 ,早期主报告事件级重叠豁免,,p_pat,≤0.0002,PD_DET_OV_MAIN
+表 A-19 ,窄 8/16/32（原协议）,,随机p,≤0.0002 / ≤0.0002,REP_W8_ORIG
+表 A-19 ,基线 16/32/64（原协议）,,随机p,≤0.0002 / ≤0.0002,REP_SWEEP_ORIG
+表 A-19 ,宽 32/64/128（原协议）,,随机p,≤0.0002 / ≤0.0002,REP_W32_ORIG
+表 A-19 ,窄 8/16/32（strict）,,随机p,≤0.0002 / ≤0.0002,REP_W8_STRICT
+表 A-19 ,基线 16/32/64（strict）,,随机p,≤0.0002 / ≤0.0002,REP_SWEEP_STRICT
+表 A-19 ,宽 32/64/128（strict）,,随机p,≤0.0002 / ≤0.0002,REP_W32_STRICT

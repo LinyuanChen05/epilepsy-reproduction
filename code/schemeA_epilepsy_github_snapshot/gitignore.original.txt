@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.npy
+*.npz
+*.pt
+*.pth
+*.tar.gz
+*.zip
+epilepsy_delivery/
+.DS_Store
+Thumbs.db

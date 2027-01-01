@@ -1,0 +1,14 @@
+{
+  "patient": "chb03",
+  "folds": [
+    {
+      "heldout": 0,
+      "onset": 362.0,
+      "end": 414.0,
+      "auc": 0.7759973108113787,
+      "far": 0.0,
+      "success": false,
+      "sop": 3600.0
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "created": "2026-12-30 01:24:08",
+  "note": "Run after training processes stopped for uncontended timing; analytical MACs separate from measured latency.",
+  "pdnet": {
+    "checkpoint": "/home/xchen/simulation/epilepsy_fix_20261229/p05_pdnet/main_classbal_eq9/checkpoints/chb03_k000.pt",
+    "device": "cuda:2",
+    "params_total": 59461,
+    "macs": {
+      "shared_macs": 1835008,
+      "pred_head_macs": 589952,
+      "det_head_macs": 5538496,
+      "shared_plus_pred_macs": 2424960,
+      "shared_plus_det_macs": 7373504
+    },
+    "gpu_branch_inference": {
+      "pred_branch_batch1": {
+        "batch": 1,
+        "warmup": 30,
+        "iters": 150,
+        "median_ms_per_batch": 0.6368309987010434,
+        "mean_ms_per_batch": 0.6430411074931422,
+        "p95_ms_per_batch": 0.6738910524290986,
+        "median_ms_per_window": 0.6368309987010434,
+        "throughput_windows_per_s": 1570.2753195741404
+      },
+      "pred_branch_batch64": {
+        "batch": 64,
+        "warmup": 30,
+        "iters": 150,
+        "median_ms_per_batch": 0.9391774947289377,
+        "mean_ms_per_batch": 0.9476154712804904,
+        "p95_ms_per_batch": 0.9933950554113835,
+        "median_ms_per_window": 0.014674648355139652,
+        "throughput_windows_per_s": 68144.73340683218
+      },
+      "det_branch_batch1": {
+        "batch": 1,
+        "warmup": 30,
+        "iters": 150,
+        "median_ms_per_batch": 1.1621939920587465,
+        "mean_ms_per_batch": 1.1796524020610377,
+        "p95_ms_per_batch": 1.2152253446402028,
+        "median_ms_per_window": 1.1621939920587465,
+        "throughput_windows_per_s": 860.4415500621966
+      },
+      "det_branch_batch64": {
+        "batch": 64,
+        "warmup": 30,
+        "iters": 150,
+        "median_ms_per_batch": 1.4652304962510243,
+        "mean_ms_per_batch": 1.4767543201257165,
+        "p95_ms_per_batch": 1.5385068545583636,
+        "median_ms_per_window": 0.022894226503922255,
+        "throughput_windows_per_s": 43679.13455511062
+      }
+    },
+    "cpu_branch_inference": {
+      "pred_branch_batch1": {
+        "batch": 1,
+        "warmup": 10,
+        "iters": 30,
+        "median_ms_per_batch": 1.9229700119467452,
+        "mean_ms_per_batch": 1.9244212666914489,
+        "p95_ms_per_batch": 1.963286442332901,
+        "median_ms_per_window": 1.9229700119467452,
+        "throughput_windows_per_s": 520.0289103768374
+      },
+      "pred_branch_batch64": {
+        "batch": 64,
+        "warmup": 10,
+        "iters": 30,
+        "median_ms_per_batch": 15.762047987664118,
+        "mean_ms_per_batch": 15.828241534957973,
+        "p95_ms_per_batch": 16.525322747475002,
+        "median_ms_per_window": 0.24628199980725185,
+        "throughput_windows_per_s": 4060.3860646845155
+      },
+      "det_branch_batch1": {
+        "batch": 1,
+        "warmup": 10,
+        "iters": 30,
+        "median_ms_per_batch": 2.7042349975090474,
+        "mean_ms_per_batch": 2.7102005697088316,
+        "p95_ms_per_batch": 2.7525181518285535,
+        "median_ms_per_window": 2.7042349975090474,
+        "throughput_windows_per_s": 369.7903477031879
+      },
+      "det_branch_batch64": {
+        "batch": 64,
+        "warmup": 10,
+        "iters": 30,
+        "median_ms_per_batch": 20.058693480677903,
+        "mean_ms_per_batch": 20.195622195024043,
+        "p95_ms_per_batch": 20.682393804599997,
+        "median_ms_per_window": 0.31341708563559223,
+        "throughput_windows_per_s": 3190.636521847736
+      }
+    }
+  },
+  "repnet": {
+    "checkpoint": "/home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/main_v4/checkpoints/chb03_k000.pt",
+    "params_unfused": 175570,
+    "params_fused": 174226,
+    "params_removed": 1344,
+    "macs_unfused": 44105728,
+    "macs_fused": 42016864,
+    "paper_table_vi_vii_reference": {
+      "params_m": 0.163,
+      "madds_g": 0.03
+    },
+    "gpu_latency": {
+      "batch1": {
+        "max_prob_abs_diff_unfused_vs_fused": 3.082677721977234e-07,
+        "unfused": {
+          "batch": 1,
+          "warmup": 30,
+          "iters": 150,
+          "median_ms_per_batch": 1.0309539939044043,
+          "mean_ms_per_batch": 1.0440978780388832,
+          "p95_ms_per_batch": 1.0901612535235472,
+          "median_ms_per_window": 1.0309539939044043,
+          "throughput_windows_per_s": 969.9753877598591
+        },
+        "fused": {
+          "batch": 1,
+          "warmup": 30,
+          "iters": 150,
+          "median_ms_per_batch": 0.7372705003945157,
+          "mean_ms_per_batch": 0.7451284265456101,
+          "p95_ms_per_batch": 0.7813470510882324,
+          "median_ms_per_window": 0.7372705003945157,
+          "throughput_windows_per_s": 1356.3542817254956
+        },
+        "fused_speedup_ratio_unfused_over_fused": 1.3983388638942393
+      },
+      "batch64": {
+        "max_prob_abs_diff_unfused_vs_fused": 4.839152097702026e-06,
+        "unfused": {
+          "batch": 64,
+          "warmup": 30,
+          "iters": 150,
+          "median_ms_per_batch": 3.730083495611325,
+          "mean_ms_per_batch": 3.7482715933583677,
+          "p95_ms_per_batch": 3.8665429514367116,
+          "median_ms_per_window": 0.05828255461892695,
+          "throughput_windows_per_s": 17157.79286852425
+        },
+        "fused": {
+          "batch": 64,
+          "warmup": 30,
+          "iters": 150,
+          "median_ms_per_batch": 2.993345493450761,
+          "mean_ms_per_batch": 2.9965594731038436,
+          "p95_ms_per_batch": 3.0323318002047017,
+          "median_ms_per_window": 0.04677102333516814,
+          "throughput_windows_per_s": 21380.759467969103
+        },
+        "fused_speedup_ratio_unfused_over_fused": 1.2461252814860488
+      }
+    },
+    "cpu_latency": {
+      "batch1": {
+        "max_prob_abs_diff_unfused_vs_fused": 2.6193447411060333e-10,
+        "unfused": {
+          "batch": 1,
+          "warmup": 10,
+          "iters": 30,
+          "median_ms_per_batch": 3.5670234938152134,
+          "mean_ms_per_batch": 3.56803373239624,
+          "p95_ms_per_batch": 3.6875366015010513,
+          "median_ms_per_window": 3.5670234938152134,
+          "throughput_windows_per_s": 280.3457845831066
+        },
+        "fused": {
+          "batch": 1,
+          "warmup": 10,
+          "iters": 30,
+          "median_ms_per_batch": 2.7406169974710792,
+          "mean_ms_per_batch": 2.7429334324551746,
+          "p95_ms_per_batch": 2.8601677578990348,
+          "median_ms_per_window": 2.7406169974710792,
+          "throughput_windows_per_s": 364.88133910092364
+        },
+        "fused_speedup_ratio_unfused_over_fused": 1.3015403090277502
+      },
+      "batch64": {
+        "max_prob_abs_diff_unfused_vs_fused": 6.51925802230835e-09,
+        "unfused": {
+          "batch": 64,
+          "warmup": 10,
+          "iters": 30,
+          "median_ms_per_batch": 30.897704491508193,
+          "mean_ms_per_batch": 30.79473706893623,
+          "p95_ms_per_batch": 33.822744648205116,
+          "median_ms_per_window": 0.4827766326798155,
+          "throughput_windows_per_s": 2071.351288170599
+        },
+        "fused": {
+          "batch": 64,
+          "warmup": 10,
+          "iters": 30,
+          "median_ms_per_batch": 12.99739399109967,
+          "mean_ms_per_batch": 13.028323034329029,
+          "p95_ms_per_batch": 13.371429056860507,
+          "median_ms_per_window": 0.20308428111093235,
+          "throughput_windows_per_s": 4924.064011895445
+        },
+        "fused_speedup_ratio_unfused_over_fused": 2.377223042762746
+      }
+    }
+  }
+}

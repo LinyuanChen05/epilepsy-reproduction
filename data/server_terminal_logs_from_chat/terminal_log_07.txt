@@ -1,0 +1,126 @@
+(seizure-env) [xchen@prime-kepler epilepsy]$ pgrep -af repnet_full.py
+tail -n 30 ~/repnet_shard0.log
+tail -n 30 ~/repnet_shard1.log
+nvidia-smi
+3056470 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056471 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056583 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056647 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056712 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056775 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056776 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056902 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3056953 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3057028 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3057155 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3057224 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3057287 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3057350 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058437 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058438 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058439 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058441 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058442 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058443 python repnet_full.py --shard 1 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058491 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058492 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058493 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058494 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058496 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+3058506 python repnet_full.py --shard 0 --num-shards 2 --resume --out /home/xchen/simulation/epilepsy_repro_full/repnet_runs
+nohup: ignoring input
+device=cuda:0  torch=2.5.1+cu121
+chb01: files=42  seizures=7/7  inter=14.33 h  pre=3.50 h  windows=9732
+chb02: files=36  seizures=3/3  inter=23.88 h  pre=1.50 h  windows=8463
+chb03: files=38  seizures=7/7  inter=21.93 h  pre=3.02 h  windows=9120
+chb05: files=39  seizures=5/5  inter=14.43 h  pre=2.50 h  windows=9360
+chb08: files=20  seizures=5/5  inter=0.35 h  pre=2.50 h  windows=4801
+chb09: files=19  seizures=4/4  inter=48.56 h  pre=2.00 h  windows=16284
+chb10: files=25  seizures=7/7  inter=21.90 h  pre=3.50 h  windows=12003
+chb11: files=35  seizures=3/3  inter=28.07 h  pre=1.50 h  windows=8349
+chb13: files=33  seizures=9/12  inter=12.57 h  pre=4.50 h  windows=7920
+chb14: files=26  seizures=7/8  inter=2.21 h  pre=3.50 h  windows=6240
+chb16: files=19  seizures=6/10  inter=5.63 h  pre=3.00 h  windows=4560
+chb17: files=21  seizures=3/3  inter=7.11 h  pre=1.50 h  windows=5041
+chb18: files=36  seizures=6/6  inter=24.96 h  pre=3.00 h  windows=8551
+chb19: files=30  seizures=3/3  inter=23.08 h  pre=1.50 h  windows=7182
+chb20: files=29  seizures=6/8  inter=10.78 h  pre=3.00 h  windows=6622
+chb21: files=33  seizures=4/4  inter=21.64 h  pre=2.00 h  windows=7878
+chb22: files=31  seizures=3/3  inter=12.93 h  pre=1.50 h  windows=7440
+chb23: files=9  seizures=5/7  inter=14.20 h  pre=2.50 h  windows=6371
+TOTAL patients=18  seizures=93/105  inter=308.58 h
+folds=['chb01', 'chb03', 'chb08', 'chb10', 'chb13', 'chb16', 'chb18', 'chb20', 'chb22']
+
+[chb01] train patients=17  inter=70620  pre=69828  P=42.51 h  I=294.25 h  step=2.17 s
+[chb01] split train=112358 val=28090  test=9732
+[chb01] epoch 01/40 train 0.1940/0.9770  val 0.0995/0.9936
+[chb01] epoch 02/40 train 0.0830/0.9955  val 0.0764/0.9967
+nohup: ignoring input
+device=cuda:0  torch=2.5.1+cu121
+chb01: files=42  seizures=7/7  inter=14.33 h  pre=3.50 h  windows=9732
+chb02: files=36  seizures=3/3  inter=23.88 h  pre=1.50 h  windows=8463
+chb03: files=38  seizures=7/7  inter=21.93 h  pre=3.02 h  windows=9120
+chb05: files=39  seizures=5/5  inter=14.43 h  pre=2.50 h  windows=9360
+chb08: files=20  seizures=5/5  inter=0.35 h  pre=2.50 h  windows=4801
+chb09: files=19  seizures=4/4  inter=48.56 h  pre=2.00 h  windows=16284
+chb10: files=25  seizures=7/7  inter=21.90 h  pre=3.50 h  windows=12003
+chb11: files=35  seizures=3/3  inter=28.07 h  pre=1.50 h  windows=8349
+chb13: files=33  seizures=9/12  inter=12.57 h  pre=4.50 h  windows=7920
+chb14: files=26  seizures=7/8  inter=2.21 h  pre=3.50 h  windows=6240
+chb16: files=19  seizures=6/10  inter=5.63 h  pre=3.00 h  windows=4560
+chb17: files=21  seizures=3/3  inter=7.11 h  pre=1.50 h  windows=5041
+chb18: files=36  seizures=6/6  inter=24.96 h  pre=3.00 h  windows=8551
+chb19: files=30  seizures=3/3  inter=23.08 h  pre=1.50 h  windows=7182
+chb20: files=29  seizures=6/8  inter=10.78 h  pre=3.00 h  windows=6622
+chb21: files=33  seizures=4/4  inter=21.64 h  pre=2.00 h  windows=7878
+chb22: files=31  seizures=3/3  inter=12.93 h  pre=1.50 h  windows=7440
+chb23: files=9  seizures=5/7  inter=14.20 h  pre=2.50 h  windows=6371
+TOTAL patients=18  seizures=93/105  inter=308.58 h
+folds=['chb02', 'chb05', 'chb09', 'chb11', 'chb14', 'chb17', 'chb19', 'chb21', 'chb23']
+
+[chb02] train patients=17  inter=68327  pre=67603  P=44.51 h  I=284.70 h  step=2.35 s
+[chb02] split train=108744 val=27186  test=8463
+[chb02] epoch 01/40 train 0.2455/0.9629  val 0.1379/0.9889
+[chb02] epoch 02/40 train 0.1065/0.9930  val 0.0806/0.9967
+Sun Dec  6 08:21:29 2026
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3090        On  |   00000000:3B:00.0 Off |                  N/A |
+| 30%   23C    P8             20W /  350W |   21799MiB /  24576MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA GeForce RTX 3090        On  |   00000000:5E:00.0 Off |                  N/A |
+| 30%   21C    P8             18W /  350W |   21497MiB /  24576MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA GeForce RTX 3090        On  |   00000000:B1:00.0 Off |                  N/A |
+| 55%   61C    P2            327W /  350W |    2115MiB /  24576MiB |     98%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA GeForce RTX 3090        On  |   00000000:D9:00.0 Off |                  N/A |
+| 53%   59C    P2            327W /  350W |    2133MiB /  24576MiB |     99%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            6090      G   /usr/bin/gnome-shell                     24MiB |
+|    0   N/A  N/A            7243      G   /usr/bin/Xwayland                         6MiB |
+|    0   N/A  N/A         2687401    C+G   /usr/lib/vmware/bin/mksSandbox          252MiB |
+|    0   N/A  N/A         3261507      C   VLLM::Worker_TP0                      21410MiB |
+|    1   N/A  N/A            6090      G   /usr/bin/gnome-shell                      4MiB |
+|    1   N/A  N/A         3261508      C   VLLM::Worker_TP1                      21410MiB |
+|    2   N/A  N/A            6090      G   /usr/bin/gnome-shell                      4MiB |
+|    2   N/A  N/A         3056470      C   python                                 2088MiB |
+|    3   N/A  N/A            6090      G   /usr/bin/gnome-shell                      4MiB |
+|    3   N/A  N/A         3056471      C   python                                 2106MiB |
++-----------------------------------------------------------------------------------------+
+(seizure-env) [xchen@prime-kepler epilepsy]$

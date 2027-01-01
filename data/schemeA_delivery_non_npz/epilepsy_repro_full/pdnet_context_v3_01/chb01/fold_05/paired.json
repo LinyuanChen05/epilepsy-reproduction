@@ -1,0 +1,220 @@
+{
+  "V2": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 0,
+    "inter_hours": 3.4005555555555556,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.11657657657657658,
+    "details": [
+      {
+        "file": "chb01_21.npy",
+        "onset_sec": 327.0,
+        "lead_sec": 297.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_21.npy",
+        "seconds": [
+          30,
+          464,
+          530,
+          1440,
+          1502,
+          2062,
+          2072,
+          2518
+        ]
+      },
+      {
+        "file": "chb01_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_38.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_23.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_05.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_27.npy",
+        "seconds": [
+          30,
+          250
+        ]
+      }
+    ],
+    "auc": 0.9991645002516367
+  },
+  "current": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 2,
+    "inter_hours": 3.4005555555555556,
+    "far_h": 0.5881391929423296,
+    "active_inter": 0.0035941839568697925,
+    "active_all": 0.15630630630630632,
+    "details": [
+      {
+        "file": "chb01_21.npy",
+        "onset_sec": 327.0,
+        "lead_sec": 297.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_21.npy",
+        "seconds": [
+          30,
+          2628,
+          2696,
+          2882,
+          2972,
+          2992,
+          3026,
+          3076,
+          3154,
+          3200,
+          3212,
+          3384,
+          3470,
+          3494,
+          3510,
+          3558
+        ]
+      },
+      {
+        "file": "chb01_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_38.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_23.npy",
+        "seconds": [
+          384,
+          458,
+          1384
+        ]
+      },
+      {
+        "file": "chb01_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_05.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_27.npy",
+        "seconds": [
+          30,
+          418,
+          500
+        ]
+      }
+    ],
+    "auc": 0.9973893374004554
+  },
+  "history": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 15,
+    "inter_hours": 3.4005555555555556,
+    "far_h": 4.411043947067473,
+    "active_inter": 0.035941839568697925,
+    "active_all": 0.19675675675675675,
+    "details": [
+      {
+        "file": "chb01_21.npy",
+        "onset_sec": 327.0,
+        "lead_sec": 297.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_21.npy",
+        "seconds": [
+          30,
+          2624,
+          2796,
+          2812,
+          2876,
+          3094,
+          3146,
+          3370
+        ]
+      },
+      {
+        "file": "chb01_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_38.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_23.npy",
+        "seconds": [
+          376,
+          456,
+          806,
+          910,
+          1064,
+          1068,
+          1120,
+          1168,
+          1214,
+          1274,
+          1336,
+          1380,
+          1492,
+          1976,
+          3078,
+          3224
+        ]
+      },
+      {
+        "file": "chb01_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_05.npy",
+        "seconds": [
+          546
+        ]
+      },
+      {
+        "file": "chb01_27.npy",
+        "seconds": [
+          30,
+          492
+        ]
+      }
+    ],
+    "auc": 0.9995241379385963
+  }
+}

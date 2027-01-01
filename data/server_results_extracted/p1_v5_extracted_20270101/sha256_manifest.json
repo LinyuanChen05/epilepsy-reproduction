@@ -1,0 +1,14 @@
+{
+  "SUMMARY.md": "752a5dabc5e9cb92e6439ac305241bed7fe2258cf4cc55e92b2b94390927ea3c",
+  "offline_gap_mmcd_pair_20270101_v5.py.txt": "633bfe9c67318524e74121b01d9841667fdf8f64e6df3a27c14860a5172d893d",
+  "offline_gap_mmcd_pair_summary.json": "a37caf6c6dd1ccb4d73767c53d9bdf68ec8725e8e74a46cac723ac00f039e436",
+  "part1_clock_alignment.csv": "db931b82c481e08852ce6b30b15abecb1f1e43427086b7e3e24320e4d098cf03",
+  "part1_common_2x2_summary.csv": "37922e8de602b99629667a8a0d78584b0835b5eb3419015adbdf4959fc5fa9e1",
+  "part1_common_per_pair_per_cell.csv": "829816cf7a6d3df33a1a1052b9c7b58afe49944f1b69ceb3ed44d04380ade0bc",
+  "part1_edf_file_offsets.csv": "2efe9f2ce059e3fa893d10e227b3e0dab17ab26331fa89fbc022525816ad9eb9",
+  "part1_matched_pairs.csv": "e1fe55fd33bbb5eb103d3b150f97da794647847e58bcdd9e0c3e1a4bfac50476",
+  "part1_skipped_clock_folds.csv": "cec11e18cb540d28b30bb4f3db9ca191bb5c3ec35e56234432d4531678a46d0f",
+  "part1_skipped_sparse_common_pairs.csv": "05c4a2d78340b769a9836795b747b6462a1a93d333642623c19d56a9c089902e",
+  "part1_unmatched_folds.csv": "62429ae90fbcfbb2b18f21c61a662d76e436767fb49844cdc3f1058aff4086b1",
+  "part1b_pd_overlap_light_per_fold.csv": "57c85c05051673e8565c833ffb785ff9a8e92bf70c1be258ae99f05110f56816"
+}

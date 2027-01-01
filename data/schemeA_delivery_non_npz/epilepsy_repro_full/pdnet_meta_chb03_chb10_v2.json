@@ -1,0 +1,255 @@
+{
+  "patients": [
+    {
+      "patient": "chb03",
+      "folds": 7,
+      "base": {
+        "sensitivity": 0.0,
+        "fpr_mean": 0.18908357494012357,
+        "auc": 0.6612989403732558
+      },
+      "meta": {
+        "sensitivity": 0.0,
+        "fpr_mean": 0.9021987718571609,
+        "auc": 0.6957490434933316
+      },
+      "folds_detail": [
+        {
+          "heldout": 0,
+          "val_fold": 1,
+          "threshold": 0.8,
+          "val_sn": false,
+          "val_far": 0.0,
+          "meta_train_events": 1720,
+          "meta_positive": 860,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.6994468254968695,
+          "meta_success": false,
+          "meta_far": 1.701752174461112,
+          "meta_auc": 0.7690251691247532
+        },
+        {
+          "heldout": 1,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": false,
+          "val_far": 0.0,
+          "meta_train_events": 1704,
+          "meta_positive": 852,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.7818591723582092,
+          "meta_success": false,
+          "meta_far": 0.0,
+          "meta_auc": 0.8503908996232711
+        },
+        {
+          "heldout": 2,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": false,
+          "val_far": 0.0,
+          "meta_train_events": 1734,
+          "meta_positive": 867,
+          "base_success": false,
+          "base_far": 0.4538005798562965,
+          "base_auc": 0.5458333683488101,
+          "meta_success": false,
+          "meta_far": 0.0,
+          "meta_auc": 0.6390865162401781
+        },
+        {
+          "heldout": 3,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": false,
+          "val_far": 2.1933694693054333,
+          "meta_train_events": 1712,
+          "meta_positive": 856,
+          "base_success": false,
+          "base_far": 0.8697844447245683,
+          "base_auc": 0.47564953709539615,
+          "meta_success": false,
+          "meta_far": 3.2144207739821002,
+          "meta_auc": 0.40799277280558005
+        },
+        {
+          "heldout": 4,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": false,
+          "val_far": 0.0,
+          "meta_train_events": 1724,
+          "meta_positive": 862,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.7268943372970853,
+          "meta_success": false,
+          "meta_far": 0.8697844447245683,
+          "meta_auc": 0.6729158087874841
+        },
+        {
+          "heldout": 5,
+          "val_fold": 0,
+          "threshold": 0.8,
+          "val_sn": false,
+          "val_far": 0.0,
+          "meta_train_events": 1708,
+          "meta_positive": 854,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.7500358558482849,
+          "meta_success": false,
+          "meta_far": 0.5294340098323459,
+          "meta_auc": 0.8201885233273107
+        },
+        {
+          "heldout": 6,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": false,
+          "val_far": 0.7563342997604942,
+          "meta_train_events": 1710,
+          "meta_positive": 855,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.6493734861681347,
+          "meta_success": false,
+          "meta_far": 0.0,
+          "meta_auc": 0.7106436145447429
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "folds": 7,
+      "base": {
+        "sensitivity": 0.2857142857142857,
+        "fpr_mean": 0.029756738661442707,
+        "auc": 0.7861410912595399
+      },
+      "meta": {
+        "sensitivity": 0.7142857142857143,
+        "fpr_mean": 2.6880253924169906,
+        "auc": 0.828418870488911
+      },
+      "folds_detail": [
+        {
+          "heldout": 0,
+          "val_fold": 1,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 2.4301336573511545,
+          "meta_train_events": 1794,
+          "meta_positive": 897,
+          "base_success": false,
+          "base_far": 0.20829717063009895,
+          "base_auc": 0.6535494591224569,
+          "meta_success": true,
+          "meta_far": 4.825551119597292,
+          "meta_auc": 0.6892047518989385
+        },
+        {
+          "heldout": 1,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 6.804374240583232,
+          "meta_train_events": 1792,
+          "meta_positive": 896,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.7409726320661922,
+          "meta_success": true,
+          "meta_far": 1.5275125846207256,
+          "meta_auc": 0.7986562260924351
+        },
+        {
+          "heldout": 2,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 3.679916681131748,
+          "meta_train_events": 1792,
+          "meta_positive": 896,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.8050301838029663,
+          "meta_success": false,
+          "meta_far": 0.27772956084013195,
+          "meta_auc": 0.8508660404893698
+        },
+        {
+          "heldout": 3,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 17.32338135740323,
+          "meta_train_events": 1794,
+          "meta_positive": 897,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.5662311091539564,
+          "meta_success": false,
+          "meta_far": 8.852629751779205,
+          "meta_auc": 0.5634314201758566
+        },
+        {
+          "heldout": 4,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 3.471619510501649,
+          "meta_train_events": 1794,
+          "meta_positive": 897,
+          "base_success": true,
+          "base_far": 0.0,
+          "base_auc": 0.9370400702815261,
+          "meta_success": true,
+          "meta_far": 2.3607012671411214,
+          "meta_auc": 0.9860721006961232
+        },
+        {
+          "heldout": 5,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 3.610484290921715,
+          "meta_train_events": 1792,
+          "meta_positive": 896,
+          "base_success": false,
+          "base_far": 0.0,
+          "base_auc": 0.9680185410197562,
+          "meta_success": true,
+          "meta_far": 0.27772956084013195,
+          "meta_auc": 0.9974393591647541
+        },
+        {
+          "heldout": 6,
+          "val_fold": 0,
+          "threshold": 0.9,
+          "val_sn": true,
+          "val_far": 3.055025169241451,
+          "meta_train_events": 1794,
+          "meta_positive": 897,
+          "base_success": true,
+          "base_far": 0.0,
+          "base_auc": 0.8321456433699252,
+          "meta_success": true,
+          "meta_far": 0.6943239021003298,
+          "meta_auc": 0.9132621949049
+        }
+      ]
+    }
+  ],
+  "overall": {
+    "folds": 14,
+    "base_sn": 0.14285714285714285,
+    "meta_sn": 0.35714285714285715,
+    "base_fpr": 0.10942015680078314,
+    "meta_fpr": 1.7951120821370758,
+    "base_auc": 0.7237200158163979,
+    "meta_auc": 0.7620839569911213
+  }
+}

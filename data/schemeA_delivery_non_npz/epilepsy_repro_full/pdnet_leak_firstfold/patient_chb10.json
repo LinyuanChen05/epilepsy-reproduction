@@ -1,0 +1,27 @@
+{
+  "patient": "chb10",
+  "n_seizures": 1,
+  "interictal_hours": 28.805,
+  "folds": [
+    {
+      "heldout": 0,
+      "onset": 63933.0,
+      "end": 63968.0,
+      "apt": 3600.0,
+      "sop": 3600,
+      "auc": 0.8499173063339194,
+      "predicted": false,
+      "lead": NaN,
+      "far": 0.0,
+      "twi": 0.0,
+      "alarms": 0,
+      "false_alarms": 0,
+      "inter_hours": 28.805,
+      "det_success": false,
+      "det_latency": NaN,
+      "det_far": 0.0,
+      "train_windows": 90041,
+      "test_windows": 90041
+    }
+  ]
+}

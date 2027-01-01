@@ -1,0 +1,30 @@
+# 循环时间平移随机基线检验（同一后处理报警流、固定 false 分母）
+
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyA_immediate` scope=fold: 观测 38/87，随机期望 45.95，单侧优于随机 p=0.986007（最小分辨率 0.0004998），劣于随机单侧 p=0.02849；观测 FAR=0.3805/h、零分布均值 FAR=0.3404/h；匹配 FAR 子集 n=2000 时 p=0.9860069965017492
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyA_immediate` scope=patient: 观测 38/87，随机期望 46.13，单侧优于随机 p=0.970015（最小分辨率 0.0004998），劣于随机单侧 p=0.04898；观测 FAR=0.3805/h、零分布均值 FAR=0.3402/h；匹配 FAR 子集 n=2000 时 p=0.9700149925037481
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyB_confirmed` scope=fold: 观测 34/87，随机期望 43.21，单侧优于随机 p=0.999（最小分辨率 0.0004998），劣于随机单侧 p=0.002499；观测 FAR=1.0726/h、零分布均值 FAR=1.1466/h；匹配 FAR 子集 n=2000 时 p=0.999000499750125
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyB_confirmed` scope=patient: 观测 34/87，随机期望 43.26，单侧优于随机 p=0.998001（最小分辨率 0.0004998），劣于随机单侧 p=0.003998；观测 FAR=1.0726/h、零分布均值 FAR=1.1470/h；匹配 FAR 子集 n=2000 时 p=0.9980009995002499
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate` scope=fold: 观测 44/87，随机期望 49.77，单侧优于随机 p=0.950025（最小分辨率 0.0004998），劣于随机单侧 p=0.08446；观测 FAR=0.4316/h、零分布均值 FAR=0.3939/h；匹配 FAR 子集 n=2000 时 p=0.9500249875062469
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate` scope=patient: 观测 44/87，随机期望 50.00，单侧优于随机 p=0.934533（最小分辨率 0.0004998），劣于随机单侧 p=0.09845；观测 FAR=0.4316/h、零分布均值 FAR=0.3935/h；匹配 FAR 子集 n=2000 时 p=0.9345327336331835
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyB_confirmed` scope=fold: 观测 43/87，随机期望 53.34，单侧优于随机 p=0.999（最小分辨率 0.0004998），劣于随机单侧 p=0.001499；观测 FAR=1.6013/h、零分布均值 FAR=1.6858/h；匹配 FAR 子集 n=2000 时 p=0.999000499750125
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyB_confirmed` scope=patient: 观测 43/87，随机期望 53.30，单侧优于随机 p=0.997501（最小分辨率 0.0004998），劣于随机单侧 p=0.005997；观测 FAR=1.6013/h、零分布均值 FAR=1.6882/h；匹配 FAR 子集 n=2000 时 p=0.9975012493753124
+- `hetero_saved_mmcd_confidence_c_0.15_policyA_immediate` scope=fold: 观测 38/87，随机期望 45.95，单侧优于随机 p=0.986007（最小分辨率 0.0004998），劣于随机单侧 p=0.02849；观测 FAR=0.3805/h、零分布均值 FAR=0.3404/h；匹配 FAR 子集 n=2000 时 p=0.9860069965017492
+- `hetero_saved_mmcd_confidence_c_0.15_policyA_immediate` scope=patient: 观测 38/87，随机期望 46.13，单侧优于随机 p=0.970015（最小分辨率 0.0004998），劣于随机单侧 p=0.04898；观测 FAR=0.3805/h、零分布均值 FAR=0.3402/h；匹配 FAR 子集 n=2000 时 p=0.9700149925037481
+- `hetero_saved_mmcd_confidence_c_0.15_policyB_confirmed` scope=fold: 观测 34/87，随机期望 43.21，单侧优于随机 p=0.999（最小分辨率 0.0004998），劣于随机单侧 p=0.002499；观测 FAR=1.0726/h、零分布均值 FAR=1.1466/h；匹配 FAR 子集 n=2000 时 p=0.999000499750125
+- `hetero_saved_mmcd_confidence_c_0.15_policyB_confirmed` scope=patient: 观测 34/87，随机期望 43.26，单侧优于随机 p=0.998001（最小分辨率 0.0004998），劣于随机单侧 p=0.003998；观测 FAR=1.0726/h、零分布均值 FAR=1.1470/h；匹配 FAR 子集 n=2000 时 p=0.9980009995002499
+- `hetero_saved_mmcd_fixed_gate_policyA_immediate` scope=fold: 观测 44/87，随机期望 49.77，单侧优于随机 p=0.950025（最小分辨率 0.0004998），劣于随机单侧 p=0.08446；观测 FAR=0.4316/h、零分布均值 FAR=0.3939/h；匹配 FAR 子集 n=2000 时 p=0.9500249875062469
+- `hetero_saved_mmcd_fixed_gate_policyA_immediate` scope=patient: 观测 44/87，随机期望 50.00，单侧优于随机 p=0.934533（最小分辨率 0.0004998），劣于随机单侧 p=0.09845；观测 FAR=0.4316/h、零分布均值 FAR=0.3935/h；匹配 FAR 子集 n=2000 时 p=0.9345327336331835
+- `hetero_saved_mmcd_fixed_gate_policyB_confirmed` scope=fold: 观测 43/87，随机期望 53.34，单侧优于随机 p=0.999（最小分辨率 0.0004998），劣于随机单侧 p=0.001499；观测 FAR=1.6013/h、零分布均值 FAR=1.6858/h；匹配 FAR 子集 n=2000 时 p=0.999000499750125
+- `hetero_saved_mmcd_fixed_gate_policyB_confirmed` scope=patient: 观测 43/87，随机期望 53.30，单侧优于随机 p=0.997501（最小分辨率 0.0004998），劣于随机单侧 p=0.005997；观测 FAR=1.6013/h、零分布均值 FAR=1.6882/h；匹配 FAR 子集 n=2000 时 p=0.9975012493753124
+- `pdnet_det_clean_unseen` scope=fold: 观测 29/32，随机期望 6.01，单侧优于随机 p=<=0.0004998（最小分辨率 0.0004998），劣于随机单侧 p=1；观测 FAR=5.6474/h、零分布均值 FAR=6.1091/h；匹配 FAR 子集 n=2000 时 p=0.0004997501249375312
+- `pdnet_det_clean_unseen` scope=patient: 观测 29/32，随机期望 6.00，单侧优于随机 p=<=0.0004998（最小分辨率 0.0004998），劣于随机单侧 p=1；观测 FAR=5.6474/h、零分布均值 FAR=6.1100/h；匹配 FAR 子集 n=2000 时 p=0.0004997501249375312
+- `pdnet_pred_event_dedup_fixed` scope=fold: 观测 8/33，随机期望 7.58，单侧优于随机 p=0.51974（最小分辨率 0.0004998），劣于随机单侧 p=0.7236；观测 FAR=0.7116/h、零分布均值 FAR=0.7783/h；匹配 FAR 子集 n=1849 时 p=0.5318918918918919
+- `pdnet_pred_event_dedup_fixed` scope=patient: 观测 8/33，随机期望 7.49，单侧优于随机 p=0.490255（最小分辨率 0.0004998），劣于随机单侧 p=0.7591；观测 FAR=0.7116/h、零分布均值 FAR=0.7790/h；匹配 FAR 子集 n=1651 时 p=0.4812348668280872
+- `repnet_orig_repnet_causal_mmcd_seg_reset` scope=fold: 观测 51/97，随机期望 31.52，单侧优于随机 p=<=0.0004998（最小分辨率 0.0004998），劣于随机单侧 p=1；观测 FAR=0.0000/h、零分布均值 FAR=0.2954/h；匹配 FAR 子集 n=0 时 p=None
+- `repnet_orig_repnet_causal_mmcd_seg_reset` scope=patient: 观测 51/97，随机期望 31.43，单侧优于随机 p=<=0.0004998（最小分辨率 0.0004998），劣于随机单侧 p=1；观测 FAR=0.0000/h、零分布均值 FAR=0.2942/h；匹配 FAR 子集 n=0 时 p=None
+- `repnet_orig_repnet_saved_mmcd` scope=fold: 观测 50/97，随机期望 31.70，单侧优于随机 p=<=0.0004998（最小分辨率 0.0004998），劣于随机单侧 p=1；观测 FAR=0.0065/h、零分布均值 FAR=0.2998/h；匹配 FAR 子集 n=0 时 p=None
+- `repnet_orig_repnet_saved_mmcd` scope=patient: 观测 50/97，随机期望 31.61，单侧优于随机 p=<=0.0004998（最小分辨率 0.0004998），劣于随机单侧 p=1；观测 FAR=0.0065/h、零分布均值 FAR=0.2985/h；匹配 FAR 子集 n=1 时 p=None
+- `repnet_strict_v2_repnet_causal_mmcd_seg_reset` scope=fold: 观测 46/97，随机期望 49.61，单侧优于随机 p=0.825587（最小分辨率 0.0004998），劣于随机单侧 p=0.2349；观测 FAR=0.2063/h、零分布均值 FAR=0.1824/h；匹配 FAR 子集 n=2000 时 p=0.8255872063968016
+- `repnet_strict_v2_repnet_causal_mmcd_seg_reset` scope=patient: 观测 46/97，随机期望 49.68，单侧优于随机 p=0.804598（最小分辨率 0.0004998），劣于随机单侧 p=0.2539；观测 FAR=0.2063/h、零分布均值 FAR=0.1828/h；匹配 FAR 子集 n=2000 时 p=0.8045977011494253
+- `repnet_strict_v2_repnet_saved_mmcd` scope=fold: 观测 46/97，随机期望 49.61，单侧优于随机 p=0.825587（最小分辨率 0.0004998），劣于随机单侧 p=0.2349；观测 FAR=0.2063/h、零分布均值 FAR=0.1824/h；匹配 FAR 子集 n=2000 时 p=0.8255872063968016
+- `repnet_strict_v2_repnet_saved_mmcd` scope=patient: 观测 46/97，随机期望 49.68，单侧优于随机 p=0.804598（最小分辨率 0.0004998），劣于随机单侧 p=0.2539；观测 FAR=0.2063/h、零分布均值 FAR=0.1828/h；匹配 FAR 子集 n=2000 时 p=0.8045977011494253

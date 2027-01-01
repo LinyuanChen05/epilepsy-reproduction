@@ -1,0 +1,205 @@
+[P0] 癫痫预警脑机接口算法训练与部署
+[P1] 最终系统报告：RepNet-MMCD 预测、PDNet 检测与异构 two-stage 集成
+[P2] 课程项目：算法复现 30% + 模型训练 40% + 性能调优 30%
+[P3] 报告日期：2026-12-29
+[P4] 摘要
+[P5] 本项目在 CHB-MIT 头皮 EEG 数据库上复现 RepNet-MMCD 与 PDNet，并构建一个异构 RepNet–PDNet two-stage 系统。本报告统一区分论文原生 PDNet、异构两阶段系统、PDNet 原生两阶段离线回放和探索性 confirmation gate 四类结果，所有数字来自当前服务器保存的 JSON、NPZ 与汇总文件，保留负结果且未对数字做任何调整。
+[P6] RepNet-MMCD 在 18 个病人、93 个 held-out fold 上原协议取得 Sn 89.25%、FPR 0.0353/h、AUC 0.9586；严格复验（文件级 interictal 划分 + 因果 MMCD）后 Sn 仍为 89.25%（83/93），但 FPR 为 1.1543/h、AUC 为 0.9196，说明原协议的 FPR/AUC 偏乐观。论文报告为 93.1%、0.033/h、0.950。PDNet 检测在 20 个病人、101 个 fold 上取得事件级 Sn 97.03%、latency 3.95 s、事件级 FAR 2.5052/h；窗口级 FAR 为 36.7997/h，只作为事件分组前的参考。论文的 detector alone 为 99.0%、3.01/h、2.34 s，two-stage 为 99.0%、0.43/h、3.52 s，二者不能混为同一个对比对象。PDNet prediction 未复现：最佳完整结果为 Sn 29.70%、FAR 5.844/h、AUC 0.7513。
+[P7] PDNet 原生 two-stage 离线回放得到 early Sn 29.70%、rescue Sn 67.33%、combined Sn 97.03%；combined 等于检测事件敏感度，说明上限由检测补救决定。严格复验后的异构 RepNet–PDNet 系统在 17 个共同病人、84 个 fold 上取得严格 early Sn 86.90%、FPR 0.1332/h、37 次假警报、latency 4.42 s；加入发作内 detection fallback 后 combined Sn 为 96.43%（rescue 9.52%，fallback FPR 35.3052/h）；confidence gate c=0.15 下 two-stage Sn 为 83.33%、FA 31、latency 4.43 s、detector_fraction 7.46%。confirmation gate 的两折 pilot 未能在 13 折上推广，已作为负结果停止。 同 FAR 的泊松随机预测器检验显示：RepNet-MMCD 严格复验 prediction（83/93 对随机期望 40.78，p=5.32×10⁻²⁰）和 PDNet 事件级 detection（98/101 对随机期望 8.52，p=3.71×10⁻¹³²）显著优于随机；PDNet prediction 在报告平均 FAR 口径下不优于随机（30/101 对随机期望 89.59，p=1.00）。 两项消融显示：不滤波仅把 prediction Sn 提到 30.69% 并降低 AUC/detection；30 min preictal 标签把 Sn 提到 72.28% 但 FAR 升到 211.936/h，AUC 0.7253，且两者在同 FAR 随机预测器下均不占优。 按论文方法（ResConv + Eq.9 GFL + alpha 正样本比例 + epoch 检测重采样）尝试复现，但未能成功复现：101 折 prediction 0/101、AUC 0.7056，detection 事件级 FAR 10.7246/h。
+[P8] 关键词：癫痫预测；癫痫检测；CHB-MIT；RepNet-MMCD；PDNet；MCD/MMCD；两阶段系统；异构集成；负结果
+[P9] 目录
+[P10] 1 项目背景与任务
+[P11] 2 数据与预处理
+[P12] 3 RepNet-MMCD 复现
+[P13] 4 PDNet 复现与原生 two-stage 回放
+[P14] 5 性能调优与负消融
+[P15] 6 异构 RepNet–PDNet two-stage 系统
+[P16] 7 结论、局限与下一步
+[P17] 8 部署与可复现性
+[P18] 附录 A 主要运行命令
+[P19] 附录 B 代码与结果文件
+[P20] 参考文献
+[P21] 1 项目背景与任务
+[P22] 癫痫是一种常见的慢性神经系统疾病，可由脑内神经元异常放电引起，全球约 1% 人口受到影响。头皮 EEG 能连续反映脑状态变化，因此是癫痫预测与检测的重要信号。本项目按照课程要求完成算法复现、模型训练和性能调优，并给出真实、可核对的实验数字。
+[P23] 算法复现：数据管道、网络结构、损失函数、训练协议、后处理和评价指标。
+[P24] 模型训练：RepNet 18 个病人、93 个 fold；PDNet 20 个病人、101 个 fold。
+[P25] 性能调优：阈值、MCD/MMCD、网络宽度、alpha、epoch、长 preictal、detection 预训练、two-stage 门控和 confirmation gate 负探索。
+[P26] 本报告的核心原则是：论文结果、复现结果、异构集成结果和负结果分开表述；不以论文的 99.0%/0.43/h/3.52 s 代替本项目结果。
+[P27] 2 数据与预处理
+[P28] 2.1 数据审计
+[P29] RepNet 的发作合并采用同一 EDF 文件内间隔小于 30 min 合并，不跨文件合并。PDNet 按论文定义保留发作前后 2 h 之外的 interictal 窗口；最后 5 min 作为 labeled preictal，其余 preictal 作为 unlabeled。当前审计结果为：
+[P30] 表 1 数据审计与评估范围
+[TABLE 0 body#31] rows=4
+   数据集/项目 | 病人 | 发作/fold | 间期数据 | 说明
+   RepNet 当前摘要 | 18 | 93/105 | 308.58 h | 论文为87次发作；当前公开摘要为93/105次；不能直接按发作数对齐
+   PDNet 当前摘要 | 20 | 101/110 | — | 论文报告98次发作；当前公开摘要为101/110次；101个held-out fold
+   异构 two-stage 共同集合 | 17 | 84 | — | 两模型病人交集
+[P33] 2.2 预处理与标签
+[P34] RepNet 使用 22 个双极导联、原始 EEG 和不重叠 15 s 窗口；预训练/预测标签以 [onset−35 min, onset−5 min] 为 preictal，SPH=5 min、SOP=30 min，MCD T=5、MMCD D=2，后处理采用 120 s/150 s 窗口和阈值 0.1、k=8/n=10。 主训练保存概率文件，89.25% 主结果由 sweep_repnet.py 以 threshold=0.1、k=8、n=10、mode=mmcd 固化。PDNet 使用 16 个双极导联、0.5–45 Hz 十阶 Butterworth 滤波和 2 s 窗口（16×512）；发作前后 2 h 内样本不进入 interictal，最后 5 min 为 labeled preictal，其余 preictal 为 unlabeled。
+[P35] 两模型均采用病人特异的 leave-one-seizure-out 交叉验证：每次留出一个发作，其余发作用于训练，不同病人之间不共享模型。RepNet 与 PDNet 的输入协议不同，不能共享权重；异构集成按全局时间轴对齐。
+[P36] 3 RepNet-MMCD 复现
+[P37] 3.1 网络与训练协议
+[P38] RepNet 按论文 Table II 实现：Stem 为 21×1 Conv、stride 10×1、16 通道、LayerNorm(16)；随后为 Stage 1/2/3 的 Reparam Block 与 Downsample；最后 GAP + Linear(64,2)。Reparam Block 训练时并联 3×3 depthwise、5×5 depthwise 和 identity 路径，推理时融合为单个 5×5 depthwise 卷积。训练使用 AdamW，主 lr=0.004，分类层 lr=0.0003，batch=128，40 epoch，patience=10。
+[P39] 3.2 主要结果
+[P40] 原论文 RepNet-MMCD 使用的协议：CHB-MIT 中 18 个病人、87 次发作（论文排除 chb12、chb15 以及 chb04、chb06、chb07）；15 s 非重叠窗口；SIH 为发作前后 4 h，preictal 为 onset 前 35 min 到 onset 前 5 min（30 min preictal，SPH=5 min），SOP=30 min；病人特异 leave-one-seizure-out；网络为 RepNet Table II + Reparam 融合 + MCD T=5 / MMCD D=2；报告结果为 Sn 93.1%、FPR 0.033/h、AUC 0.950。
+[P41] 本项目原协议结果：使用当前公开摘要 18 个病人、93/105 次发作、308.58 h 间期数据；主结果在保存概率上用 threshold=0.1、k=8/n=10、120 s/150 s 后处理固化，得到 Sn 89.25%、FPR 0.0353/h、AUC 0.9586，随机预测器检验 p=8.81×10⁻¹³⁴。但原协议中训练与测试共享同一批 interictal 窗口，且 MMCD 采用离线成对块平均（会用到未来窗口），因此 0.0353/h 与 0.9586 偏乐观；它也不是论文 87 次发作的数据版本。
+[P42] 严格复验（新建 repnet_strict_causal.py：文件级 interictal 划分 + 因果 MMCD）仍取得 Sn 89.25%（83/93），但 FPR 为 1.1543/h、AUC 为 0.9196；论文为 93.1%/0.033/h/0.950。Sn 比论文低约 3.9 个百分点，严格复验的 FPR 明显更差、AUC 也更低，说明原协议的 FPR/AUC 依赖协议漏洞。
+[P43] 表 2 RepNet-MMCD 原协议与严格复验结果
+[TABLE 1 body#44] rows=4
+   指标 | 原协议 | 严格复验 | 论文
+   Sn | 89.25% | 89.25% | 93.1%
+   FPR | 0.0353/h | 1.1543/h | 0.033/h
+   AUC | 0.9586 | 0.9196 | 0.950
+[P46] 3.3 网络宽度消融
+[P47] 表 3 严格协议下 RepNet 网络宽度消融
+[TABLE 2 body#48] rows=4
+   配置 | 参数量 | Sn | FPR 均值 | 总 FA | AUC | 预测/总
+   窄 8/16/32 | 45,162 | 88.17% | 1.1767/h | 90 | 0.9156 | 82/93
+   基线 16/32/64 | 175,570 | 89.25% | 1.1543/h | 86 | 0.9196 | 83/93
+   宽 32/64/128 | 692,130 | 88.17% | 1.0071/h | 80 | 0.9309 | 82/93
+[P50] 严格协议下，窄模型 8/16/32（45,162 参数）为 Sn 88.17%、FPR 1.1767/h、AUC 0.9156（82/93）；基线 16/32/64（175,570 参数）为 Sn 89.25%、FPR 1.1543/h、AUC 0.9196（83/93）；宽模型 32/64/128（692,130 参数）为 Sn 88.17%、FPR 1.0071/h、AUC 0.9309（82/93）。基线 Sn 最高；宽模型 FPR 最低、AUC 最高，但参数量约为基线 3.9 倍且 Sn 低约 1.08 个百分点；窄模型减参 74.3%，但 Sn 低约 1.08 个百分点且 FPR/AUC 不优于基线。严格协议下不再有“基线全面最优”的结论：基线在 Sn 上最优，宽模型在 AUC/FPR 上更优。
+[P51] 3.4 已知协议局限
+[P52] 严格复验已完成：在新建的 repnet_strict_causal.py 中采用文件级 interictal 训练/测试隔离，并使用因果 MMCD（只平均当前和之前 D-1 个窗口）。18 个病人、93 折在阈值 0.1、k=8/n=10 下取得 Sn 89.25%（83/93）、FPR 1.1543/h、AUC 0.9196。与旧协议 89.25%/0.0353/h/0.9586 相比，Sn 不变，但 FPR 升至约 32.7 倍、AUC 下降 0.0390，说明旧协议的 FPR 与 AUC 依赖 interictal 重叠和非因果 MMCD，偏乐观。chb08 因文件级切分后无可用训练 interictal，使用确定性的窗口级严格回退；其测试间期小时数较小，单病人 FPR 14.1176/h 方差较大。严格结果才是后续应引用的 RepNet 主结果。
+[P53] 4 PDNet 复现与原生 two-stage 回放
+[P54] 4.1 网络与训练
+[P55] PDNet 输入为 16 导联×512 点（2 s、256 Hz）。共享主干为分组 1D 卷积；prediction head 使用 focal loss 与 temporal-ensemble MSE 项，detection head 使用 11 类 continuous state labels（CSL）和高斯 focal loss，两头以论文联合损失共同训练。事件级检测评估将连续 4/5/6 类窗口合并为检测事件：窗口间隔不超过 2 s 合并，事件间隔小于 30 s 再合并。
+[P56] 4.2 Detection 结果与论文对比
+[P57] 表 4 PDNet detection 结果与论文对比
+[TABLE 3 body#58] rows=6
+   口径 | Sn | Latency | FAR | 说明
+   本项目 detection（事件级） | 97.03% | 3.95 s | 2.5052/h | 20 病人、101 fold；10,842 个 false events
+   本项目 detection（窗口级） | — | — | 36.7997/h | 仅作旧口径参考，不能直接与论文比较
+   论文 detector alone | 99.0% | 2.34 s | 3.01/h | 论文单独检测器
+   论文 two-stage | 99.0% | 3.52 s | 0.43/h | 由 predictor 门控 detector，非同一任务
+   本项目新变体（ResConv + Eq.9 GFL + alpha 比例 + epoch 重采样） | 96.04% | 3.06 s | 10.7246/h | 窗口级 FAR 102.2986/h；尝试论文方法复现，未成功
+[P60] 本项目事件级检测 Sn 97.03%、latency 3.95 s，接近论文的 99.0%/2.34 s；事件级 FAR 2.5052/h 低于论文 detector alone 的 3.01/h，但高于论文 two-stage 的 0.43/h。两者任务口径不同，不能把 2.5052/h 直接写成“论文 0.43/h 的 5.8 倍”；准确说法是“检测器单独运行 FAR 低于论文单独检测器，但距离论文 two-stage 的门控后 FAR 仍有明显差距”。 新变体（ResConv + Eq.9 GFL + alpha 正样本比例 + epoch 检测重采样）按论文方法尝试复现后，事件级 detection 为 Sn 96.04%、latency 3.06 s、事件级 FAR 10.7246/h（窗口级 FAR 102.2986/h）；虽然延迟略短，但 FAR 明显恶化，未能成功复现。
+[P61] 4.3 Prediction 失败与诊断
+[P62] PDNet prediction 是当前最大未解决问题：最佳完整模型仅 Sn 29.70%、FAR 5.844/h、AUC 0.7513（30/101），远低于论文 prediction alone 的 95.0%、0.006/h。原因不是单一 bug：chb04 在论文 Table I 与当前公开 summary 中均为 4 次发作（22 是年龄），但每次只有最后 5 分钟有正标签，正样本极稀少；每折正样本不足；跨发作泛化差，泄漏测试说明模型能拟合但正常 LOSO 泛化失败；无官方代码，Table II 的 1D 分组卷积、ResConv 残差和 Gaussian focal loss 仍有实现歧义。 已新建 pdnet_full_resconv_gfl.py，在 DetectionHead 中加入显式 ResConv 残差 shortcut，将 Gaussian focal loss 改为论文 Eq.9 的分段形式，并使用训练集正样本比例 alpha 与每个 epoch 的 detection 负样本全局重采样；Shared stem 保持当前默认分组 1D 卷积。这是按论文方法（ResConv + Eq.9 GFL + alpha 正样本比例 + epoch 检测重采样）进行的复现尝试，但未能成功复现：101 折 prediction 为 0/101、AUC 0.7056；detection 事件级 Sn 96.04%、FAR 10.7246/h、窗口级 FAR 102.2986/h、latency 3.06 s。新变体不替换主结果。
+[P63] 表 5 PDNet prediction 主要结果与变体
+[TABLE 4 body#64] rows=6
+   Prediction 变体 | Sn | FAR | AUC | 说明
+   主运行 alpha=0.9, 30 epoch | 29.70% | 5.844/h | 0.7513 | 最佳完整结果，30/101
+   auto6 | 0/101 @0.5 | — | 0.6558 | 负结果
+   auto10 | 0/101 @0.5 | — | 0.6754 | 负结果
+   auto30 | 0/101 @0.5 | — | 0.7081 | 逐病人最佳阈值扫描 9.90%，10/101
+   新变体 ResConv+Eq.9 GFL+alpha比例+epoch重采样 | 0/101 @0.5 | — | 0.7056 | 尝试论文方法，未成功复现
+[P66] 4.4 PDNet 原生 two-stage 离线回放
+[P67] 使用同一 101 折已保存的 prediction 与 detection 概率，不重新训练，分别评估 early 与 ictal rescue。严格 early 要求 PDNet preictal alarm 后由 PDNet detection 确认；rescue 允许 early 失败时由 held-out seizure 内 detection 补救。
+[P68] 表 6 PDNet 原生 two-stage 离线回放（101 折）
+[TABLE 5 body#69] rows=3
+   配置 | Early Sn | Rescue Sn | Combined Sn | Early FPR | Fallback FPR | Latency
+   raw both | 29.70% | 67.33% | 97.03% | 1.9891/h | 2.5052/h | 2.70/5.10 s
+   fallback gate p≥0.70/min1 | 29.70% | 37.62% | 67.33% | 1.9891/h | 0.0349/h | 2.70/23.74 s
+[P71] raw combined 97.03% 恰好等于 detection 事件级敏感度，因为检测器漏掉的 3 折无法靠 early confirmation 恢复；combined 的提升主要来自 detection-only rescue，而不是 prediction 的贡献。该结果不是重新训练的端到端模型结果；early latency 为发作后确认延迟，不是提前预警提前量。
+[P72] 若按论文 Fig.5 的 predictor-gated detector 规则对 pdnet_runs 已保存概率做离线协议回放（pdnet_paper_two_stage.py；不重新训练、不允许 detection-only rescue），101 折结果为：predictor Sn 44.55%、FAR 5.8440/h；detector-only Sn 97.03%、latency 4.37 s、FAR 3.7810/h；paper-style two-stage Sn 44.55%、FAR 1.4441/h、latency 10.89 s、detector_active_fraction 14.7%。predictor Sn 44.55% 包含 preictal 与 ictal prediction alarm，不等于此前 preictal-only 的 29.70%；two-stage Sn 与 predictor 相同，说明瓶颈仍在 predictor。该结果远低于论文 99.0%/0.43/h/3.52 s，只是协议诊断，不是论文 two-stage 的完整训练/推理复现。
+[P73] 4.5 Confirmation gate 额外探索（负结果）
+[P74] 表 7 Confirmation gate pilot 结果
+[TABLE 6 body#75] rows=4
+   实验 | Base Early/Rescue/Combined | Gate Early/Rescue/Combined | Base/Gate Fallback FPR | 结论
+   2 折 joint both | 0/100/100% | 0/100/100% | 1.0366 → 0.1595/h | 两折有希望，但 Stage1 为 0，无法验证 early
+   13 折 joint both | 15.38/69.23/84.62% | 7.69/61.54/69.23% | 2.3357 → 2.6230/h | 全面下降，负结果
+   13 折 frozen + rescue-only | 38.46/61.54/100% | 38.46/53.85/92.31% | 2.5550 → 2.3094/h | early 保住，但丢 1 折 rescue，收益不足
+[P77] pilot 的 base 为同一次 10/30 epoch 训练对照，不等同于主 PDNet 基线；即使采用最保守的冻结主干、early 保持 raw、只门控 rescue 的配置，仍以 1/13 的 combined 损失换取约 9.6% 的 fallback FPR 下降。该路线已停止，不进入主结果。
+[P78] 4.6 随机预测器基线检验
+[P79] 为检验模型是否显著优于随机报警，本报告使用同 FAR 的泊松随机预测器作为 baseline：目标窗口长度 T_i 内至少命中一次的概率为 p_i = 1 - exp(-λ T_i / 3600)，观测成功数 K 的显著性采用精确单侧 Poisson-binomial 检验 P(K_random ≥ K_observed)。预测任务以报告的平均 FPR/FAR 匹配 λ，检测任务使用事件级 pooled FAR；同时报告 pooled-rate 与逐折 rate 敏感性。
+[P80] 表 7A 随机预测器 baseline 与显著性检验
+[TABLE 7 body#81] rows=4
+   任务 | 观测成功 | 报告 FPR/FAR | 随机期望 | p 值（单侧） | 结论
+   RepNet-MMCD（严格复验） | 83/93 (89.3%) | 1.1543/h | 40.78 (43.9%) | 5.32×10⁻²⁰ | 显著优于随机
+   PDNet prediction | 30/101 (29.7%) | 5.844/h | 89.59 (88.7%) | 1.00 | 不优于随机（平均 FAR 口径）
+   PDNet detection（事件级） | 98/101 (97.0%) | 2.5052/h | 8.52 (8.4%) | 3.71×10⁻¹³² | 显著优于随机
+[P82] 注：RepNet 以严格复验 repnet_threshold_0.10.json 的平均患者 FPR=1.1543/h 匹配（原协议 0.0353/h 的结果不再用于随机检验）；PDNet prediction 以平均逐折 FAR=5.844/h 匹配；PDNet detection 以事件级 pooled FAR=2.5052/h 匹配。PDNet prediction 的 pooled-rate 敏感性随机期望为 68.13（67.5%），p=1.00；逐折 rate 敏感性随机期望为 20.64（20.4%），p=5.96×10⁻⁸，说明其 FAR 分布偏斜时结果依赖匹配口径，不能据此声称优于随机。折间并非完全独立，p 值用于 baseline 诊断。
+[P83] 4.7 预处理与标签消融
+[P84] 为检验 PDNet prediction 失败是否由预处理差异或标签定义造成，分别只改变一个因素并在全部 20 个病人、101 折上重训：raw16 保持 16 导联、2 s 窗口，仅去掉 0.5–45 Hz 滤波；longpre30 保持原滤波，仅把发作前最后 30 min 全标为 preictal（主运行为最后 5 min）。其他训练配置与主运行一致（joint、alpha=0.9、30 epoch、pred-threshold=0.5）。
+[P85] 表 7B PDNet prediction 预处理/标签消融（101 折）
+[TABLE 8 body#86] rows=4
+   配置 | Prediction Sn | FAR (/h) | AUC | Detection Sn | 随机 p（平均 FAR）
+   主运行：0.5–45 Hz，5 min 标签 | 29.70% | 5.844 | 0.7513 | 97.03% | 1.00
+   raw16：不滤波，5 min 标签 | 30.69% | 3.161 | 0.7162 | 88.75% | 1.00
+   longpre30：0.5–45 Hz，30 min 标签 | 72.28% | 211.936 | 0.7253 | 95.42% | 1.00
+[P87] 注：三组均为 101 折、prediction 阈值 0.5；随机 p 为报告平均 FAR 口径下“优于随机”的单侧检验结果。raw16 的逐折 rate 敏感性 p=9.25×10⁻⁴，但主口径 p=1.00；longpre30 的主口径与逐折 rate 口径 p 均为 1.00。
+[P88] 消融结论：raw16 使 prediction Sn 从 29.70% 略升到 30.69%、FAR 从 5.844/h 降到 3.161/h，但 AUC 从 0.7513 降到 0.7162，detection Sn 从 97.03% 降到 88.75%，且 prediction 在同 FAR 随机预测器下仍不占优；因此不滤波不是更好的整体方案。longpre30 把 prediction Sn 提高到 72.28%（73/101），但 FAR 急升到 211.936/h、AUC 降到 0.7253，同 FAR 随机预测器期望 100% 命中，p=1.00；标签扩张只把“多报”换成高敏感度，没有解决可靠性。两项消融说明该失败不是单一预处理或标签因素造成的，主结果仍采用 0.5–45 Hz、5 min 标签配置。
+[P89] 5 性能调优与负消融
+[P90] 表 8 主要负结果与消融
+[TABLE 9 body#91] rows=11
+   路线/实验 | 主要结果 | 结论
+   Detection pretraining | 只改善 detection，prediction 未稳定改善 | 负结果
+   Long preictal（30 min） | prediction 仍失败，FAR 未达可用 | 负结果
+   Temperature calibration | chb10 校准后仍不能形成稳定 early 命中 | 诊断性负结果
+   EWC / meta-calibration | RepNet base/meta Sn 52.38%/52.38%，AUC 0.8535/0.8566 | 负结果
+   RepNet event-level meta | 部分病人 Sn 上升但 AUC 下降或 FPR 升高 | 不稳定/负结果
+   PDNet prediction meta | base/meta Sn 14.29%/35.71%，FPR 0.1094→1.7951/h | 负结果
+   Context head（real/zero/random） | Stage B FA 3219/3220/3334 | 无稳定增益
+   Temporal GRU/Transformer | chb03 单折 AUC 0.5381，Sn 0，方差大 | 负结果
+   Learned confirmation gate | 早期 2 折看似改善，13 折 combined 下降 | 负结果，停止
+   PDNet ResConv + Eq.9 GFL + alpha 比例 + epoch 重采样 | Prediction 0/101，AUC 0.7056；detection event 96.04%，event FAR 10.7246/h | 尝试论文方法复现，未成功；不替换主结果
+[P93] 这些负消融说明：PDNet prediction 的瓶颈不是单一超参数；长 preictal 只增加 FAR；detection 预训练和 context head 主要改善 detection，不解决 prediction；学习门控可以消掉部分误报，但损失 Sn，不能替代固定 two-stage。
+[P94] 6 异构 RepNet–PDNet two-stage 系统
+[P95] 6.1 系统组成与协议
+[P96] 两个模型输入协议不同，不能共享权重。系统按全局时间轴对齐：RepNet 每 15 s 产生报警，PDNet 每 2 s 产生 detection；只有 RepNet 在 preictal 窗口报警后，PDNet 才在门控窗口内确认。严格 early 成功要求 RepNet preictal alarm 且 PDNet 在 onset 后、门控窗口内检测到 ictal；最终 early 假警报只保留 PDNet 也确认的 interictal 报警。
+[P97] 异构系统仅使用两模型共同的 17 个病人、84 个 held-out fold（RepNet 有 chb13 而 PDNet 没有；PDNet 有 chb04、chb06、chb07 而 RepNet 没有）。这里 two-stage FPR 是总误报数除以全部 fold 的间期小时之和，和 RepNet 主结果的逐病人/逐折 FPR 平均口径不同。
+[P98] 6.2 主要结果
+[P99] 表 9 异构 RepNet–PDNet two-stage 结果
+[TABLE 10 body#100] rows=6
+   系统口径 | Sn | FPR/FAR | FA | Latency/说明
+   Stage 1 RepNet prediction | 90.48% | 0.2665/h | 74 | 严格复验；共同 17 病人/84 fold
+   Stage 2 PDNet detection | 96.43% | — | — | 4.28 s
+   严格 early two-stage | 86.90% (73/84) | 0.1332/h | 37 | 4.42 s
+   Early + ictal fallback | 96.43% (81/84) | 35.3052/h | — | rescue 9.52%；rescue latency 3.00 s
+   Confidence gate c=0.15 | 83.33% (70/84) | — | 31 | 4.43 s；trigger 92.86%；detector_fraction 7.46%
+[P102] 严格复验后（17 个共同病人、84 折）：Stage 1 RepNet Sn 90.48%、FPR 0.2665/h、FA 74；Stage 2 PDNet detection Sn 96.43%、latency 4.28 s；严格 early two-stage Sn 86.90%（73/84）、FPR 0.1332/h、FA 74→37（PDNet 抑制 37 次）、latency 4.42 s。允许发作内 detection fallback 后 combined Sn 96.43%（81/84）、rescue 9.52%、fallback FPR 35.3052/h、rescue latency 3.00 s。confidence gate c=0.15 下 two-stage Sn 83.33%、FA 74→31、latency 4.43 s、trigger 338/364（92.86%）、detector_fraction 7.46%。严格复验的 two-stage FPR/FA 与旧协议不同，不能再引用旧的 0.0014/h、2 次 FA 或 0.0883/h 门控数；旧 p≥0.70/min1 门控没有在 strict_v2 上重跑，不作为新结论。
+[P103] 6.3 置信度门控调度
+[P104] 置信度门控定义为 uncertainty=0.5×(|base−mcd|+|mcd−mmcd|)，confidence=p_mmcd×max(0,1−unc_weight×uncertainty)。只有 confidence 达到阈值才激活 PDNet；trigger 统计全部 RepNet 报警的激活比例，detector_fraction 统计 PDNet 实际开启区间并集占测试时长比例。严格复验下 confidence threshold sweep 见下表：阈值升高会降低 FA、trigger 与 detector_fraction，但同时降低 two-stage Sn；c=0.25 是较高 Sn 与较低 FA 的折中，c=0.30/0.40 更偏向低 FA。c=0.20 及其它未跑点没有在 strict_v2 上重跑，不能沿用旧协议数字。
+[P105] 表 10A 严格协议 confidence gate 阈值 sweep（17 病人/84 折）
+[TABLE 11 body#106] rows=5
+   c | Two-stage Sn | FPR (/h) | FA | Latency | Trigger / detector_fraction
+   0.15 | 83.33% | 0.1116* | 31 | 4.43 s | 92.86% / 7.46%
+   0.25 | 79.76% | 0.0936 | 26 | 4.45 s | 82.42% / 6.56%
+   0.30 | 72.62% | 0.0468 | 13 | 4.46 s | 70.88% / 5.54%
+   0.40 | 71.43% | 0.0432 | 12 | 4.43 s | 65.38% / 5.12%
+[P107] 注：* c=0.15 的 FPR 由 31 次 FA 与共同 17 病人/84 折的间期小时推算；其余三项来自 two_stage_confidence_strict_c*.json。所有配置均使用 strict_v2 RepNet、同一 PDNet detection 与相同门控长度。
+[P108] 6.4 工程创新边界
+[P109] 本项目创新点应定位为工程集成、评测协议完善与负结果诊断，而不是新的 prediction 算法：一是把 RepNet-MMCD 与 PDNet 接成异构 two-stage 系统；二是在共同 17 病人、84 折上做公平评估；三是用 MCD/MMCD 不确定性控制 PDNet 激活与门控长度，并用 detector 实际开启时间量化计算量；四是给出固定门控、置信度门控、ictal fallback、检测概率门控和 confirmation gate 的系统消融。该结果不能写成 PDNet 论文 two-stage 99.0%、0.43/h、3.52 s 的复现，也不能声称显著降低算力。
+[P110] 7 结论、局限与下一步
+[P111] 7.1 结论
+[P112] RepNet-MMCD 严格复验：Sn 89.25%（83/93）比论文 93.1% 低约 3.9 个百分点；FPR 1.1543/h 明显高于论文 0.033/h，AUC 0.9196 低于 0.950；原协议 0.0353/h 与 0.9586 偏乐观。
+[P113] PDNet detection 事件级 Sn 97.03%、latency 3.95 s，接近论文；事件级 FAR 2.5052/h 低于论文 detector alone 3.01/h，但高于论文 two-stage 0.43/h。
+[P114] PDNet prediction 未复现：最佳完整 Sn 29.70%、FAR 5.844/h、AUC 0.7513；PDNet 原生 two-stage 回放 combined 97.03% 是 detection 上限。
+[P115] 严格复验后的异构 RepNet–PDNet：严格 early Sn 86.90%、FPR 0.1332/h、FA 37、latency 4.42 s；fallback combined 96.43%、rescue 9.52%、fallback FPR 35.3052/h；confidence gate c=0.15/0.25/0.30/0.40 下 two-stage Sn 分别为 83.33%/79.76%/72.62%/71.43%，FPR 为 0.1116*/0.0936/0.0468/0.0432/h；阈值升高降 FA 但损失 Sn，c=0.25 是折中点。
+[P116] confirmation gate 在 2 折上看似有效，但 13 折上 joint 与 frozen+rescue-only 均失败，已停止。
+[P117] 随机预测器检验显示严格复验 RepNet-MMCD 和 PDNet detection 显著优于同 FAR 泊松随机预测器（RepNet 严格 p=5.32×10⁻²⁰）；PDNet prediction 在报告平均 FAR 口径下不优于随机，进一步支持当前 prediction 失败结论。
+[P118] 预处理/标签消融完成：raw16 与 longpre30 均未解决 PDNet prediction 可靠性；longpre30 虽达 72.28% Sn，但 FAR 211.936/h、AUC 0.7253，在同 FAR 随机预测器下不占优。
+[P119] 尝试按论文方法（ResConv 残差、Eq.9 GFL、alpha 正样本比例、epoch 检测负样本重采样）复现，但未能成功复现：prediction 0/101、AUC 0.7056；detection 事件级 Sn 96.04%、FAR 10.7246/h，不替换主结果。
+[P120] 7.2 主要局限
+[P121] 第一，严格复验后 RepNet Sn 仍为 89.25%，但 FPR 为 1.1543/h、AUC 为 0.9196；旧协议 0.0353/h 与 0.9586 偏乐观，且 chb08 的窗口级回退使单病人 FPR 方差较大。第二，PDNet prediction 失败，导致论文原生 two-stage 99.0%/0.43/h/3.52 s 无法复现；combined 97.03% 只是 detection rescue 的上限。第三，PDNet 无官方代码，Table II 的分组卷积、ResConv 残差和 Gaussian focal loss 仍存在实现歧义；已按论文方法（ResConv 残差、Eq.9 GFL、alpha 正样本比例与 epoch 重采样）尝试复现，但未能成功：prediction 0/101、AUC 0.7056、detection event FAR 10.7246/h；当前公开数据版本与论文存在差异。第四，异构系统只在 17 个共同病人、84 折上评估；严格复验下 c=0.15 的 detector_fraction 为 7.46%，该结果依赖 strict RepNet；学习门控、context head、EWC、元认知等均未带来稳定增益。第五，部署工具只完成离线检查点与单 EDF 推理，尚无前瞻性或外部临床验证。
+[P122] 7.3 下一步
+[P123] 下一阶段将：（1）继续改进严格复验 RepNet 的 FPR（当前 1.1543/h）与 AUC；（2）对 ResConv、Eq.9 GFL、alpha 比例和 epoch 重采样做单变量拆分消融，判断新变体失败来源，并继续改进 PDNet prediction/detection FAR；（3）完成病人特异检查点与单 EDF 推理的部署验证；（4）整理最终报告、展示和代码包，确保论文原生结果、异构集成结果和负结果继续分开。
+[P124] 8 部署与可复现性
+[P125] 部署侧提供 RepNet 最终病人特异训练脚本、检查点保存/加载和单个 EDF 离线推理脚本；所有主结果、回放结果和负结果独立保存，避免把回放结果写成重新训练结果。代码包包含 32 个主要 Python 脚本，另含 6 个 legacy 脚本（共 38 个 .py 文件）、README、CODE_AND_RESULTS.md、ALL_COMMANDS.md、DATA_MANIFEST.md 和服务器数据打包脚本 PACKAGE_SERVER_DATA.sh。大型 EDF、int16 缓存、检查点和 NPZ 概率不放进代码仓库，按数据清单从服务器单独打包。 严格复验和因果推理使用独立新脚本 repnet_strict_causal.py、repnet_infer_causal.py、repnet_deploy_causal.py、repro_data_nofilter.py 和 pdnet_full_resconv_gfl.py，原 repnet_full.py、repnet_infer.py、repnet_deploy.py、repro_data.py 保持不变。 论文式离线门控回放脚本为 pdnet_paper_two_stage.py；重新训练+实时门控评估脚本为 pdnet_two_stage_repro.py。
+[P126] 附录 A 主要运行命令
+[P127] A.1 RepNet-MMCD 全量
+[P128] source ~/seizure-env/bin/activateulimit -n 65536CUDA_VISIBLE_DEVICES=2 nohup python repnet_full.py --protocol patient \  --out ~/simulation/epilepsy_repro_full/repnet_patient_runs \  > ~/repnet_full.log 2>&1 &python sweep_repnet.py \n  --root ~/simulation/epilepsy_repro_full/repnet_patient_runs \n  --threshold 0.1 --k 8 --n 10 --mode mmcd
+[P129] A.2 PDNet 全量
+[P130] CUDA_VISIBLE_DEVICES=2 nohup python pdnet_full.py --shard 0 --num-shards 2 --resume \  --alpha 0.9 --epochs 30 --pred-threshold 0.5 \  --out ~/simulation/epilepsy_repro_full/pdnet_runs > ~/pdnet_shard0.log 2>&1 &CUDA_VISIBLE_DEVICES=3 nohup python pdnet_full.py --shard 1 --num-shards 2 --resume \  --alpha 0.9 --epochs 30 --pred-threshold 0.5 \  --out ~/simulation/epilepsy_repro_full/pdnet_runs > ~/pdnet_shard1.log 2>&1 &
+[P131] A.3 Detection 事件级 FAR 与异构 two-stage
+[P132] python summarize_det_far.py --root ~/simulation/epilepsy_repro_full/pdnet_runs   --out ~/simulation/epilepsy_repro_full/pdnet_detection_far.json --event-gap 2 --refractory 30python two_stage_eval.py --repnet-root ~/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2   --pdnet-root ~/simulation/epilepsy_repro_full/pdnet_runs   --pred-threshold 0.1 --mode mmcd --k 8 --n 10 --gate-sec 3900   --out ~/simulation/epilepsy_repro_full/two_stage_results_strict.jsonpython two_stage_fallback.py --repnet-root ~/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2   --pdnet-root ~/simulation/epilepsy_repro_full/pdnet_runs   --pred-threshold 0.1 --k 8 --n 10 --gate-sec 3900 --fallback both   --out ~/simulation/epilepsy_repro_full/two_stage_fallback_strict.jsonpython two_stage_adaptive.py --repnet-root ~/simulation/epilepsy_repro_full/repnet_patient_runs_strict_v2   --pdnet-root ~/simulation/epilepsy_repro_full/pdnet_runs   --pred-threshold 0.1 --mode mmcd --k 8 --n 10 --gating confidence   --confidence-threshold 0.15 --unc-weight 2.0 --gate-min 600 --gate-max 3900   --out ~/simulation/epilepsy_repro_full/two_stage_confidence_strict_c015.json
+[P133] A.4 PDNet 原生 two-stage 回放
+[P134] python pdnet_native_two_stage.py --root ~/simulation/epilepsy_repro_full/pdnet_runs \  --fallback none --out ~/simulation/epilepsy_repro_full/pdnet_native_two_stage_none.jsonpython pdnet_native_two_stage.py --root ~/simulation/epilepsy_repro_full/pdnet_runs \  --fallback both --out ~/simulation/epilepsy_repro_full/pdnet_native_two_stage_both_corrected.jsonpython pdnet_native_two_stage.py --root ~/simulation/epilepsy_repro_full/pdnet_runs \  --fallback both --det-prob-threshold 0.70 --det-min-windows 1 \  --out ~/simulation/epilepsy_repro_full/pdnet_native_two_stage_gated_corrected.json
+[P135] 全部实验命令（包括宽度消融、auto alpha、长 preictal、detection 预训练、学习门控、context head、EWC、元认知、长时序上下文和 gate pilot）见 ALL_COMMANDS.md。
+[P136] 附录 B 代码与结果文件
+[P137] RepNet 结果：~/simulation/epilepsy_repro_full/repnet_patient_runs/、repnet_patient_runs_w8/、repnet_patient_runs_w32/。
+[P138] PDNet 主结果：~/simulation/epilepsy_repro_full/pdnet_runs/；变体：pdnet_runs_auto6/、auto10/、auto30/、predonly_mseall_auto10/。
+[P139] Detection 与异构 two-stage：pdnet_detection_far.json、two_stage_results.json、two_stage_fixed_adaptive.json、two_stage_confidence_v2_c*.json、two_stage_fallback*.json。 严格复验输出：two_stage_results_strict.json、two_stage_fallback_strict.json、two_stage_confidence_strict_c015.json。
+[P140] PDNet 原生 two-stage 回放：pdnet_native_two_stage_none.json、pdnet_native_two_stage_both_corrected.json、pdnet_native_two_stage_gated_corrected.json。
+[P141] 随机预测器基线：random_strict_v2.json（严格 RepNet）、random_predictor_baseline.json（主 PDNet）、random_raw16.json 与 random_longpre30.json（消融），含 p 值与逐折明细。
+[P142] Confirmation gate 负结果：pdnet_gate_e2e_pilot/、pdnet_gate_e2e_pilot2/、pdnet_gate_e2e_frozen_rescue/。
+[P143] 缓存与检查点：~/simulation/epilepsy_repro_full/repnet/、pdnet/、repnet_final/；原始数据：~/chb-mit/。
+[P144] 参考文献
+[P145] [1] S. Qiu, W. Wang, C. Zhou, X. Song, J. Yang, and H. Jiao, “A Two-Stage Prediction + Detection Framework for Real-Time Epileptic Seizure Monitoring,” IEEE Transactions on Instrumentation and Measurement, vol. 74, Art. no. 2524814, 2025. DOI: 10.1109/TIM.2025.3558236.
+[P146] [2] C. Li, Z. Deng, R. Song, X. Liu, R. Qian, and X. Chen, “EEG-Based Seizure Prediction via Model Uncertainty Learning,” IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 31, pp. 180–191, 2023. DOI: 10.1109/TNSRE.2022.3217929.
+[P147] [3] A. Shoeb and J. Guttag, “CHB-MIT Scalp EEG Database,” PhysioNet, 2010. DOI: 10.13026/C2K01R.
+[P148] [4] R. S. Fisher et al., “Epileptic Seizures and Epilepsy: Definitions Proposed by the International League Against Epilepsy (ILAE) and the International Bureau for Epilepsy (IBE),” Epilepsia, vol. 46, no. 4, pp. 470–472, 2005.
+[P149] [5] S. L. Moshé, E. Perucca, P. Ryvlin, and T. Tomson, “Epilepsy: New Advances,” The Lancet, vol. 385, no. 9971, pp. 884–898, 2015.
+[P150] [6] A. Yadollahpour and M. Jalilifar, “Seizure Prediction Methods: A Review of the Current Predicting Techniques,” Biomedical and Pharmacology Journal, vol. 7, no. 1, pp. 153–162, 2015.
+[P151] [7] H.-T. Shiao et al., “SVM-Based System for Prediction of Epileptic Seizures From iEEG Signal,” IEEE Transactions on Biomedical Engineering, vol. 64, no. 5, pp. 1011–1022, 2017.
+[P152] [8] A. R. Ozcan and S. Erturk, “Seizure Prediction in Scalp EEG Using 3D Convolutional Neural Networks With an Image-Based Approach,” IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 27, no. 11, pp. 2284–2293, 2019.

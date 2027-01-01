@@ -1,0 +1,128 @@
+{
+  "V2": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb03_34.npy",
+        "onset_sec": 1982.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_34.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_10.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_16.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_31.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.674886278896346
+  },
+  "current": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb03_34.npy",
+        "onset_sec": 1982.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_34.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_10.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_16.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_31.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.7073275540641313
+  },
+  "history": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0,
+    "details": [
+      {
+        "file": "chb03_34.npy",
+        "onset_sec": 1982.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb03_34.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_10.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_16.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb03_31.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.6970143549589858
+  }
+}

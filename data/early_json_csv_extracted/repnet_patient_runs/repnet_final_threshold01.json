@@ -1,0 +1,192 @@
+{
+  "threshold": 0.1,
+  "k": 8,
+  "n": 10,
+  "sensitivity": 0.8924731182795699,
+  "fpr_mean": 0.03525148631714892,
+  "auc_mean": 0.9585825384909378,
+  "predicted": 83,
+  "folds": 93,
+  "rows": [
+    {
+      "patient": "chb01",
+      "n_folds": 7,
+      "n_predicted": 7,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 1.0,
+      "interictal_hours": 14.329166666666667
+    },
+    {
+      "patient": "chb02",
+      "n_folds": 3,
+      "n_predicted": 3,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9893125428817724,
+      "interictal_hours": 23.883333333333333
+    },
+    {
+      "patient": "chb03",
+      "n_folds": 7,
+      "n_predicted": 6,
+      "sensitivity": 0.8571428571428571,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9997509642154734,
+      "interictal_hours": 21.933333333333334
+    },
+    {
+      "patient": "chb05",
+      "n_folds": 5,
+      "n_predicted": 5,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9988159561918355,
+      "interictal_hours": 14.425
+    },
+    {
+      "patient": "chb08",
+      "n_folds": 5,
+      "n_predicted": 4,
+      "sensitivity": 0.8,
+      "false_alarms": 1,
+      "fpr": 0.5714285714285714,
+      "auc": 0.9102107509670535,
+      "interictal_hours": 0.35
+    },
+    {
+      "patient": "chb09",
+      "n_folds": 4,
+      "n_predicted": 2,
+      "sensitivity": 0.5,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.834232071206861,
+      "interictal_hours": 48.5625
+    },
+    {
+      "patient": "chb10",
+      "n_folds": 7,
+      "n_predicted": 5,
+      "sensitivity": 0.7142857142857143,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.8657556629957919,
+      "interictal_hours": 21.9
+    },
+    {
+      "patient": "chb11",
+      "n_folds": 3,
+      "n_predicted": 2,
+      "sensitivity": 0.6666666666666666,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.7966922001807549,
+      "interictal_hours": 28.075
+    },
+    {
+      "patient": "chb13",
+      "n_folds": 9,
+      "n_predicted": 9,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 1.0,
+      "interictal_hours": 12.575
+    },
+    {
+      "patient": "chb14",
+      "n_folds": 7,
+      "n_predicted": 6,
+      "sensitivity": 0.8571428571428571,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9311150875444518,
+      "interictal_hours": 2.2083333333333335
+    },
+    {
+      "patient": "chb16",
+      "n_folds": 6,
+      "n_predicted": 5,
+      "sensitivity": 0.8333333333333334,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9564396764623009,
+      "interictal_hours": 5.633333333333334
+    },
+    {
+      "patient": "chb17",
+      "n_folds": 3,
+      "n_predicted": 3,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9999671615422253,
+      "interictal_hours": 7.108333333333333
+    },
+    {
+      "patient": "chb18",
+      "n_folds": 6,
+      "n_predicted": 6,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.9998587984684777,
+      "interictal_hours": 24.9625
+    },
+    {
+      "patient": "chb19",
+      "n_folds": 3,
+      "n_predicted": 3,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 0.999985840156608,
+      "interictal_hours": 23.079166666666666
+    },
+    {
+      "patient": "chb20",
+      "n_folds": 6,
+      "n_predicted": 6,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 1.0,
+      "interictal_hours": 10.775
+    },
+    {
+      "patient": "chb21",
+      "n_folds": 4,
+      "n_predicted": 4,
+      "sensitivity": 1.0,
+      "false_alarms": 1,
+      "fpr": 0.011551790527531768,
+      "auc": 0.9977341340849009,
+      "interictal_hours": 21.641666666666666
+    },
+    {
+      "patient": "chb22",
+      "n_folds": 3,
+      "n_predicted": 2,
+      "sensitivity": 0.6666666666666666,
+      "false_alarms": 2,
+      "fpr": 0.051546391752577324,
+      "auc": 0.9746148459383753,
+      "interictal_hours": 12.933333333333334
+    },
+    {
+      "patient": "chb23",
+      "n_folds": 5,
+      "n_predicted": 5,
+      "sensitivity": 1.0,
+      "false_alarms": 0,
+      "fpr": 0.0,
+      "auc": 1.0,
+      "interictal_hours": 14.204166666666667
+    }
+  ]
+}

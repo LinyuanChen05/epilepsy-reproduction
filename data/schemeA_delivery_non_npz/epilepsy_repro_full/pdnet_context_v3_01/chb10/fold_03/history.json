@@ -1,0 +1,104 @@
+{
+  "threshold": 0.81,
+  "validation": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.02562442183163737,
+    "details": [
+      {
+        "file": "chb10_31.npy",
+        "onset_sec": 3801.0,
+        "lead_sec": 239.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_31.npy",
+        "seconds": [
+          2942,
+          3440,
+          3562,
+          3568,
+          3818,
+          5090,
+          5522,
+          5736,
+          6020
+        ]
+      },
+      {
+        "file": "chb10_05.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_17.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 4.0,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.001943364797334814,
+    "details": [
+      {
+        "file": "chb10_30.npy",
+        "onset_sec": 3021.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb10_30.npy",
+        "seconds": [
+          3054
+        ]
+      },
+      {
+        "file": "chb10_04.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb10_16.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.8450531319910515
+  },
+  "curve": {
+    "best_epoch": 12,
+    "val_auc": [
+      0.9795973154362416,
+      0.9873816181953766,
+      0.990227442207308,
+      0.9917878448918718,
+      0.9921094332587621,
+      0.9923769574944071,
+      0.9936828859060403,
+      0.9940697240865026,
+      0.9933985831469053,
+      0.9930471662938106,
+      0.9946383296047726,
+      0.9949906785980611,
+      0.9942636092468308,
+      0.9935570469798658,
+      0.9936511931394482,
+      0.9942067486950037,
+      0.9908044369873229
+    ]
+  }
+}

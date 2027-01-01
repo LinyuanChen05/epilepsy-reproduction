@@ -1,0 +1,5 @@
+# Python 依赖（实测环境：Linux 服务器 ~/seizure-env 虚拟环境，PyTorch CUDA 版）
+# 纯 CPU 离线评估脚本内部已设置 CUDA_VISIBLE_DEVICES=-1，不占用 GPU。
+numpy
+torch
+mne

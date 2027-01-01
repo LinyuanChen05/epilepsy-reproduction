@@ -1,0 +1,27 @@
+{
+  "patient": "chb17",
+  "n_seizures": 1,
+  "interictal_hours": 13.11,
+  "folds": [
+    {
+      "heldout": 0,
+      "onset": 2282.0,
+      "end": 2372.0,
+      "apt": 3600.0,
+      "sop": 3600,
+      "auc": 0.9854010226855383,
+      "predicted": false,
+      "lead": NaN,
+      "far": 0.0,
+      "twi": 0.0,
+      "alarms": 0,
+      "false_alarms": 0,
+      "inter_hours": 13.11,
+      "det_success": true,
+      "det_latency": 2.0,
+      "det_far": 1800.0,
+      "train_windows": 37812,
+      "test_windows": 37812
+    }
+  ]
+}

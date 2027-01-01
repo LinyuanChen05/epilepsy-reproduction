@@ -1,0 +1,341 @@
+{
+  "patient": "chb05",
+  "fold": 2,
+  "seed": 402044,
+  "best_epoch": 13,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.1646366004911969,
+      "val_auc": 0.7256077381245555
+    },
+    {
+      "epoch": 2,
+      "loss": 0.14124120329593368,
+      "val_auc": 0.7714474333417151
+    },
+    {
+      "epoch": 3,
+      "loss": 0.13503750339790035,
+      "val_auc": 0.7547985237837245
+    },
+    {
+      "epoch": 4,
+      "loss": 0.1351619570630033,
+      "val_auc": 0.7271047790384892
+    },
+    {
+      "epoch": 5,
+      "loss": 0.12804733423587897,
+      "val_auc": 0.775507805783028
+    },
+    {
+      "epoch": 6,
+      "loss": 0.12805689546752735,
+      "val_auc": 0.8100153549304707
+    },
+    {
+      "epoch": 7,
+      "loss": 0.12760259322117393,
+      "val_auc": 0.8236325946203306
+    },
+    {
+      "epoch": 8,
+      "loss": 0.12271621032914229,
+      "val_auc": 0.8228047936416589
+    },
+    {
+      "epoch": 9,
+      "loss": 0.12123183607104193,
+      "val_auc": 0.8611031182519747
+    },
+    {
+      "epoch": 10,
+      "loss": 0.11832146578299495,
+      "val_auc": 0.8580468217367748
+    },
+    {
+      "epoch": 11,
+      "loss": 0.116227472588292,
+      "val_auc": 0.8686630668557301
+    },
+    {
+      "epoch": 12,
+      "loss": 0.11385161317174561,
+      "val_auc": 0.8589031377804738
+    },
+    {
+      "epoch": 13,
+      "loss": 0.11317328505446136,
+      "val_auc": 0.8752880669637418
+    },
+    {
+      "epoch": 14,
+      "loss": 0.11023657732909006,
+      "val_auc": 0.8073643179758105
+    },
+    {
+      "epoch": 15,
+      "loss": 0.10289500740119084,
+      "val_auc": 0.8363745082231399
+    },
+    {
+      "epoch": 16,
+      "loss": 0.1034027449693269,
+      "val_auc": 0.8648869809718107
+    },
+    {
+      "epoch": 17,
+      "loss": 0.10152689809088448,
+      "val_auc": 0.8357031080556787
+    },
+    {
+      "epoch": 18,
+      "loss": 0.09677551311263105,
+      "val_auc": 0.8408505093395479
+    },
+    {
+      "epoch": 19,
+      "loss": 0.09582664201680373,
+      "val_auc": 0.8660085735295515
+    }
+  ],
+  "threshold": 0.63,
+  "validation": {
+    "hits": 1,
+    "events": 1,
+    "sensitivity": 1.0,
+    "false_alarms": 0,
+    "inter_hours": 4.315,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.005416666666666667,
+    "details": [
+      {
+        "file": "chb05_17.npy",
+        "onset_sec": 2451.0,
+        "lead_sec": 227.0,
+        "full_history": true,
+        "hit": true
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb05_17.npy",
+        "seconds": [
+          2130,
+          2224,
+          2418,
+          2468
+        ]
+      },
+      {
+        "file": "chb05_09.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_27.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_32.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_37.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_24.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_12.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_23.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 22,
+    "inter_hours": 4.652222222222222,
+    "far_h": 4.728922856460473,
+    "active_inter": 0.020659183186052067,
+    "active_all": 0.04763888888888889,
+    "details": [
+      {
+        "file": "chb05_16.npy",
+        "onset_sec": 2317.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb05_16.npy",
+        "seconds": [
+          2340,
+          2700
+        ]
+      },
+      {
+        "file": "chb05_03.npy",
+        "seconds": [
+          36,
+          1004,
+          1036,
+          1080,
+          1162,
+          1230,
+          1310,
+          1416,
+          2400,
+          3310
+        ]
+      },
+      {
+        "file": "chb05_26.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_31.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_36.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_20.npy",
+        "seconds": [
+          404,
+          412,
+          454,
+          598,
+          836,
+          1092,
+          1100,
+          1116,
+          1898,
+          1924,
+          2194,
+          2330,
+          2368,
+          2568,
+          2774,
+          2878,
+          2982,
+          3036,
+          3148,
+          3236,
+          3322,
+          3342,
+          3382
+        ]
+      },
+      {
+        "file": "chb05_07.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb05_21.npy",
+        "seconds": [
+          664,
+          948,
+          1002,
+          1332,
+          1344,
+          1376,
+          1474,
+          1498,
+          1612,
+          1794,
+          1838,
+          1854,
+          1858,
+          1982,
+          2086,
+          2196,
+          2776,
+          2900,
+          2964,
+          3346,
+          3454,
+          3582
+        ]
+      }
+    ],
+    "auc": 0.7202406618119683
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb05_06.npy",
+      "chb05_01.npy",
+      "chb05_29.npy",
+      "chb05_34.npy",
+      "chb05_39.npy",
+      "chb05_19.npy",
+      "chb05_04.npy",
+      "chb05_15.npy",
+      "chb05_13.npy",
+      "chb05_02.npy",
+      "chb05_25.npy",
+      "chb05_30.npy",
+      "chb05_35.npy",
+      "chb05_08.npy",
+      "chb05_05.npy",
+      "chb05_18.npy",
+      "chb05_22.npy",
+      "chb05_10.npy",
+      "chb05_28.npy",
+      "chb05_33.npy",
+      "chb05_38.npy",
+      "chb05_11.npy",
+      "chb05_14.npy"
+    ],
+    "validation": [
+      "chb05_17.npy",
+      "chb05_09.npy",
+      "chb05_27.npy",
+      "chb05_32.npy",
+      "chb05_37.npy",
+      "chb05_24.npy",
+      "chb05_12.npy",
+      "chb05_23.npy"
+    ],
+    "test": [
+      "chb05_16.npy",
+      "chb05_03.npy",
+      "chb05_26.npy",
+      "chb05_31.npy",
+      "chb05_36.npy",
+      "chb05_20.npy",
+      "chb05_07.npy",
+      "chb05_21.npy"
+    ]
+  }
+}

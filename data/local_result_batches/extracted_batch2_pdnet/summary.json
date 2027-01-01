@@ -1,0 +1,156 @@
+{
+  "created": "2026-12-29 21:17:57",
+  "mode": "clean_PDNet_LOSO_event_metrics_and_two_stage",
+  "patients": 20,
+  "total_folds": 98,
+  "allow_partial_pilot_flag": false,
+  "evaluation_rules": {
+    "test_domain": "per-fold excl_mask windows never used in either head's training",
+    "prediction_event_definition": "one event per sustained k-of-n true run (adjacent windows; merge_inactive=0), event timestamp = first qualifying window end",
+    "sop_definition": "SOP=APT capped at sop_max; APT from OTHER folds' own heldout OOF reference alerts; fallback only when no leads",
+    "fixed_threshold": 0.5,
+    "oof_calibration": "chosen on other folds' OOF streams only (no fold k labels); candidate table saved separately",
+    "detection_alert_timestamp": "first positive window end (causal availability), events classified by t_alert",
+    "pre_onset_trigger_policy": "t_alert < onset is never a 0 s detection success; if t_alert in non-ictal domain it counts as false event",
+    "far_denominator": "full non-ictal monitoring hours of domain (for two-stage) or matched prediction non-target non-ictal domain (for prediction); both patient-macro and fold-domain pooled reported",
+    "paper_fig5_note": "two_stage_paper_fig5_ictal_tolerant allows ictal predictor trigger as in paper Sec V-A (4 seizures); preictal_only gates only on pre-onset candidate alerts and alarms confirmed by PDNet after onset (rename accordingly, not pure pre-onset warning)"
+  },
+  "model_profile_measured_macs": {
+    "shared_macs": 1835008,
+    "shared_plus_pred_macs": 2424960,
+    "shared_plus_det_macs": 7373504,
+    "params_total": 59461,
+    "params_shared": 10336,
+    "params_pred_head": 4810,
+    "params_det_head": 44315,
+    "model_size_bytes_train": 237844
+  },
+  "paper_reference_only_not_our_results": {
+    "prediction_alone": {
+      "sn_pct": 95.0,
+      "far_per_h": 0.006,
+      "rho_w_pct": 11.9
+    },
+    "detector_alone": {
+      "sn_pct": 99.0,
+      "far_per_h": 3.01,
+      "td_sec": 2.34
+    },
+    "two_stage_paper": {
+      "sn_pct": 99.0,
+      "far_per_h": 0.43,
+      "td_sec": 3.52,
+      "detector_active_fraction_pct": 11.9
+    },
+    "warning": "Paper Table III Average is macro over 20 patients; paper two-stage includes 4 ictal-triggered cases. Compare only matching metric aggregation."
+  },
+  "systems": {
+    "fixed": {
+      "prediction_preictal": {
+        "sn_patient_macro": 0.8471428571428572,
+        "sn_fold_micro": 0.8367346938775511,
+        "far_patient_macro": 11.674664578880442,
+        "far_pooled_fold_domains": 11.822628106993184,
+        "auc_oof_patient_macro": 0.7116267694571625,
+        "mean_lead_sec_over_predicted": 1796.8,
+        "total_false_events": 10525,
+        "total_false_hours": 890.2419922837946,
+        "folds": 98,
+        "patients": 20
+      },
+      "detector_alone": {
+        "sn_patient_macro": 0.5840476190476189,
+        "sn_fold_micro": 0.5612244897959183,
+        "far_patient_macro": 9.165795062467268,
+        "far_pooled_fold_domains": 8.733186159865358,
+        "latency_patient_macro": 56.25583333333334,
+        "total_false_events": 8324,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20
+      },
+      "two_stage_paper_fig5_ictal_tolerant": {
+        "sn_patient_macro": 0.4636904761904761,
+        "sn_fold_micro": 0.42857142857142855,
+        "far_patient_macro": 6.42639754861077,
+        "far_pooled_fold_domains": 6.374680334856069,
+        "latency_patient_macro": 65.53425925925927,
+        "total_false_events": 6076,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20,
+        "detector_active_fraction_patient_macro": 0.5933210257537136,
+        "analytical_avg_macs_paper_runtime_formula": 5361035.202067385,
+        "analytical_mac_reduction_vs_detector_alone": 0.2729324888048633
+      },
+      "two_stage_preictal_only": {
+        "sn_patient_macro": 0.44119047619047613,
+        "sn_fold_micro": 0.40816326530612246,
+        "far_patient_macro": 0.6642898395398638,
+        "far_pooled_fold_domains": 0.5266770125243164,
+        "latency_patient_macro": 66.79117647058824,
+        "total_false_events": 502,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20,
+        "detector_active_fraction_patient_macro": 0.05837420834527629,
+        "analytical_avg_macs_paper_runtime_formula": 2713827.338461767,
+        "analytical_mac_reduction_vs_detector_alone": 0.6319487534743635
+      }
+    },
+    "calibrate_oof": {
+      "prediction_preictal": {
+        "sn_patient_macro": 0.08333333333333333,
+        "sn_fold_micro": 0.07142857142857142,
+        "far_patient_macro": 0.2496050391874156,
+        "far_pooled_fold_domains": 0.15838390148085882,
+        "auc_oof_patient_macro": 0.7116267694571625,
+        "mean_lead_sec_over_predicted": 1220.7333333333333,
+        "total_false_events": 141,
+        "total_false_hours": 890.2419922837946,
+        "folds": 98,
+        "patients": 20
+      },
+      "detector_alone": {
+        "sn_patient_macro": 0.5840476190476189,
+        "sn_fold_micro": 0.5612244897959183,
+        "far_patient_macro": 9.165795062467268,
+        "far_pooled_fold_domains": 8.733186159865358,
+        "latency_patient_macro": 56.25583333333334,
+        "total_false_events": 8324,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20
+      },
+      "two_stage_paper_fig5_ictal_tolerant": {
+        "sn_patient_macro": 0.17833333333333332,
+        "sn_fold_micro": 0.1836734693877551,
+        "far_patient_macro": 0.42990681337295067,
+        "far_pooled_fold_domains": 0.2937640707306944,
+        "latency_patient_macro": 17.571428571428573,
+        "total_false_events": 280,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20,
+        "detector_active_fraction_patient_macro": 0.032230443053440194,
+        "analytical_avg_macs_paper_runtime_formula": 2584453.7655894435,
+        "analytical_mac_reduction_vs_detector_alone": 0.6494944919553249
+      },
+      "two_stage_preictal_only": {
+        "sn_patient_macro": 0.07333333333333333,
+        "sn_fold_micro": 0.061224489795918366,
+        "far_patient_macro": 0.09832108539014336,
+        "far_pooled_fold_domains": 0.052457869773338286,
+        "latency_patient_macro": 4.833333333333333,
+        "total_false_events": 50,
+        "total_false_monitoring_hours": 953.1458333333334,
+        "folds": 98,
+        "patients": 20,
+        "detector_active_fraction_patient_macro": 0.007420103521987853,
+        "analytical_avg_macs_paper_runtime_formula": 2461678.708763112,
+        "analytical_mac_reduction_vs_detector_alone": 0.6661453348688613
+      }
+    }
+  },
+  "calibration_details_file": "threshold_calibration_oof.json"
+}

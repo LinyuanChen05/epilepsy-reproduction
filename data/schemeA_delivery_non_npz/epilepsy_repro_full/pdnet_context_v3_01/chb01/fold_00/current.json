@@ -1,0 +1,130 @@
+{
+  "threshold": 0.5,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.2672222222222222,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.24185185185185185,
+    "details": [
+      {
+        "file": "chb01_04.npy",
+        "onset_sec": 1467.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_04.npy",
+        "seconds": [
+          800,
+          1698,
+          1714,
+          2732,
+          2998,
+          3170,
+          3182,
+          3260
+        ]
+      },
+      {
+        "file": "chb01_08.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_33.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_41.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_30.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_19.npy",
+        "seconds": [
+          30,
+          110,
+          2230,
+          2318,
+          2702,
+          2760,
+          2810,
+          3104,
+          3154,
+          3238,
+          3332
+        ]
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.4811111111111113,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.3036111111111111,
+    "details": [
+      {
+        "file": "chb01_03.npy",
+        "onset_sec": 2996.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_03.npy",
+        "seconds": [
+          30
+        ]
+      },
+      {
+        "file": "chb01_07.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_32.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_40.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_13.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_17.npy",
+        "seconds": [
+          30
+        ]
+      }
+    ],
+    "auc": 0.9996593954376126
+  },
+  "curve": {
+    "best_epoch": 1,
+    "val_auc": [
+      0.9999817407668193,
+      0.9999817407668193,
+      0.9999771759585242,
+      0.9999783171605979,
+      0.9999760347564504,
+      0.9999817407668193
+    ]
+  }
+}

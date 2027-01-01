@@ -1,0 +1,4326 @@
+{
+  "protocol": "paper-style predictor-gated detector (not detection-only rescue)",
+  "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet_runs",
+  "folds": 101,
+  "predictor_sn": 0.44554455445544555,
+  "predictor_far": 5.843969370659911,
+  "detector_only_sn": 0.9702970297029703,
+  "detector_only_latency": 4.36734693877551,
+  "detector_only_far": 3.7809523132869947,
+  "two_stage_sn": 0.44554455445544555,
+  "two_stage_latency": 10.88888888888889,
+  "two_stage_far": 1.4441361225418938,
+  "two_stage_far_total_hours": 1.411259209781444,
+  "detector_active_fraction": 0.14680394382070178,
+  "patients": [
+    {
+      "patient": "chb01",
+      "folds": 7,
+      "predictor_sn": 1.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 1.0,
+      "two_stage_far": 3.137827666829604,
+      "detector_active_fraction": 0.3220661081003854,
+      "folds_detail": [
+        {
+          "patient": "chb01",
+          "heldout": 0,
+          "sop": 3264.3333333333335,
+          "prediction_alarms": 13297,
+          "preictal_alarms": 1619,
+          "ictal_alarms": 9,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 403,
+          "detector_false_events": 396,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 9.795110689697818,
+          "two_stage_success": true,
+          "two_stage_latency": 2.0,
+          "two_stage_events": 223,
+          "two_stage_false_events": 216,
+          "two_stage_far": 5.342787648926083,
+          "two_stage_far_total_hours": 5.326538161193539,
+          "detector_active_fraction": 0.30707054101078185,
+          "activation_intervals": [
+            [
+              6068.0,
+              10236.0
+            ],
+            [
+              11604.0,
+              16916.333333333332
+            ],
+            [
+              48646.0,
+              77783.33333333333
+            ],
+            [
+              88921.0,
+              95126.33333333333
+            ]
+          ]
+        },
+        {
+          "patient": "chb01",
+          "heldout": 1,
+          "sop": 3282.1666666666665,
+          "prediction_alarms": 14084,
+          "preictal_alarms": 903,
+          "ictal_alarms": 10,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 225,
+          "detector_false_events": 218,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 5.392257904934658,
+          "two_stage_success": true,
+          "two_stage_latency": 1.0,
+          "two_stage_events": 158,
+          "two_stage_false_events": 151,
+          "two_stage_far": 3.735004328647401,
+          "two_stage_far_total_hours": 3.7236447330565943,
+          "detector_active_fraction": 0.31705780006301976,
+          "activation_intervals": [
+            [
+              6068.0,
+              12294.0
+            ],
+            [
+              12326.0,
+              16926.166666666668
+            ],
+            [
+              48580.0,
+              77803.16666666667
+            ],
+            [
+              88917.0,
+              95148.16666666667
+            ]
+          ]
+        },
+        {
+          "patient": "chb01",
+          "heldout": 2,
+          "sop": 2878.0,
+          "prediction_alarms": 11211,
+          "preictal_alarms": 1336,
+          "ictal_alarms": 7,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 198,
+          "detector_false_events": 191,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 4.724409448818897,
+          "two_stage_success": true,
+          "two_stage_latency": 0.0,
+          "two_stage_events": 167,
+          "two_stage_false_events": 160,
+          "two_stage_far": 3.9576204806859874,
+          "two_stage_far_total_hours": 3.945583823106325,
+          "detector_active_fraction": 0.2896442124587289,
+          "activation_intervals": [
+            [
+              6032.0,
+              16524.0
+            ],
+            [
+              49164.0,
+              52172.0
+            ],
+            [
+              52242.0,
+              69256.0
+            ],
+            [
+              70528.0,
+              76485.0
+            ],
+            [
+              88917.0,
+              94722.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb01",
+          "heldout": 3,
+          "sop": 3487.8333333333335,
+          "prediction_alarms": 12987,
+          "preictal_alarms": 1632,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 85,
+          "detector_false_events": 78,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 1.9293399843344188,
+          "two_stage_success": true,
+          "two_stage_latency": 1.0,
+          "two_stage_events": 69,
+          "two_stage_false_events": 62,
+          "two_stage_far": 1.5335779362658202,
+          "two_stage_far_total_hours": 1.528913731453701,
+          "detector_active_fraction": 0.3323743372652172,
+          "activation_intervals": [
+            [
+              5980.0,
+              17195.833333333332
+            ],
+            [
+              48630.0,
+              55066.0
+            ],
+            [
+              55110.0,
+              78140.83333333333
+            ],
+            [
+              87481.0,
+              95319.83333333333
+            ]
+          ]
+        },
+        {
+          "patient": "chb01",
+          "heldout": 4,
+          "sop": 2690.0,
+          "prediction_alarms": 11188,
+          "preictal_alarms": 574,
+          "ictal_alarms": 11,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 193,
+          "detector_false_events": 186,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 4.60073380879746,
+          "two_stage_success": true,
+          "two_stage_latency": 2.0,
+          "two_stage_events": 166,
+          "two_stage_false_events": 159,
+          "two_stage_far": 3.9328853526817,
+          "two_stage_far_total_hours": 3.9209239242119103,
+          "detector_active_fraction": 0.27961585357500035,
+          "activation_intervals": [
+            [
+              6064.0,
+              16334.0
+            ],
+            [
+              49566.0,
+              63010.0
+            ],
+            [
+              63026.0,
+              65786.0
+            ],
+            [
+              70528.0,
+              79327.0
+            ],
+            [
+              89011.0,
+              94550.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb01",
+          "heldout": 5,
+          "sop": 3555.3333333333335,
+          "prediction_alarms": 15576,
+          "preictal_alarms": 650,
+          "ictal_alarms": 29,
+          "predictor_success": true,
+          "predictor_false_alarms": 3,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.13294271153893497,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 68,
+          "detector_false_events": 61,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 1.5088428082615326,
+          "two_stage_success": true,
+          "two_stage_latency": 3.0,
+          "two_stage_events": 63,
+          "two_stage_false_events": 56,
+          "two_stage_far": 1.3851671682400957,
+          "two_stage_far_total_hours": 1.3809543380872138,
+          "detector_active_fraction": 0.36833668981957174,
+          "activation_intervals": [
+            [
+              5834.0,
+              17629.333333333332
+            ],
+            [
+              48312.0,
+              71483.0
+            ],
+            [
+              71485.0,
+              82344.33333333333
+            ],
+            [
+              87481.0,
+              95425.33333333333
+            ]
+          ]
+        },
+        {
+          "patient": "chb01",
+          "heldout": 6,
+          "sop": 3118.3333333333335,
+          "prediction_alarms": 14571,
+          "preictal_alarms": 727,
+          "ictal_alarms": 22,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.566111111111113,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 113,
+          "detector_false_events": 106,
+          "detector_hours": 40.428333333333335,
+          "detector_far": 2.621923568454467,
+          "two_stage_success": true,
+          "two_stage_latency": 4.0,
+          "two_stage_events": 91,
+          "two_stage_false_events": 84,
+          "two_stage_far": 2.0777507523601435,
+          "two_stage_far_total_hours": 2.0714315071308205,
+          "detector_active_fraction": 0.3603633225103777,
+          "activation_intervals": [
+            [
+              5812.0,
+              18210.333333333332
+            ],
+            [
+              49042.0,
+              81779.33333333333
+            ],
+            [
+              87481.0,
+              91026.0
+            ],
+            [
+              91061.0,
+              94984.33333333333
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb02",
+      "folds": 3,
+      "predictor_sn": 0.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.08518290663006957,
+      "detector_active_fraction": 0.008764053203946713,
+      "folds_detail": [
+        {
+          "patient": "chb02",
+          "heldout": 0,
+          "sop": 113.0,
+          "prediction_alarms": 70,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 27.88722222222222,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 10.0,
+          "detector_events": 51,
+          "detector_false_events": 48,
+          "detector_hours": 35.218333333333334,
+          "detector_far": 1.362926506081113,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 3,
+          "two_stage_false_events": 2,
+          "two_stage_far": 0.05678860442004638,
+          "two_stage_far_total_hours": 0.05671166842577861,
+          "detector_active_fraction": 0.0029773625923533767,
+          "activation_intervals": [
+            [
+              69015.0,
+              69392.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb02",
+          "heldout": 1,
+          "sop": 338.0,
+          "prediction_alarms": 18,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 27.88722222222222,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 8.0,
+          "detector_events": 21,
+          "detector_false_events": 17,
+          "detector_hours": 35.218333333333334,
+          "detector_far": 0.4827031375703942,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 2,
+          "two_stage_false_events": 1,
+          "two_stage_far": 0.02839430221002319,
+          "two_stage_far_total_hours": 0.028355834212889303,
+          "detector_active_fraction": 0.005639660360119095,
+          "activation_intervals": [
+            [
+              56634.0,
+              56994.0
+            ],
+            [
+              69251.0,
+              69603.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb02",
+          "heldout": 2,
+          "sop": 657.0,
+          "prediction_alarms": 36,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 27.88722222222222,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 16,
+          "detector_false_events": 13,
+          "detector_hours": 35.218333333333334,
+          "detector_far": 0.3691259287303014,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 8,
+          "two_stage_false_events": 6,
+          "two_stage_far": 0.17036581326013914,
+          "two_stage_far_total_hours": 0.17013500527733583,
+          "detector_active_fraction": 0.017675136659367666,
+          "activation_intervals": [
+            [
+              56694.0,
+              57479.0
+            ],
+            [
+              57556.0,
+              58337.0
+            ],
+            [
+              72645.0,
+              73320.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb03",
+      "folds": 7,
+      "predictor_sn": 0.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.2676921916826905,
+      "detector_active_fraction": 0.040560042270493556,
+      "folds_detail": [
+        {
+          "patient": "chb03",
+          "heldout": 0,
+          "sop": 1743.0,
+          "prediction_alarms": 178,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 92,
+          "detector_false_events": 85,
+          "detector_hours": 37.89,
+          "detector_far": 2.2433359725521247,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 17,
+          "two_stage_false_events": 15,
+          "two_stage_far": 0.39588281868566905,
+          "two_stage_far_total_hours": 0.39471952984518227,
+          "detector_active_fraction": 0.05374033302632925,
+          "activation_intervals": [
+            [
+              118868.0,
+              120619.0
+            ],
+            [
+              124710.0,
+              130309.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb03",
+          "heldout": 1,
+          "sop": 1674.5,
+          "prediction_alarms": 177,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 43,
+          "detector_false_events": 36,
+          "detector_hours": 37.89,
+          "detector_far": 0.9501187648456056,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 14,
+          "two_stage_false_events": 12,
+          "two_stage_far": 0.3167062549485352,
+          "two_stage_far_total_hours": 0.3157756238761458,
+          "detector_active_fraction": 0.043331432831893335,
+          "activation_intervals": [
+            [
+              124690.0,
+              130616.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb03",
+          "heldout": 2,
+          "sop": 1666.5,
+          "prediction_alarms": 219,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 12,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.4538005798562965,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 47,
+          "detector_false_events": 40,
+          "detector_hours": 37.89,
+          "detector_far": 1.0556875164951174,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 16,
+          "two_stage_false_events": 14,
+          "two_stage_far": 0.3694906307732911,
+          "two_stage_far_total_hours": 0.36840489452217007,
+          "detector_active_fraction": 0.06553806119614637,
+          "activation_intervals": [
+            [
+              4894.0,
+              6564.5
+            ],
+            [
+              112078.0,
+              113766.5
+            ],
+            [
+              124698.0,
+              126642.5
+            ],
+            [
+              126862.0,
+              130518.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb03",
+          "heldout": 3,
+          "sop": 1585.75,
+          "prediction_alarms": 783,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 23,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.8697844447245683,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 57,
+          "detector_false_events": 50,
+          "detector_hours": 37.89,
+          "detector_far": 1.3196093956188968,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 33,
+          "two_stage_false_events": 30,
+          "two_stage_far": 0.7917656373713381,
+          "two_stage_far_total_hours": 0.7894390596903645,
+          "detector_active_fraction": 0.121310468839086,
+          "activation_intervals": [
+            [
+              212.0,
+              1835.75
+            ],
+            [
+              109728.0,
+              112653.75
+            ],
+            [
+              116070.0,
+              117665.75
+            ],
+            [
+              118044.0,
+              120479.75
+            ],
+            [
+              121032.0,
+              122959.75
+            ],
+            [
+              124640.0,
+              130725.75
+            ]
+          ]
+        },
+        {
+          "patient": "chb03",
+          "heldout": 4,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 43,
+          "detector_false_events": 36,
+          "detector_hours": 37.89,
+          "detector_far": 0.9501187648456056,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb03",
+          "heldout": 5,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 28,
+          "detector_false_events": 21,
+          "detector_hours": 37.89,
+          "detector_far": 0.5542359461599367,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb03",
+          "heldout": 6,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.44333333333333,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 24,
+          "detector_false_events": 15,
+          "detector_hours": 37.89,
+          "detector_far": 0.39588281868566905,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    },
+    {
+      "patient": "chb04",
+      "folds": 4,
+      "predictor_sn": 0.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.0,
+      "detector_active_fraction": 0.0,
+      "folds_detail": [
+        {
+          "patient": "chb04",
+          "heldout": 0,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 143.40222222222224,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 6.0,
+          "detector_events": 40,
+          "detector_false_events": 36,
+          "detector_hours": 155.95888888888888,
+          "detector_far": 0.23083006205339016,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb04",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 143.40222222222224,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 236,
+          "detector_false_events": 232,
+          "detector_hours": 155.95888888888888,
+          "detector_far": 1.4875715110107366,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb04",
+          "heldout": 2,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 143.40222222222224,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 13.0,
+          "detector_events": 5,
+          "detector_false_events": 1,
+          "detector_hours": 155.95888888888888,
+          "detector_far": 0.006411946168149727,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb04",
+          "heldout": 3,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 143.40222222222224,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 16.0,
+          "detector_events": 47,
+          "detector_false_events": 42,
+          "detector_hours": 155.95888888888888,
+          "detector_far": 0.2693017390622885,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    },
+    {
+      "patient": "chb05",
+      "folds": 5,
+      "predictor_sn": 0.8,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.8,
+      "two_stage_far": 0.1595972885621943,
+      "detector_active_fraction": 0.07144790257104196,
+      "folds_detail": [
+        {
+          "patient": "chb05",
+          "heldout": 0,
+          "sop": 1809.0,
+          "prediction_alarms": 365,
+          "preictal_alarms": 0,
+          "ictal_alarms": 29,
+          "predictor_success": true,
+          "predictor_false_alarms": 6,
+          "predictor_hours": 22.525,
+          "predictor_far": 0.2663706992230855,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 18,
+          "detector_false_events": 13,
+          "detector_hours": 38.84777777777778,
+          "detector_far": 0.3346394760175042,
+          "two_stage_success": true,
+          "two_stage_latency": 21.0,
+          "two_stage_events": 12,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.1801904870863484,
+          "two_stage_far_total_hours": 0.17947439641051205,
+          "detector_active_fraction": 0.12170073356598533,
+          "activation_intervals": [
+            [
+              10524.0,
+              12347.0
+            ],
+            [
+              13018.0,
+              14827.0
+            ],
+            [
+              18448.0,
+              18542.0
+            ],
+            [
+              44314.0,
+              46207.0
+            ],
+            [
+              46978.0,
+              49593.0
+            ],
+            [
+              56058.0,
+              58579.0
+            ],
+            [
+              59874.0,
+              62001.0
+            ],
+            [
+              64754.0,
+              67071.0
+            ],
+            [
+              77986.0,
+              79865.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb05",
+          "heldout": 1,
+          "sop": 1769.0,
+          "prediction_alarms": 265,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 12,
+          "predictor_hours": 22.525,
+          "predictor_far": 0.532741398446171,
+          "detector_success": true,
+          "detector_latency": 6.0,
+          "detector_events": 27,
+          "detector_false_events": 22,
+          "detector_hours": 38.84777777777778,
+          "detector_far": 0.5663129594142379,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 10,
+          "two_stage_false_events": 6,
+          "two_stage_far": 0.1544489889311558,
+          "two_stage_far_total_hours": 0.15383519692329606,
+          "detector_active_fraction": 0.11832490563350188,
+          "activation_intervals": [
+            [
+              10520.0,
+              12311.0
+            ],
+            [
+              13016.0,
+              14789.0
+            ],
+            [
+              18240.0,
+              20241.0
+            ],
+            [
+              46980.0,
+              49569.0
+            ],
+            [
+              56382.0,
+              58539.0
+            ],
+            [
+              59732.0,
+              61937.0
+            ],
+            [
+              64766.0,
+              67063.0
+            ],
+            [
+              78004.0,
+              79797.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb05",
+          "heldout": 2,
+          "sop": 377.0,
+          "prediction_alarms": 215,
+          "preictal_alarms": 0,
+          "ictal_alarms": 37,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.525,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 7.0,
+          "detector_events": 16,
+          "detector_false_events": 11,
+          "detector_hours": 38.84777777777778,
+          "detector_far": 0.28315647970711894,
+          "two_stage_success": true,
+          "two_stage_latency": 23.0,
+          "two_stage_events": 6,
+          "two_stage_false_events": 1,
+          "two_stage_far": 0.02574149815519263,
+          "two_stage_far_total_hours": 0.02563919948721601,
+          "detector_active_fraction": 0.01912969161740617,
+          "activation_intervals": [
+            [
+              18050.0,
+              18429.0
+            ],
+            [
+              18444.0,
+              18891.0
+            ],
+            [
+              44310.0,
+              44769.0
+            ],
+            [
+              56350.0,
+              56423.0
+            ],
+            [
+              56424.0,
+              56807.0
+            ],
+            [
+              60080.0,
+              60565.0
+            ],
+            [
+              77978.0,
+              78431.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb05",
+          "heldout": 3,
+          "sop": 377.0,
+          "prediction_alarms": 222,
+          "preictal_alarms": 0,
+          "ictal_alarms": 51,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 22.525,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 11.0,
+          "detector_events": 25,
+          "detector_false_events": 20,
+          "detector_hours": 38.84777777777778,
+          "detector_far": 0.5148299631038527,
+          "two_stage_success": true,
+          "two_stage_latency": 19.0,
+          "two_stage_events": 15,
+          "two_stage_false_events": 10,
+          "two_stage_far": 0.2574149815519263,
+          "two_stage_far_total_hours": 0.2563919948721601,
+          "detector_active_fraction": 0.022006979559860407,
+          "activation_intervals": [
+            [
+              18050.0,
+              18899.0
+            ],
+            [
+              44308.0,
+              44771.0
+            ],
+            [
+              56350.0,
+              56809.0
+            ],
+            [
+              60080.0,
+              60181.0
+            ],
+            [
+              60182.0,
+              60565.0
+            ],
+            [
+              73752.0,
+              74129.0
+            ],
+            [
+              77980.0,
+              78431.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb05",
+          "heldout": 4,
+          "sop": 1200.3333333333333,
+          "prediction_alarms": 364,
+          "preictal_alarms": 0,
+          "ictal_alarms": 11,
+          "predictor_success": true,
+          "predictor_false_alarms": 13,
+          "predictor_hours": 22.525,
+          "predictor_far": 0.5771365149833518,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 52,
+          "detector_false_events": 47,
+          "detector_hours": 38.84777777777778,
+          "detector_far": 1.2098504132940537,
+          "two_stage_success": true,
+          "two_stage_latency": 46.0,
+          "two_stage_events": 11,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.1801904870863484,
+          "two_stage_far_total_hours": 0.17947439641051205,
+          "detector_active_fraction": 0.07607720247845595,
+          "activation_intervals": [
+            [
+              10522.0,
+              11746.333333333334
+            ],
+            [
+              13018.0,
+              14218.333333333334
+            ],
+            [
+              18234.0,
+              19450.333333333332
+            ],
+            [
+              46976.0,
+              49002.333333333336
+            ],
+            [
+              56270.0,
+              57972.333333333336
+            ],
+            [
+              59872.0,
+              61384.333333333336
+            ],
+            [
+              64756.0,
+              66472.33333333333
+            ],
+            [
+              78004.0,
+              78075.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb06",
+      "folds": 10,
+      "predictor_sn": 0.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.011995501686867426,
+      "detector_active_fraction": 0.005616789597242803,
+      "folds_detail": [
+        {
+          "patient": "chb06",
+          "heldout": 0,
+          "sop": 231.0,
+          "prediction_alarms": 40,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 205,
+          "detector_false_events": 195,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 2.9239035361739347,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 3,
+          "two_stage_false_events": 2,
+          "two_stage_far": 0.029988754217168564,
+          "two_stage_far_total_hours": 0.02996953097684021,
+          "detector_active_fraction": 0.0029386790096734986,
+          "activation_intervals": [
+            [
+              235002.0,
+              235471.0
+            ],
+            [
+              237878.0,
+              238113.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb06",
+          "heldout": 1,
+          "sop": 2433.0,
+          "prediction_alarms": 55,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 53,
+          "detector_false_events": 43,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.6447582156691242,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 6,
+          "two_stage_false_events": 5,
+          "two_stage_far": 0.0749718855429214,
+          "two_stage_far_total_hours": 0.07492382744210052,
+          "detector_active_fraction": 0.023859076605451123,
+          "activation_intervals": [
+            [
+              232800.0,
+              238531.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb06",
+          "heldout": 2,
+          "sop": 261.0,
+          "prediction_alarms": 27,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 17,
+          "detector_false_events": 7,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.10496063976008997,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 1,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.002206090474684071,
+          "activation_intervals": [
+            [
+              234972.0,
+              235501.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb06",
+          "heldout": 3,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 93,
+          "detector_false_events": 83,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 1.2445333000124954,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb06",
+          "heldout": 4,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 47,
+          "detector_false_events": 37,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.5547919530176184,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb06",
+          "heldout": 5,
+          "sop": 49.0,
+          "prediction_alarms": 1,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 15,
+          "detector_false_events": 5,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.0749718855429214,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0002081217428947237,
+          "activation_intervals": [
+            [
+              235184.0,
+              235233.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb06",
+          "heldout": 6,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 69,
+          "detector_false_events": 59,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.8846682494064726,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb06",
+          "heldout": 7,
+          "sop": 317.0,
+          "prediction_alarms": 46,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 10.0,
+          "detector_events": 15,
+          "detector_false_events": 5,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.0749718855429214,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 1,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.002522435523884051,
+          "activation_intervals": [
+            [
+              234916.0,
+              235521.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb06",
+          "heldout": 8,
+          "sop": 1378.0,
+          "prediction_alarms": 96,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 22,
+          "detector_false_events": 12,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.17993252530301138,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 3,
+          "two_stage_false_events": 1,
+          "two_stage_far": 0.014994377108584282,
+          "two_stage_far_total_hours": 0.014984765488420105,
+          "detector_active_fraction": 0.023284660595061686,
+          "activation_intervals": [
+            [
+              139136.0,
+              140560.0
+            ],
+            [
+              232662.0,
+              234190.0
+            ],
+            [
+              234962.0,
+              237598.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb06",
+          "heldout": 9,
+          "sop": 244.0,
+          "prediction_alarms": 16,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 37.75277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 51,
+          "detector_false_events": 41,
+          "detector_hours": 66.69166666666666,
+          "detector_far": 0.6147694614519555,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 1,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0011488320207788747,
+          "activation_intervals": [
+            [
+              126344.0,
+              126618.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb07",
+      "folds": 3,
+      "predictor_sn": 0.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.0,
+      "detector_active_fraction": 0.0,
+      "folds_detail": [
+        {
+          "patient": "chb07",
+          "heldout": 0,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 57.278333333333336,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 140,
+          "detector_false_events": 137,
+          "detector_hours": 66.96166666666667,
+          "detector_far": 2.0459466859148265,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb07",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 57.278333333333336,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 68,
+          "detector_false_events": 65,
+          "detector_hours": 66.96166666666667,
+          "detector_far": 0.970704632003385,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb07",
+          "heldout": 2,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 57.278333333333336,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 40,
+          "detector_false_events": 37,
+          "detector_hours": 66.96166666666667,
+          "detector_far": 0.5525549443711576,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    },
+    {
+      "patient": "chb08",
+      "folds": 5,
+      "predictor_sn": 1.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 1.0,
+      "two_stage_far": 9.234923492349234,
+      "detector_active_fraction": 0.5156146732942712,
+      "folds_detail": [
+        {
+          "patient": "chb08",
+          "heldout": 0,
+          "sop": 3168.0,
+          "prediction_alarms": 10068,
+          "preictal_alarms": 1300,
+          "ictal_alarms": 8,
+          "predictor_success": true,
+          "predictor_false_alarms": 1308,
+          "predictor_hours": 6.216111111111111,
+          "predictor_far": 210.42094914648314,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 488,
+          "detector_false_events": 483,
+          "detector_hours": 19.75111111111111,
+          "detector_far": 24.454320432043204,
+          "two_stage_success": true,
+          "two_stage_latency": 2.0,
+          "two_stage_events": 267,
+          "two_stage_false_events": 262,
+          "two_stage_far": 13.265076507650765,
+          "two_stage_far_total_hours": 13.095998444919609,
+          "detector_active_fraction": 0.5712421204631918,
+          "activation_intervals": [
+            [
+              36.0,
+              2841.0
+            ],
+            [
+              3144.0,
+              6354.0
+            ],
+            [
+              11770.0,
+              33104.0
+            ],
+            [
+              52130.0,
+              59262.0
+            ],
+            [
+              65370.0,
+              75016.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb08",
+          "heldout": 1,
+          "sop": 3343.0,
+          "prediction_alarms": 5460,
+          "preictal_alarms": 849,
+          "ictal_alarms": 9,
+          "predictor_success": true,
+          "predictor_false_alarms": 236,
+          "predictor_hours": 6.216111111111111,
+          "predictor_far": 37.96585932612387,
+          "detector_success": true,
+          "detector_latency": 6.0,
+          "detector_events": 85,
+          "detector_false_events": 80,
+          "detector_hours": 19.75111111111111,
+          "detector_far": 4.05040504050405,
+          "two_stage_success": true,
+          "two_stage_latency": 6.0,
+          "two_stage_events": 71,
+          "two_stage_false_events": 66,
+          "two_stage_far": 3.3415841584158414,
+          "two_stage_far_total_hours": 3.298991974674405,
+          "detector_active_fraction": 0.5737413568076422,
+          "activation_intervals": [
+            [
+              34.0,
+              6519.0
+            ],
+            [
+              11802.0,
+              13846.0
+            ],
+            [
+              13938.0,
+              32807.0
+            ],
+            [
+              52158.0,
+              59431.0
+            ],
+            [
+              65378.0,
+              74801.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb08",
+          "heldout": 2,
+          "sop": 2796.5,
+          "prediction_alarms": 2955,
+          "preictal_alarms": 9,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 93,
+          "predictor_hours": 6.216111111111111,
+          "predictor_far": 14.961122531057288,
+          "detector_success": true,
+          "detector_latency": 8.0,
+          "detector_events": 243,
+          "detector_false_events": 238,
+          "detector_hours": 19.75111111111111,
+          "detector_far": 12.049954995499549,
+          "two_stage_success": true,
+          "two_stage_latency": 8.0,
+          "two_stage_events": 179,
+          "two_stage_false_events": 174,
+          "two_stage_far": 8.809630963096309,
+          "two_stage_far_total_hours": 8.697342478687068,
+          "detector_active_fraction": 0.4882397045347255,
+          "activation_intervals": [
+            [
+              34.0,
+              5980.5
+            ],
+            [
+              11780.0,
+              21122.0
+            ],
+            [
+              23970.0,
+              28892.5
+            ],
+            [
+              29952.0,
+              32800.5
+            ],
+            [
+              52326.0,
+              58852.5
+            ],
+            [
+              66368.0,
+              71006.5
+            ],
+            [
+              71094.0,
+              73890.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb08",
+          "heldout": 3,
+          "sop": 2525.75,
+          "prediction_alarms": 2865,
+          "preictal_alarms": 23,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 84,
+          "predictor_hours": 6.216111111111111,
+          "predictor_far": 13.513271963535615,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 464,
+          "detector_false_events": 459,
+          "detector_hours": 19.75111111111111,
+          "detector_far": 23.23919891989199,
+          "two_stage_success": true,
+          "two_stage_latency": 1.0,
+          "two_stage_events": 211,
+          "two_stage_false_events": 206,
+          "two_stage_far": 10.429792979297929,
+          "two_stage_far_total_hours": 10.296853739135265,
+          "detector_active_fraction": 0.42636972036322235,
+          "activation_intervals": [
+            [
+              72.0,
+              5713.75
+            ],
+            [
+              11776.0,
+              22271.75
+            ],
+            [
+              23966.0,
+              27777.0
+            ],
+            [
+              52208.0,
+              58599.75
+            ],
+            [
+              66368.0,
+              70733.75
+            ]
+          ]
+        },
+        {
+          "patient": "chb08",
+          "heldout": 4,
+          "sop": 2915.25,
+          "prediction_alarms": 6432,
+          "preictal_alarms": 113,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 52,
+          "predictor_hours": 6.216111111111111,
+          "predictor_far": 8.365358834569667,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 268,
+          "detector_false_events": 263,
+          "detector_hours": 19.75111111111111,
+          "detector_far": 13.315706570657065,
+          "two_stage_success": true,
+          "two_stage_latency": 3.0,
+          "two_stage_events": 209,
+          "two_stage_false_events": 204,
+          "two_stage_far": 10.328532853285328,
+          "two_stage_far_total_hours": 10.196884285357253,
+          "detector_active_fraction": 0.5184804643025742,
+          "activation_intervals": [
+            [
+              30.0,
+              6113.25
+            ],
+            [
+              11768.0,
+              32701.25
+            ],
+            [
+              52154.0,
+              56347.0
+            ],
+            [
+              65592.0,
+              70553.25
+            ],
+            [
+              70856.0,
+              73781.25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb09",
+      "folds": 4,
+      "predictor_sn": 0.5,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.5,
+      "two_stage_far": 0.044252501495570654,
+      "detector_active_fraction": 0.019535055048499977,
+      "folds_detail": [
+        {
+          "patient": "chb09",
+          "heldout": 0,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 55.985,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 7.0,
+          "detector_events": 28,
+          "detector_false_events": 24,
+          "detector_hours": 67.79277777777777,
+          "detector_far": 0.35402001196456523,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb09",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 101,
+          "preictal_alarms": 0,
+          "ictal_alarms": 27,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 55.985,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 59,
+          "detector_false_events": 55,
+          "detector_hours": 67.79277777777777,
+          "detector_far": 0.8112958607521287,
+          "two_stage_success": true,
+          "two_stage_latency": 25.0,
+          "two_stage_events": 11,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.1032558368229982,
+          "two_stage_far_total_hours": 0.1031391969876806,
+          "detector_active_fraction": 0.03166209634510703,
+          "activation_intervals": [
+            [
+              77899.0,
+              81543.0
+            ],
+            [
+              97412.0,
+              97466.0
+            ],
+            [
+              103658.0,
+              107314.0
+            ],
+            [
+              243962.0,
+              247604.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb09",
+          "heldout": 2,
+          "sop": 3600.0,
+          "prediction_alarms": 112,
+          "preictal_alarms": 0,
+          "ictal_alarms": 24,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 55.985,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 29,
+          "detector_false_events": 25,
+          "detector_hours": 67.79277777777777,
+          "detector_far": 0.3687708457964221,
+          "two_stage_success": true,
+          "two_stage_latency": 24.0,
+          "two_stage_events": 9,
+          "two_stage_false_events": 5,
+          "two_stage_far": 0.07375416915928443,
+          "two_stage_far_total_hours": 0.07367085499120044,
+          "detector_active_fraction": 0.04647812384889289,
+          "activation_intervals": [
+            [
+              77889.0,
+              81543.0
+            ],
+            [
+              97410.0,
+              101068.0
+            ],
+            [
+              103656.0,
+              103703.0
+            ],
+            [
+              103704.0,
+              107314.0
+            ],
+            [
+              243958.0,
+              247604.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb09",
+          "heldout": 3,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 55.985,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 52,
+          "detector_false_events": 48,
+          "detector_hours": 67.79277777777777,
+          "detector_far": 0.7080400239291305,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "folds": 7,
+      "predictor_sn": 1.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 1.0,
+      "two_stage_far": 0.15459834649752038,
+      "detector_active_fraction": 0.10352268093741424,
+      "folds_detail": [
+        {
+          "patient": "chb10",
+          "heldout": 0,
+          "sop": 1944.6666666666667,
+          "prediction_alarms": 1259,
+          "preictal_alarms": 0,
+          "ictal_alarms": 10,
+          "predictor_success": true,
+          "predictor_false_alarms": 6,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.20829717063009895,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 25,
+          "detector_false_events": 18,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 0.3607294751608809,
+          "two_stage_success": true,
+          "two_stage_latency": 17.0,
+          "two_stage_events": 14,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.140283684784787,
+          "two_stage_far_total_hours": 0.13993625126331338,
+          "detector_active_fraction": 0.15168645394875668,
+          "activation_intervals": [
+            [
+              7458.0,
+              9402.666666666666
+            ],
+            [
+              37926.0,
+              39872.666666666664
+            ],
+            [
+              63950.0,
+              63968.0
+            ],
+            [
+              63970.0,
+              65922.66666666667
+            ],
+            [
+              111770.0,
+              113718.66666666667
+            ],
+            [
+              122126.0,
+              124132.66666666667
+            ],
+            [
+              139228.0,
+              141236.66666666666
+            ],
+            [
+              154280.0,
+              156282.66666666666
+            ],
+            [
+              161967.0,
+              164295.66666666666
+            ],
+            [
+              165746.0,
+              176274.66666666666
+            ],
+            [
+              179470.0,
+              181518.66666666666
+            ]
+          ]
+        },
+        {
+          "patient": "chb10",
+          "heldout": 1,
+          "sop": 1070.0,
+          "prediction_alarms": 598,
+          "preictal_alarms": 0,
+          "ictal_alarms": 27,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 17,
+          "detector_false_events": 10,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 0.20040526397826716,
+          "two_stage_success": true,
+          "two_stage_latency": 18.0,
+          "two_stage_events": 11,
+          "two_stage_false_events": 4,
+          "two_stage_far": 0.08016210559130686,
+          "two_stage_far_total_hours": 0.07996357215046479,
+          "detector_active_fraction": 0.06950167146077899,
+          "activation_intervals": [
+            [
+              63948.0,
+              65048.0
+            ],
+            [
+              118926.0,
+              120268.0
+            ],
+            [
+              122126.0,
+              122178.0
+            ],
+            [
+              122180.0,
+              123258.0
+            ],
+            [
+              139228.0,
+              140362.0
+            ],
+            [
+              154278.0,
+              155408.0
+            ],
+            [
+              161971.0,
+              163421.0
+            ],
+            [
+              166666.0,
+              167736.0
+            ],
+            [
+              170312.0,
+              171472.0
+            ],
+            [
+              172420.0,
+              175400.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb10",
+          "heldout": 2,
+          "sop": 1454.5,
+          "prediction_alarms": 796,
+          "preictal_alarms": 0,
+          "ictal_alarms": 26,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 26,
+          "detector_false_events": 19,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 0.3807700015587076,
+          "two_stage_success": true,
+          "two_stage_latency": 14.0,
+          "two_stage_events": 14,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.140283684784787,
+          "two_stage_far_total_hours": 0.13993625126331338,
+          "detector_active_fraction": 0.1163358914272387,
+          "activation_intervals": [
+            [
+              63950.0,
+              65432.5
+            ],
+            [
+              121880.0,
+              123642.5
+            ],
+            [
+              126800.0,
+              128254.5
+            ],
+            [
+              139228.0,
+              139279.0
+            ],
+            [
+              139280.0,
+              140746.5
+            ],
+            [
+              154310.0,
+              155784.5
+            ],
+            [
+              162017.0,
+              165179.5
+            ],
+            [
+              165748.0,
+              171856.5
+            ],
+            [
+              172428.0,
+              175784.5
+            ],
+            [
+              179468.0,
+              180978.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb10",
+          "heldout": 3,
+          "sop": 2145.0,
+          "prediction_alarms": 680,
+          "preictal_alarms": 0,
+          "ictal_alarms": 26,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 58,
+          "detector_false_events": 51,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 1.0220668462891624,
+          "two_stage_success": true,
+          "two_stage_latency": 7.0,
+          "two_stage_events": 29,
+          "two_stage_false_events": 22,
+          "two_stage_far": 0.44089158075218776,
+          "two_stage_far_total_hours": 0.43979964682755635,
+          "detector_active_fraction": 0.12959651714219078,
+          "activation_intervals": [
+            [
+              63950.0,
+              66125.0
+            ],
+            [
+              118926.0,
+              121341.0
+            ],
+            [
+              121926.0,
+              124333.0
+            ],
+            [
+              139228.0,
+              141437.0
+            ],
+            [
+              154278.0,
+              154329.0
+            ],
+            [
+              154330.0,
+              156483.0
+            ],
+            [
+              161973.0,
+              164496.0
+            ],
+            [
+              167078.0,
+              176475.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb10",
+          "heldout": 4,
+          "sop": 1313.2,
+          "prediction_alarms": 1204,
+          "preictal_alarms": 2,
+          "ictal_alarms": 33,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 19,
+          "detector_false_events": 12,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 0.24048631677392057,
+          "two_stage_success": true,
+          "two_stage_latency": 3.0,
+          "two_stage_events": 14,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.140283684784787,
+          "two_stage_far_total_hours": 0.13993625126331338,
+          "detector_active_fraction": 0.10059861618595974,
+          "activation_intervals": [
+            [
+              63950.0,
+              65291.2
+            ],
+            [
+              121292.0,
+              123501.2
+            ],
+            [
+              139010.0,
+              140605.2
+            ],
+            [
+              154270.0,
+              155651.2
+            ],
+            [
+              161973.0,
+              162340.0
+            ],
+            [
+              162341.0,
+              163664.2
+            ],
+            [
+              165796.0,
+              171715.2
+            ],
+            [
+              172322.0,
+              175643.2
+            ],
+            [
+              179434.0,
+              180879.2
+            ]
+          ]
+        },
+        {
+          "patient": "chb10",
+          "heldout": 5,
+          "sop": 593.0,
+          "prediction_alarms": 385,
+          "preictal_alarms": 0,
+          "ictal_alarms": 36,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 19,
+          "detector_false_events": 12,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 0.24048631677392057,
+          "two_stage_success": true,
+          "two_stage_latency": 18.0,
+          "two_stage_events": 8,
+          "two_stage_false_events": 1,
+          "two_stage_far": 0.020040526397826715,
+          "two_stage_far_total_hours": 0.019990893037616198,
+          "detector_active_fraction": 0.0439910707344432,
+          "activation_intervals": [
+            [
+              63950.0,
+              64571.0
+            ],
+            [
+              121918.0,
+              122775.0
+            ],
+            [
+              139042.0,
+              139883.0
+            ],
+            [
+              154284.0,
+              154915.0
+            ],
+            [
+              161953.0,
+              162940.0
+            ],
+            [
+              163175.0,
+              163772.0
+            ],
+            [
+              165904.0,
+              166553.0
+            ],
+            [
+              166792.0,
+              167607.0
+            ],
+            [
+              168402.0,
+              168995.0
+            ],
+            [
+              170320.0,
+              170391.0
+            ],
+            [
+              172568.0,
+              173189.0
+            ],
+            [
+              174290.0,
+              174917.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb10",
+          "heldout": 6,
+          "sop": 1930.3333333333333,
+          "prediction_alarms": 499,
+          "preictal_alarms": 2,
+          "ictal_alarms": 20,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 28.805,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 23,
+          "detector_false_events": 16,
+          "detector_hours": 49.89888888888889,
+          "detector_far": 0.32064842236522745,
+          "two_stage_success": true,
+          "two_stage_latency": 1.0,
+          "two_stage_events": 13,
+          "two_stage_false_events": 6,
+          "two_stage_far": 0.12024315838696029,
+          "two_stage_far_total_hours": 0.11994535822569719,
+          "detector_active_fraction": 0.11294854566253151,
+          "activation_intervals": [
+            [
+              63950.0,
+              65908.33333333333
+            ],
+            [
+              119934.0,
+              121866.33333333333
+            ],
+            [
+              121882.0,
+              124114.33333333333
+            ],
+            [
+              139228.0,
+              141222.33333333334
+            ],
+            [
+              154278.0,
+              156268.33333333334
+            ],
+            [
+              161967.0,
+              164281.33333333334
+            ],
+            [
+              166982.0,
+              172332.33333333334
+            ],
+            [
+              173706.0,
+              174321.0
+            ],
+            [
+              174322.0,
+              176260.33333333334
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb11",
+      "folds": 3,
+      "predictor_sn": 0.3333333333333333,
+      "detector_sn": 0.6666666666666666,
+      "two_stage_sn": 0.3333333333333333,
+      "two_stage_far": 0.0,
+      "detector_active_fraction": 0.01122501117710928,
+      "folds_detail": [
+        {
+          "patient": "chb11",
+          "heldout": 0,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 30.08222222222222,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 57,
+          "detector_false_events": 54,
+          "detector_hours": 34.56944444444444,
+          "detector_far": 1.562073121735637,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb11",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 30.08222222222222,
+          "predictor_far": 0.0,
+          "detector_success": false,
+          "detector_latency": NaN,
+          "detector_events": 0,
+          "detector_false_events": 0,
+          "detector_hours": 34.56944444444444,
+          "detector_far": 0.0,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb11",
+          "heldout": 2,
+          "sop": 1451.5,
+          "prediction_alarms": 100,
+          "preictal_alarms": 0,
+          "ictal_alarms": 27,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 30.08222222222222,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 5,
+          "detector_false_events": 0,
+          "detector_hours": 34.56944444444444,
+          "detector_far": 0.0,
+          "two_stage_success": true,
+          "two_stage_latency": 62.0,
+          "two_stage_events": 4,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.03367503353132784,
+          "activation_intervals": [
+            [
+              115244.0,
+              116739.5
+            ],
+            [
+              118842.0,
+              120871.5
+            ],
+            [
+              123914.0,
+              124604.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb14",
+      "folds": 7,
+      "predictor_sn": 0.2857142857142857,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.2857142857142857,
+      "two_stage_far": 3.135752170618704,
+      "detector_active_fraction": 0.34781440781440776,
+      "folds_detail": [
+        {
+          "patient": "chb14",
+          "heldout": 0,
+          "sop": 1720.75,
+          "prediction_alarms": 337,
+          "preictal_alarms": 7,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 7,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 0.7269789983844911,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 153,
+          "detector_false_events": 145,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 5.673419702634554,
+          "two_stage_success": true,
+          "two_stage_latency": 4.0,
+          "two_stage_events": 63,
+          "two_stage_false_events": 60,
+          "two_stage_far": 2.3476219459177465,
+          "two_stage_far_total_hours": 2.3076923076923075,
+          "detector_active_fraction": 0.1951923076923077,
+          "activation_intervals": [
+            [
+              144.0,
+              1872.75
+            ],
+            [
+              6988.0,
+              9200.0
+            ],
+            [
+              9334.0,
+              11374.75
+            ],
+            [
+              14164.0,
+              15914.75
+            ],
+            [
+              16482.0,
+              18500.75
+            ],
+            [
+              42590.0,
+              45852.75
+            ],
+            [
+              75018.0,
+              78536.75
+            ],
+            [
+              79042.0,
+              80768.75
+            ]
+          ]
+        },
+        {
+          "patient": "chb14",
+          "heldout": 1,
+          "sop": 1558.75,
+          "prediction_alarms": 292,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 2,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 0.20770828525271173,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 153,
+          "detector_false_events": 145,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 5.673419702634554,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 47,
+          "two_stage_false_events": 45,
+          "two_stage_far": 1.7607164594383098,
+          "two_stage_far_total_hours": 1.7307692307692308,
+          "detector_active_fraction": 0.15393162393162393,
+          "activation_intervals": [
+            [
+              6992.0,
+              8568.75
+            ],
+            [
+              9592.0,
+              11258.75
+            ],
+            [
+              14164.0,
+              15838.75
+            ],
+            [
+              16542.0,
+              18128.75
+            ],
+            [
+              42592.0,
+              45688.75
+            ],
+            [
+              75024.0,
+              76644.75
+            ],
+            [
+              76762.0,
+              78376.75
+            ],
+            [
+              79040.0,
+              80600.75
+            ]
+          ]
+        },
+        {
+          "patient": "chb14",
+          "heldout": 2,
+          "sop": 1733.6,
+          "prediction_alarms": 404,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 32,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 3.3233325640433877,
+          "detector_success": true,
+          "detector_latency": 5.0,
+          "detector_events": 28,
+          "detector_false_events": 20,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 0.7825406486392488,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 13,
+          "two_stage_false_events": 10,
+          "two_stage_far": 0.3912703243196244,
+          "two_stage_far_total_hours": 0.38461538461538464,
+          "detector_active_fraction": 0.24882478632478633,
+          "activation_intervals": [
+            [
+              146.0,
+              1919.6
+            ],
+            [
+              6982.0,
+              9061.6
+            ],
+            [
+              9592.0,
+              11409.6
+            ],
+            [
+              12200.0,
+              13937.6
+            ],
+            [
+              14164.0,
+              15927.6
+            ],
+            [
+              16482.0,
+              18519.6
+            ],
+            [
+              21448.0,
+              23189.6
+            ],
+            [
+              42592.0,
+              45849.6
+            ],
+            [
+              66168.0,
+              67903.6
+            ],
+            [
+              75016.0,
+              78581.6
+            ],
+            [
+              79012.0,
+              80787.6
+            ]
+          ]
+        },
+        {
+          "patient": "chb14",
+          "heldout": 3,
+          "sop": 2761.4,
+          "prediction_alarms": 2287,
+          "preictal_alarms": 162,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 274,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 28.456035079621508,
+          "detector_success": true,
+          "detector_latency": 6.0,
+          "detector_events": 277,
+          "detector_false_events": 270,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 10.564298756629858,
+          "two_stage_success": true,
+          "two_stage_latency": 6.0,
+          "two_stage_events": 179,
+          "two_stage_false_events": 173,
+          "two_stage_far": 6.768976610729502,
+          "two_stage_far_total_hours": 6.653846153846154,
+          "detector_active_fraction": 0.5426495726495727,
+          "activation_intervals": [
+            [
+              62.0,
+              23479.0
+            ],
+            [
+              33094.0,
+              36019.4
+            ],
+            [
+              42010.0,
+              47429.4
+            ],
+            [
+              57912.0,
+              61177.4
+            ],
+            [
+              61646.0,
+              65987.4
+            ],
+            [
+              66170.0,
+              68949.4
+            ],
+            [
+              75026.0,
+              83665.4
+            ]
+          ]
+        },
+        {
+          "patient": "chb14",
+          "heldout": 4,
+          "sop": 2962.8,
+          "prediction_alarms": 1622,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 65,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 6.750519270713132,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 471,
+          "detector_false_events": 466,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 18.233197113294498,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 122,
+          "two_stage_false_events": 118,
+          "two_stage_far": 4.616989826971568,
+          "two_stage_far_total_hours": 4.538461538461538,
+          "detector_active_fraction": 0.46985042735042737,
+          "activation_intervals": [
+            [
+              54.0,
+              24568.8
+            ],
+            [
+              33124.0,
+              36098.8
+            ],
+            [
+              43086.0,
+              46824.8
+            ],
+            [
+              66166.0,
+              69190.8
+            ],
+            [
+              73960.0,
+              77010.8
+            ],
+            [
+              78294.0,
+              81994.8
+            ],
+            [
+              82700.0,
+              85664.8
+            ]
+          ]
+        },
+        {
+          "patient": "chb14",
+          "heldout": 5,
+          "sop": 2793.3333333333335,
+          "prediction_alarms": 77,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 384,
+          "detector_false_events": 379,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 14.829145291713765,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 44,
+          "two_stage_false_events": 41,
+          "two_stage_far": 1.6042083297104601,
+          "two_stage_far_total_hours": 1.5769230769230769,
+          "detector_active_fraction": 0.20352564102564102,
+          "activation_intervals": [
+            [
+              3084.0,
+              5887.333333333334
+            ],
+            [
+              5944.0,
+              11915.333333333334
+            ],
+            [
+              12142.0,
+              15035.333333333334
+            ],
+            [
+              16902.0,
+              21447.333333333332
+            ],
+            [
+              21448.0,
+              24281.333333333332
+            ]
+          ]
+        },
+        {
+          "patient": "chb14",
+          "heldout": 6,
+          "sop": 2727.8333333333335,
+          "prediction_alarms": 4424,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 606,
+          "predictor_hours": 9.62888888888889,
+          "predictor_far": 62.935610431571654,
+          "detector_success": true,
+          "detector_latency": 5.0,
+          "detector_events": 289,
+          "detector_false_events": 282,
+          "detector_hours": 25.557777777777776,
+          "detector_far": 11.033823145813408,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 120,
+          "two_stage_false_events": 114,
+          "two_stage_far": 4.4604816972437185,
+          "two_stage_far_total_hours": 4.384615384615385,
+          "detector_active_fraction": 0.6207264957264957,
+          "activation_intervals": [
+            [
+              30.0,
+              24337.833333333332
+            ],
+            [
+              32774.0,
+              35969.833333333336
+            ],
+            [
+              42008.0,
+              48689.833333333336
+            ],
+            [
+              57824.0,
+              68915.83333333333
+            ],
+            [
+              72416.0,
+              85237.83333333333
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb16",
+      "folds": 6,
+      "predictor_sn": 0.8333333333333334,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.8333333333333334,
+      "two_stage_far": 4.612355863879254,
+      "detector_active_fraction": 0.42305068226120857,
+      "folds_detail": [
+        {
+          "patient": "chb16",
+          "heldout": 0,
+          "sop": 2615.6,
+          "prediction_alarms": 4428,
+          "preictal_alarms": 7,
+          "ictal_alarms": 5,
+          "predictor_success": true,
+          "predictor_false_alarms": 74,
+          "predictor_hours": 7.636111111111111,
+          "predictor_far": 9.690796653328484,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 169,
+          "detector_false_events": 165,
+          "detector_hours": 17.778333333333332,
+          "detector_far": 9.280959970000938,
+          "two_stage_success": true,
+          "two_stage_latency": 0.0,
+          "two_stage_events": 79,
+          "two_stage_false_events": 75,
+          "two_stage_far": 4.218618168182244,
+          "two_stage_far_total_hours": 3.9473684210526314,
+          "detector_active_fraction": 0.541812865497076,
+          "activation_intervals": [
+            [
+              9554.0,
+              14723.6
+            ],
+            [
+              34326.0,
+              34699.0
+            ],
+            [
+              34700.0,
+              43045.6
+            ],
+            [
+              43632.0,
+              46257.6
+            ],
+            [
+              47858.0,
+              71005.6
+            ]
+          ]
+        },
+        {
+          "patient": "chb16",
+          "heldout": 1,
+          "sop": 2798.0,
+          "prediction_alarms": 4326,
+          "preictal_alarms": 25,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 98,
+          "predictor_hours": 7.636111111111111,
+          "predictor_far": 12.833757730083667,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 185,
+          "detector_false_events": 180,
+          "detector_hours": 17.778333333333332,
+          "detector_far": 10.124683603637386,
+          "two_stage_success": true,
+          "two_stage_latency": 4.0,
+          "two_stage_events": 86,
+          "two_stage_false_events": 81,
+          "two_stage_far": 4.556107621636824,
+          "two_stage_far_total_hours": 4.2631578947368425,
+          "detector_active_fraction": 0.4557017543859649,
+          "activation_intervals": [
+            [
+              2988.0,
+              5786.0
+            ],
+            [
+              9516.0,
+              14908.0
+            ],
+            [
+              34692.0,
+              37129.0
+            ],
+            [
+              47864.0,
+              71178.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb16",
+          "heldout": 2,
+          "sop": 3070.0,
+          "prediction_alarms": 3944,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 35,
+          "predictor_hours": 7.636111111111111,
+          "predictor_far": 4.58348490360131,
+          "detector_success": true,
+          "detector_latency": 12.0,
+          "detector_events": 216,
+          "detector_false_events": 207,
+          "detector_hours": 17.778333333333332,
+          "detector_far": 11.643386144182994,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 155,
+          "two_stage_false_events": 147,
+          "two_stage_far": 8.268491609637199,
+          "two_stage_far_total_hours": 7.7368421052631575,
+          "detector_active_fraction": 0.4897076023391813,
+          "activation_intervals": [
+            [
+              3038.0,
+              6200.0
+            ],
+            [
+              9570.0,
+              15164.0
+            ],
+            [
+              32358.0,
+              41560.0
+            ],
+            [
+              52870.0,
+              71448.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb16",
+          "heldout": 3,
+          "sop": 3225.0,
+          "prediction_alarms": 2312,
+          "preictal_alarms": 148,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 12,
+          "predictor_hours": 7.636111111111111,
+          "predictor_far": 1.5714805383775918,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 334,
+          "detector_false_events": 293,
+          "detector_hours": 17.778333333333332,
+          "detector_far": 16.480734977031968,
+          "two_stage_success": true,
+          "two_stage_latency": 2.0,
+          "two_stage_events": 213,
+          "two_stage_false_events": 173,
+          "two_stage_far": 9.730945907940377,
+          "two_stage_far_total_hours": 9.105263157894736,
+          "detector_active_fraction": 0.4022222222222222,
+          "activation_intervals": [
+            [
+              3092.0,
+              6341.0
+            ],
+            [
+              32352.0,
+              41647.0
+            ],
+            [
+              53310.0,
+              55220.0
+            ],
+            [
+              55348.0,
+              71531.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb16",
+          "heldout": 4,
+          "sop": 3027.6666666666665,
+          "prediction_alarms": 491,
+          "preictal_alarms": 85,
+          "ictal_alarms": 60,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 7.636111111111111,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 47,
+          "detector_false_events": 37,
+          "detector_hours": 17.778333333333332,
+          "detector_far": 2.0811849629699073,
+          "two_stage_success": true,
+          "two_stage_latency": 3.0,
+          "two_stage_events": 15,
+          "two_stage_false_events": 9,
+          "two_stage_far": 0.5062341801818694,
+          "two_stage_far_total_hours": 0.47368421052631576,
+          "detector_active_fraction": 0.2887426900584795,
+          "activation_intervals": [
+            [
+              32350.0,
+              43427.666666666664
+            ],
+            [
+              55370.0,
+              60898.0
+            ],
+            [
+              65260.0,
+              71347.66666666667
+            ]
+          ]
+        },
+        {
+          "patient": "chb16",
+          "heldout": 5,
+          "sop": 2414.2,
+          "prediction_alarms": 1191,
+          "preictal_alarms": 58,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 7.636111111111111,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 20,
+          "detector_false_events": 10,
+          "detector_hours": 17.778333333333332,
+          "detector_far": 0.5624824224242992,
+          "two_stage_success": true,
+          "two_stage_latency": 3.0,
+          "two_stage_events": 17,
+          "two_stage_false_events": 7,
+          "two_stage_far": 0.3937376956970095,
+          "two_stage_far_total_hours": 0.3684210526315789,
+          "detector_active_fraction": 0.3601169590643275,
+          "activation_intervals": [
+            [
+              32354.0,
+              41070.2
+            ],
+            [
+              47800.0,
+              50560.2
+            ],
+            [
+              53310.0,
+              63116.0
+            ],
+            [
+              65058.0,
+              70744.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb17",
+      "folds": 3,
+      "predictor_sn": 0.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.6690561529271206,
+      "detector_active_fraction": 0.058658626890934096,
+      "folds_detail": [
+        {
+          "patient": "chb17",
+          "heldout": 0,
+          "sop": 296.0,
+          "prediction_alarms": 78,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 8,
+          "predictor_hours": 13.11,
+          "predictor_far": 0.6102212051868803,
+          "detector_success": true,
+          "detector_latency": 30.0,
+          "detector_events": 8,
+          "detector_false_events": 5,
+          "detector_hours": 20.925,
+          "detector_far": 0.23894862604540024,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 2,
+          "two_stage_false_events": 1,
+          "two_stage_far": 0.04778972520908004,
+          "two_stage_far_total_hours": 0.04760393525864805,
+          "detector_active_fraction": 0.011054691632286047,
+          "activation_intervals": [
+            [
+              35240.0,
+              35762.0
+            ],
+            [
+              44090.0,
+              44400.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb17",
+          "heldout": 1,
+          "sop": 140.0,
+          "prediction_alarms": 6,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 13.11,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 33.0,
+          "detector_events": 29,
+          "detector_false_events": 26,
+          "detector_hours": 20.925,
+          "detector_far": 1.2425328554360813,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 1,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0020099439331429177,
+          "activation_intervals": [
+            [
+              35396.0,
+              35546.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb17",
+          "heldout": 2,
+          "sop": 2198.5,
+          "prediction_alarms": 143,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 13.11,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 12.0,
+          "detector_events": 149,
+          "detector_false_events": 146,
+          "detector_hours": 20.925,
+          "detector_far": 6.9772998805256865,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 43,
+          "two_stage_false_events": 41,
+          "two_stage_far": 1.9593787335722819,
+          "two_stage_far_total_hours": 1.95176134560457,
+          "detector_active_fraction": 0.16291124510737331,
+          "activation_intervals": [
+            [
+              222.0,
+              12540.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb18",
+      "folds": 6,
+      "predictor_sn": 0.16666666666666666,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.16666666666666666,
+      "two_stage_far": 0.431357839459865,
+      "detector_active_fraction": 0.03571502811470383,
+      "folds_detail": [
+        {
+          "patient": "chb18",
+          "heldout": 0,
+          "sop": 1381.0,
+          "prediction_alarms": 398,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.968333333333334,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 11.0,
+          "detector_events": 83,
+          "detector_false_events": 77,
+          "detector_hours": 35.54666666666667,
+          "detector_far": 2.166166541635409,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 32,
+          "two_stage_false_events": 28,
+          "two_stage_far": 0.7876969242310577,
+          "two_stage_far_total_hours": 0.7857566025381185,
+          "detector_active_fraction": 0.052196688597175016,
+          "activation_intervals": [
+            [
+              109667.0,
+              113540.0
+            ],
+            [
+              122931.0,
+              125752.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb18",
+          "heldout": 1,
+          "sop": 1277.5,
+          "prediction_alarms": 165,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.968333333333334,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 23.0,
+          "detector_events": 133,
+          "detector_false_events": 127,
+          "detector_hours": 35.54666666666667,
+          "detector_far": 3.572768192048012,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 4,
+          "two_stage_false_events": 3,
+          "two_stage_far": 0.08439609902475619,
+          "two_stage_far_total_hours": 0.0841882074147984,
+          "detector_active_fraction": 0.012721773564902871,
+          "activation_intervals": [
+            [
+              122937.0,
+              124568.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb18",
+          "heldout": 2,
+          "sop": 2483.5,
+          "prediction_alarms": 482,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.968333333333334,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 20,
+          "detector_false_events": 14,
+          "detector_hours": 35.54666666666667,
+          "detector_far": 0.3938484621155289,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 10,
+          "two_stage_false_events": 8,
+          "two_stage_far": 0.2250562640660165,
+          "two_stage_far_total_hours": 0.22450188643946242,
+          "detector_active_fraction": 0.04723893860497022,
+          "activation_intervals": [
+            [
+              121111.0,
+              127170.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb18",
+          "heldout": 3,
+          "sop": 864.25,
+          "prediction_alarms": 340,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.968333333333334,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 144,
+          "detector_false_events": 138,
+          "detector_hours": 35.54666666666667,
+          "detector_far": 3.8822205551387845,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 17,
+          "two_stage_false_events": 14,
+          "two_stage_far": 0.3938484621155289,
+          "two_stage_far_total_hours": 0.39287830126905926,
+          "detector_active_fraction": 0.022465779052726762,
+          "activation_intervals": [
+            [
+              104251.0,
+              105139.25
+            ],
+            [
+              122855.0,
+              124845.25
+            ]
+          ]
+        },
+        {
+          "patient": "chb18",
+          "heldout": 4,
+          "sop": 1279.5,
+          "prediction_alarms": 103,
+          "preictal_alarms": 23,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.968333333333334,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 315,
+          "detector_false_events": 309,
+          "detector_hours": 35.54666666666667,
+          "detector_far": 8.692798199549888,
+          "two_stage_success": true,
+          "two_stage_latency": 2.0,
+          "two_stage_events": 22,
+          "two_stage_false_events": 19,
+          "two_stage_far": 0.5345086271567892,
+          "two_stage_far_total_hours": 0.5331919802937233,
+          "detector_active_fraction": 0.03529668547909326,
+          "activation_intervals": [
+            [
+              111931.0,
+              113394.5
+            ],
+            [
+              118591.0,
+              119874.5
+            ],
+            [
+              122851.0,
+              123349.0
+            ],
+            [
+              123939.0,
+              125218.5
+            ]
+          ]
+        },
+        {
+          "patient": "chb18",
+          "heldout": 5,
+          "sop": 1206.6666666666667,
+          "prediction_alarms": 275,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 26.968333333333334,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 276,
+          "detector_false_events": 270,
+          "detector_hours": 35.54666666666667,
+          "detector_far": 7.595648912228057,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 23,
+          "two_stage_false_events": 20,
+          "two_stage_far": 0.5626406601650412,
+          "two_stage_far_total_hours": 0.5612547160986561,
+          "detector_active_fraction": 0.04437030338935487,
+          "activation_intervals": [
+            [
+              103737.0,
+              106397.66666666667
+            ],
+            [
+              110339.0,
+              113367.66666666667
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb19",
+      "folds": 3,
+      "predictor_sn": 0.0,
+      "detector_sn": 0.6666666666666666,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.0,
+      "detector_active_fraction": 0.0,
+      "folds_detail": [
+        {
+          "patient": "chb19",
+          "heldout": 0,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.08277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 16,
+          "detector_false_events": 13,
+          "detector_hours": 29.863888888888887,
+          "detector_far": 0.43530834340991537,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb19",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.08277777777778,
+          "predictor_far": 0.0,
+          "detector_success": false,
+          "detector_latency": NaN,
+          "detector_events": 0,
+          "detector_false_events": 0,
+          "detector_hours": 29.863888888888887,
+          "detector_far": 0.0,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb19",
+          "heldout": 2,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.08277777777778,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 11,
+          "detector_false_events": 8,
+          "detector_hours": 29.863888888888887,
+          "detector_far": 0.26788205748302485,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    },
+    {
+      "patient": "chb20",
+      "folds": 6,
+      "predictor_sn": 1.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 1.0,
+      "two_stage_far": 2.045877247365158,
+      "detector_active_fraction": 0.34237416636474644,
+      "folds_detail": [
+        {
+          "patient": "chb20",
+          "heldout": 0,
+          "sop": 3586.8,
+          "prediction_alarms": 14280,
+          "preictal_alarms": 1793,
+          "ictal_alarms": 9,
+          "predictor_success": true,
+          "predictor_false_alarms": 909,
+          "predictor_hours": 16.784444444444443,
+          "predictor_far": 54.157288494637896,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 102,
+          "detector_false_events": 98,
+          "detector_hours": 26.883333333333333,
+          "detector_far": 3.6453812771233727,
+          "two_stage_success": true,
+          "two_stage_latency": 0.0,
+          "two_stage_events": 82,
+          "two_stage_false_events": 78,
+          "two_stage_far": 2.9014259144451335,
+          "two_stage_far_total_hours": 2.825973189485125,
+          "detector_active_fraction": 0.39491163801779317,
+          "activation_intervals": [
+            [
+              28810.0,
+              32529.0
+            ],
+            [
+              32566.0,
+              53090.8
+            ],
+            [
+              61217.0,
+              66177.8
+            ],
+            [
+              89333.0,
+              102951.8
+            ]
+          ]
+        },
+        {
+          "patient": "chb20",
+          "heldout": 1,
+          "sop": 2694.4,
+          "prediction_alarms": 7570,
+          "preictal_alarms": 748,
+          "ictal_alarms": 426,
+          "predictor_success": true,
+          "predictor_false_alarms": 136,
+          "predictor_hours": 16.784444444444443,
+          "predictor_far": 8.102740632861115,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 27,
+          "detector_false_events": 17,
+          "detector_hours": 26.883333333333333,
+          "detector_far": 0.6323620582765034,
+          "two_stage_success": true,
+          "two_stage_latency": 4.0,
+          "two_stage_events": 25,
+          "two_stage_false_events": 15,
+          "two_stage_far": 0.5579665220086795,
+          "two_stage_far_total_hours": 0.5434563825932933,
+          "detector_active_fraction": 0.31194396360855037,
+          "activation_intervals": [
+            [
+              31106.0,
+              38543.0
+            ],
+            [
+              38580.0,
+              52200.4
+            ],
+            [
+              89337.0,
+              94149.4
+            ],
+            [
+              94205.0,
+              97233.4
+            ],
+            [
+              97273.0,
+              102043.4
+            ]
+          ]
+        },
+        {
+          "patient": "chb20",
+          "heldout": 2,
+          "sop": 3087.0,
+          "prediction_alarms": 7691,
+          "preictal_alarms": 611,
+          "ictal_alarms": 6,
+          "predictor_success": true,
+          "predictor_false_alarms": 116,
+          "predictor_hours": 16.784444444444443,
+          "predictor_far": 6.911161128028598,
+          "detector_success": true,
+          "detector_latency": 5.0,
+          "detector_events": 44,
+          "detector_false_events": 32,
+          "detector_hours": 26.883333333333333,
+          "detector_far": 1.1903285802851828,
+          "two_stage_success": true,
+          "two_stage_latency": 5.0,
+          "two_stage_events": 36,
+          "two_stage_false_events": 24,
+          "two_stage_far": 0.8927464352138872,
+          "two_stage_far_total_hours": 0.8695302121492693,
+          "detector_active_fraction": 0.3166337909101888,
+          "activation_intervals": [
+            [
+              31112.0,
+              41615.0
+            ],
+            [
+              41652.0,
+              52589.0
+            ],
+            [
+              89347.0,
+              102434.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb20",
+          "heldout": 3,
+          "sop": 2493.2,
+          "prediction_alarms": 3925,
+          "preictal_alarms": 586,
+          "ictal_alarms": 416,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 16.784444444444443,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 4.0,
+          "detector_events": 39,
+          "detector_false_events": 28,
+          "detector_hours": 26.883333333333333,
+          "detector_far": 1.041537507749535,
+          "two_stage_success": true,
+          "two_stage_latency": 4.0,
+          "two_stage_events": 25,
+          "two_stage_false_events": 14,
+          "two_stage_far": 0.5207687538747675,
+          "two_stage_far_total_hours": 0.5072259570870737,
+          "detector_active_fraction": 0.24723239805160824,
+          "activation_intervals": [
+            [
+              31208.0,
+              44944.0
+            ],
+            [
+              45020.0,
+              51987.2
+            ],
+            [
+              94427.0,
+              97022.2
+            ],
+            [
+              98103.0,
+              101786.2
+            ]
+          ]
+        },
+        {
+          "patient": "chb20",
+          "heldout": 4,
+          "sop": 3587.2,
+          "prediction_alarms": 13129,
+          "preictal_alarms": 1267,
+          "ictal_alarms": 4,
+          "predictor_success": true,
+          "predictor_false_alarms": 681,
+          "predictor_hours": 16.784444444444443,
+          "predictor_far": 40.5732821395472,
+          "detector_success": true,
+          "detector_latency": 6.0,
+          "detector_events": 266,
+          "detector_false_events": 261,
+          "detector_hours": 26.883333333333333,
+          "detector_far": 9.708617482951023,
+          "two_stage_success": true,
+          "two_stage_latency": 6.0,
+          "two_stage_events": 123,
+          "two_stage_false_events": 118,
+          "two_stage_far": 4.389336639801612,
+          "two_stage_far_total_hours": 4.275190209733908,
+          "detector_active_fraction": 0.3883297773841633,
+          "activation_intervals": [
+            [
+              28828.0,
+              49067.0
+            ],
+            [
+              49204.0,
+              53087.2
+            ],
+            [
+              61225.0,
+              66024.2
+            ],
+            [
+              89705.0,
+              102952.2
+            ]
+          ]
+        },
+        {
+          "patient": "chb20",
+          "heldout": 5,
+          "sop": 3599.8,
+          "prediction_alarms": 14432,
+          "preictal_alarms": 1733,
+          "ictal_alarms": 6,
+          "predictor_success": true,
+          "predictor_false_alarms": 908,
+          "predictor_hours": 16.784444444444443,
+          "predictor_far": 54.097709519396275,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 107,
+          "detector_false_events": 102,
+          "detector_hours": 26.883333333333333,
+          "detector_far": 3.7941723496590205,
+          "two_stage_success": true,
+          "two_stage_latency": 1.0,
+          "two_stage_events": 86,
+          "two_stage_false_events": 81,
+          "two_stage_far": 3.0130192188468694,
+          "two_stage_far_total_hours": 2.9346644660037837,
+          "detector_active_fraction": 0.39519343021617487,
+          "activation_intervals": [
+            [
+              28806.0,
+              53105.8
+            ],
+            [
+              61219.0,
+              66190.8
+            ],
+            [
+              89327.0,
+              98631.0
+            ],
+            [
+              98677.0,
+              102964.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb21",
+      "folds": 4,
+      "predictor_sn": 0.0,
+      "detector_sn": 0.75,
+      "two_stage_sn": 0.0,
+      "two_stage_far": 0.0,
+      "detector_active_fraction": 0.0,
+      "folds_detail": [
+        {
+          "patient": "chb21",
+          "heldout": 0,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.644444444444446,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 2.0,
+          "detector_events": 607,
+          "detector_false_events": 603,
+          "detector_hours": 32.77444444444444,
+          "detector_far": 18.39848120147812,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb21",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.644444444444446,
+          "predictor_far": 0.0,
+          "detector_success": false,
+          "detector_latency": NaN,
+          "detector_events": 0,
+          "detector_false_events": 0,
+          "detector_hours": 32.77444444444444,
+          "detector_far": 0.0,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb21",
+          "heldout": 2,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.644444444444446,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 5.0,
+          "detector_events": 16,
+          "detector_false_events": 12,
+          "detector_hours": 32.77444444444444,
+          "detector_far": 0.36613892938264914,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb21",
+          "heldout": 3,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 25.644444444444446,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 16,
+          "detector_false_events": 12,
+          "detector_hours": 32.77444444444444,
+          "detector_far": 0.36613892938264914,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    },
+    {
+      "patient": "chb22",
+      "folds": 3,
+      "predictor_sn": 1.0,
+      "detector_sn": 1.0,
+      "two_stage_sn": 1.0,
+      "two_stage_far": 0.5816562842216757,
+      "detector_active_fraction": 0.062401815846847654,
+      "folds_detail": [
+        {
+          "patient": "chb22",
+          "heldout": 0,
+          "sop": 837.0,
+          "prediction_alarms": 178,
+          "preictal_alarms": 0,
+          "ictal_alarms": 8,
+          "predictor_success": true,
+          "predictor_false_alarms": 12,
+          "predictor_hours": 18.944444444444443,
+          "predictor_far": 0.6334310850439884,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 119,
+          "detector_false_events": 116,
+          "detector_hours": 30.94611111111111,
+          "detector_far": 3.7484516094285767,
+          "two_stage_success": true,
+          "two_stage_latency": 43.0,
+          "two_stage_events": 34,
+          "two_stage_false_events": 31,
+          "two_stage_far": 1.0017413783817748,
+          "two_stage_far_total_hours": 0.9999104022937013,
+          "detector_active_fraction": 0.05524594570378998,
+          "activation_intervals": [
+            [
+              4536.0,
+              5457.0
+            ],
+            [
+              61021.0,
+              61036.0
+            ],
+            [
+              61037.0,
+              61892.0
+            ],
+            [
+              77913.0,
+              79674.0
+            ],
+            [
+              98497.0,
+              99390.0
+            ],
+            [
+              102429.0,
+              103266.0
+            ],
+            [
+              103747.0,
+              104624.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb22",
+          "heldout": 1,
+          "sop": 3600.0,
+          "prediction_alarms": 46,
+          "preictal_alarms": 0,
+          "ictal_alarms": 11,
+          "predictor_success": true,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 18.944444444444443,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 3.0,
+          "detector_events": 35,
+          "detector_false_events": 32,
+          "detector_hours": 30.94611111111111,
+          "detector_far": 1.0340556163940902,
+          "two_stage_success": true,
+          "two_stage_latency": 31.0,
+          "two_stage_events": 12,
+          "two_stage_false_events": 9,
+          "two_stage_far": 0.29082814211083785,
+          "two_stage_far_total_hours": 0.2902965684078488,
+          "detector_active_fraction": 0.0655317623868829,
+          "activation_intervals": [
+            [
+              61003.0,
+              64633.0
+            ],
+            [
+              78781.0,
+              78824.0
+            ],
+            [
+              98519.0,
+              102155.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb22",
+          "heldout": 2,
+          "sop": 869.0,
+          "prediction_alarms": 374,
+          "preictal_alarms": 0,
+          "ictal_alarms": 16,
+          "predictor_success": true,
+          "predictor_false_alarms": 96,
+          "predictor_hours": 18.944444444444443,
+          "predictor_far": 5.067448680351907,
+          "detector_success": true,
+          "detector_latency": 11.0,
+          "detector_events": 32,
+          "detector_false_events": 29,
+          "detector_hours": 30.94611111111111,
+          "detector_far": 0.9371129023571442,
+          "two_stage_success": true,
+          "two_stage_latency": 41.0,
+          "two_stage_events": 17,
+          "two_stage_false_events": 14,
+          "two_stage_far": 0.4523993321724144,
+          "two_stage_far_total_hours": 0.4515724397455425,
+          "detector_active_fraction": 0.06642773944987009,
+          "activation_intervals": [
+            [
+              4478.0,
+              6289.0
+            ],
+            [
+              61001.0,
+              61918.0
+            ],
+            [
+              77881.0,
+              79708.0
+            ],
+            [
+              98515.0,
+              98546.0
+            ],
+            [
+              98547.0,
+              99426.0
+            ],
+            [
+              102369.0,
+              103322.0
+            ],
+            [
+              103683.0,
+              104672.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "patient": "chb23",
+      "folds": 5,
+      "predictor_sn": 0.4,
+      "detector_sn": 1.0,
+      "two_stage_sn": 0.4,
+      "two_stage_far": 1.034371016872259,
+      "detector_active_fraction": 0.1659693749477031,
+      "folds_detail": [
+        {
+          "patient": "chb23",
+          "heldout": 0,
+          "sop": 3504.75,
+          "prediction_alarms": 2078,
+          "preictal_alarms": 107,
+          "ictal_alarms": 0,
+          "predictor_success": true,
+          "predictor_false_alarms": 3,
+          "predictor_hours": 16.21,
+          "predictor_far": 0.1850709438618137,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 277,
+          "detector_false_events": 273,
+          "detector_hours": 25.71611111111111,
+          "detector_far": 10.6159130678995,
+          "two_stage_success": true,
+          "two_stage_latency": 0.0,
+          "two_stage_events": 60,
+          "two_stage_false_events": 56,
+          "two_stage_far": 2.177623193415282,
+          "two_stage_far_total_hours": 2.108610158145762,
+          "detector_active_fraction": 0.3734206342565476,
+          "activation_intervals": [
+            [
+              758.0,
+              4075.0
+            ],
+            [
+              6998.0,
+              35870.75
+            ],
+            [
+              49826.0,
+              53334.75
+            ]
+          ]
+        },
+        {
+          "patient": "chb23",
+          "heldout": 1,
+          "sop": 1127.0,
+          "prediction_alarms": 31,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 16.21,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 335,
+          "detector_false_events": 331,
+          "detector_hours": 25.71611111111111,
+          "detector_far": 12.871308518222472,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 3,
+          "two_stage_false_events": 2,
+          "two_stage_far": 0.07777225690768866,
+          "two_stage_far_total_hours": 0.07530750564806293,
+          "detector_active_fraction": 0.03602209020165677,
+          "activation_intervals": [
+            [
+              18286.0,
+              19443.0
+            ],
+            [
+              22824.0,
+              23975.0
+            ],
+            [
+              25172.0,
+              26305.0
+            ]
+          ]
+        },
+        {
+          "patient": "chb23",
+          "heldout": 2,
+          "sop": 3440.25,
+          "prediction_alarms": 3160,
+          "preictal_alarms": 508,
+          "ictal_alarms": 3,
+          "predictor_success": true,
+          "predictor_false_alarms": 9,
+          "predictor_hours": 16.21,
+          "predictor_far": 0.5552128315854411,
+          "detector_success": true,
+          "detector_latency": 0.0,
+          "detector_events": 255,
+          "detector_false_events": 251,
+          "detector_hours": 25.71611111111111,
+          "detector_far": 9.760418241914925,
+          "two_stage_success": true,
+          "two_stage_latency": 0.0,
+          "two_stage_events": 79,
+          "two_stage_false_events": 75,
+          "two_stage_far": 2.9164596340383246,
+          "two_stage_far_total_hours": 2.8240314618023596,
+          "detector_active_fraction": 0.42040415028031125,
+          "activation_intervals": [
+            [
+              736.0,
+              15197.0
+            ],
+            [
+              15474.0,
+              36064.25
+            ],
+            [
+              48126.0,
+              53264.25
+            ]
+          ]
+        },
+        {
+          "patient": "chb23",
+          "heldout": 3,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 16.21,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 238,
+          "detector_false_events": 222,
+          "detector_hours": 25.71611111111111,
+          "detector_far": 8.63272051675344,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        },
+        {
+          "patient": "chb23",
+          "heldout": 4,
+          "sop": 3600.0,
+          "prediction_alarms": 0,
+          "preictal_alarms": 0,
+          "ictal_alarms": 0,
+          "predictor_success": false,
+          "predictor_false_alarms": 0,
+          "predictor_hours": 16.21,
+          "predictor_far": 0.0,
+          "detector_success": true,
+          "detector_latency": 1.0,
+          "detector_events": 89,
+          "detector_false_events": 77,
+          "detector_hours": 25.71611111111111,
+          "detector_far": 2.994231890946013,
+          "two_stage_success": false,
+          "two_stage_latency": NaN,
+          "two_stage_events": 0,
+          "two_stage_false_events": 0,
+          "two_stage_far": 0.0,
+          "two_stage_far_total_hours": 0.0,
+          "detector_active_fraction": 0.0,
+          "activation_intervals": []
+        }
+      ]
+    }
+  ]
+}

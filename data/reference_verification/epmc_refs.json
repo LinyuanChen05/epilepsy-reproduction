@@ -1,0 +1,894 @@
+{
+  "winterhalder2003": [
+    {
+      "id": "12791335",
+      "source": "MED",
+      "pmid": "12791335",
+      "doi": "10.1016/s1525-5050(03)00105-7",
+      "title": "The seizure prediction characteristic: a general framework to assess and compare seizure prediction methods.",
+      "authorString": "Winterhalder M, Maiwald T, Voss HU, Aschenbrenner-Scheibe R, Timmer J, Schulze-Bonhage A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Winterhalder M",
+            "lastName": "Winterhalder",
+            "firstName": "M",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Epilepsy Center, University of Freiburg, Breisacher Strasse 64, 79106 Freiburg, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Maiwald T",
+            "lastName": "Maiwald",
+            "firstName": "T",
+            "initials": "T"
+          },
+          {
+            "fullName": "Voss HU",
+            "lastName": "Voss",
+            "firstName": "H U",
+            "initials": "HU",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2811-2074"
+            }
+          },
+          {
+            "fullName": "Aschenbrenner-Scheibe R",
+            "lastName": "Aschenbrenner-Scheibe",
+            "firstName": "R",
+            "initials": "R"
+          },
+          {
+            "fullName": "Timmer J",
+            "lastName": "Timmer",
+            "firstName": "J",
+            "initials": "J"
+          },
+          {
+            "fullName": "Schulze-Bonhage A",
+            "lastName": "Schulze-Bonhage",
+            "firstName": "A",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2382-0506"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2382-0506"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2811-2074"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "3",
+        "volume": "4",
+        "journalIssueId": 1123125,
+        "dateOfPublication": "2003 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2003,
+        "journal": {
+          "medlineAbbreviation": "Epilepsy Behav",
+          "title": "Epilepsy & behavior : E&B",
+          "essn": "1525-5069",
+          "issn": "1525-5050",
+          "nlmid": "100892858",
+          "isoabbreviation": "Epilepsy Behav"
+        },
+        "printPublicationDate": "2003-06-01"
+      },
+      "pubYear": "2003",
+      "pageInfo": "318-325",
+      "abstractText": "The unpredictability of seizures is a central problem for all patients suffering from uncontrolled epilepsy. Recently, numerous methods have been suggested that claim to predict from the EEG the onset of epileptic seizures. In parallel, new therapeutic devices are in development that could control upcoming seizures provided that their onset is known in advance. A reliable clinical application controlling seizures, consisting of a seizure prediction method and an intervention system, would improve patient quality of life. The question therefore arises as to whether the performance of the seizure prediction methods is already sufficient for clinical applications. The answer requires assessment criteria to judge and compare these methods, but recognized criteria still do not exist. Based on clinical, behavioral, and statistical considerations, we suggest the \"seizure prediction characteristic\" to evaluate seizure prediction methods. Results of this approach are exemplified by its application to the \"dynamical similarity index\" seizure prediction method using 582 hours of intracranial EEG data, including 88 seizures.",
+      "affiliation": "Epilepsy Center, University of Freiburg, Breisacher Strasse 64, 79106 Freiburg, Germany.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Seizures",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "False Positive Reactions"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Severity of Illness Index"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sensitivity and Specificity"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prospective Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Models, Biological"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Time Factors"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/s1525-5050(03)00105-7"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 144,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2003-12-05",
+      "dateOfCreation": "2003-06-07",
+      "dateOfRevision": "2019-11-07",
+      "firstPublicationDate": "2003-06-01",
+      "firstIndexDate": "2008-01-29",
+      "hasEvaluations": "N"
+    }
+  ],
+  "mormann2007": [
+    {
+      "id": "17008335",
+      "source": "MED",
+      "pmid": "17008335",
+      "doi": "10.1093/brain/awl241",
+      "title": "Seizure prediction: the long and winding road.",
+      "authorString": "Mormann F, Andrzejak RG, Elger CE, Lehnertz K.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mormann F",
+            "lastName": "Mormann",
+            "firstName": "Florian",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1305-8028"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Epileptology, University of Bonn, Bonn, Germany. fmormann@yahoo.de"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Andrzejak RG",
+            "lastName": "Andrzejak",
+            "firstName": "Ralph G",
+            "initials": "RG",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7400-2098"
+            }
+          },
+          {
+            "fullName": "Elger CE",
+            "lastName": "Elger",
+            "firstName": "Christian E",
+            "initials": "CE"
+          },
+          {
+            "fullName": "Lehnertz K",
+            "lastName": "Lehnertz",
+            "firstName": "Klaus",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5529-8559"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5529-8559"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7400-2098"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1305-8028"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "wikipedia"
+        ]
+      },
+      "journalInfo": {
+        "issue": "Pt 2",
+        "volume": "130",
+        "journalIssueId": 1373159,
+        "dateOfPublication": "2007 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2007,
+        "journal": {
+          "medlineAbbreviation": "Brain",
+          "title": "Brain : a journal of neurology",
+          "essn": "1460-2156",
+          "issn": "0006-8950",
+          "isoabbreviation": "Brain",
+          "nlmid": "0372537"
+        },
+        "printPublicationDate": "2007-02-01"
+      },
+      "pubYear": "2007",
+      "pageInfo": "314-333",
+      "abstractText": "The sudden and apparently unpredictable nature of seizures is one of the most disabling aspects of the disease epilepsy. A method capable of predicting the occurrence of seizures from the electroencephalogram (EEG) of epilepsy patients would open new therapeutic possibilities. Since the 1970s investigations on the predictability of seizures have advanced from preliminary descriptions of seizure precursors to controlled studies applying prediction algorithms to continuous multi-day EEG recordings. While most of the studies published in the 1990s and around the turn of the millennium yielded rather promising results, more recent evaluations could not reproduce these optimistic findings, thus raising a debate about the validity and reliability of previous investigations. In this review, we will critically discuss the literature on seizure prediction and address some of the problems and pitfalls involved in the designing and testing of seizure-prediction algorithms. We will give an account of the current state of this research field, point towards possible future developments and propose methodological guidelines for future studies on seizure prediction.",
+      "affiliation": "Department of Epileptology, University of Bonn, Bonn, Germany. fmormann@yahoo.de",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, N.I.H., Intramural",
+          "Research Support, Non-U.S. Gov't",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Intramural NIH HHS",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Brain Mapping",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Predictive Value of Tests"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Processing, Computer-Assisted"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1093/brain/awl241"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 540,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2007-02-20",
+      "dateOfCreation": "2006-09-30",
+      "dateOfRevision": "2015-08-13",
+      "electronicPublicationDate": "2006-09-28",
+      "firstPublicationDate": "2006-09-28",
+      "firstIndexDate": "2008-01-29",
+      "hasEvaluations": "N"
+    }
+  ],
+  "goldberger2000": [
+    {
+      "id": "10851218",
+      "source": "MED",
+      "pmid": "10851218",
+      "doi": "10.1161/01.cir.101.23.e215",
+      "title": "PhysioBank, PhysioToolkit, and PhysioNet: components of a new research resource for complex physiologic signals.",
+      "authorString": "Goldberger AL, Amaral LA, Glass L, Hausdorff JM, Ivanov PC, Mark RG, Mietus JE, Moody GB, Peng CK, Stanley HE.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Goldberger AL",
+            "lastName": "Goldberger",
+            "firstName": "A L",
+            "initials": "AL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, MA 02215, USA. ary@astro.bidmc.harvard.edu"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Amaral LA",
+            "lastName": "Amaral",
+            "firstName": "L A",
+            "initials": "LA"
+          },
+          {
+            "fullName": "Glass L",
+            "lastName": "Glass",
+            "firstName": "L",
+            "initials": "L"
+          },
+          {
+            "fullName": "Hausdorff JM",
+            "lastName": "Hausdorff",
+            "firstName": "J M",
+            "initials": "JM"
+          },
+          {
+            "fullName": "Ivanov PC",
+            "lastName": "Ivanov",
+            "firstName": "P C",
+            "initials": "PC"
+          },
+          {
+            "fullName": "Mark RG",
+            "lastName": "Mark",
+            "firstName": "R G",
+            "initials": "RG"
+          },
+          {
+            "fullName": "Mietus JE",
+            "lastName": "Mietus",
+            "firstName": "J E",
+            "initials": "JE"
+          },
+          {
+            "fullName": "Moody GB",
+            "lastName": "Moody",
+            "firstName": "G B",
+            "initials": "GB"
+          },
+          {
+            "fullName": "Peng CK",
+            "lastName": "Peng",
+            "firstName": "C K",
+            "initials": "CK"
+          },
+          {
+            "fullName": "Stanley HE",
+            "lastName": "Stanley",
+            "firstName": "H E",
+            "initials": "HE"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "23",
+        "volume": "101",
+        "journalIssueId": 1035655,
+        "dateOfPublication": "2000 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2000,
+        "journal": {
+          "medlineAbbreviation": "Circulation",
+          "title": "Circulation",
+          "essn": "1524-4539",
+          "issn": "0009-7322",
+          "nlmid": "0147763",
+          "isoabbreviation": "Circulation"
+        },
+        "printPublicationDate": "2000-06-01"
+      },
+      "pubYear": "2000",
+      "pageInfo": "E215-20",
+      "abstractText": "The newly inaugurated Research Resource for Complex Physiologic Signals, which was created under the auspices of the National Center for Research Resources of the National Institutes of Health, is intended to stimulate current research and new investigations in the study of cardiovascular and other complex biomedical signals. The resource has 3 interdependent components. PhysioBank is a large and growing archive of well-characterized digital recordings of physiological signals and related data for use by the biomedical research community. It currently includes databases of multiparameter cardiopulmonary, neural, and other biomedical signals from healthy subjects and from patients with a variety of conditions with major public health implications, including life-threatening arrhythmias, congestive heart failure, sleep apnea, neurological disorders, and aging. PhysioToolkit is a library of open-source software for physiological signal processing and analysis, the detection of physiologically significant events using both classic techniques and novel methods based on statistical physics and nonlinear dynamics, the interactive display and characterization of signals, the creation of new databases, the simulation of physiological and other signals, the quantitative evaluation and comparison of analysis methods, and the analysis of nonstationary processes. PhysioNet is an on-line forum for the dissemination and exchange of recorded biomedical signals and open-source software for analyzing them. It provides facilities for the cooperative analysis of data and the evaluation of proposed new algorithms. In addition to providing free electronic access to PhysioBank data and PhysioToolkit software via the World Wide Web (http://www.physionet. org), PhysioNet offers services and training via on-line tutorials to assist users with varying levels of expertise.",
+      "affiliation": "Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, MA 02215, USA. ary@astro.bidmc.harvard.edu",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Physiology"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Research"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Internet"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Software"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Databases as Topic"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Non-programmatic"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1161/01.cir.101.23.e215"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 4969,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2000-06-27",
+      "dateOfCreation": "2000-06-14",
+      "dateOfRevision": "2022-04-08",
+      "firstPublicationDate": "2000-06-01",
+      "firstIndexDate": "2008-01-29",
+      "hasEvaluations": "N"
+    }
+  ],
+  "kuhlmann2018": [
+    {
+      "id": "30131521",
+      "source": "MED",
+      "pmid": "30131521",
+      "doi": "10.1038/s41582-018-0055-2",
+      "title": "Seizure prediction - ready for a new era.",
+      "authorString": "Kuhlmann L, Lehnertz K, Richardson MP, Schelter B, Zaveri HP.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Kuhlmann L",
+            "lastName": "Kuhlmann",
+            "firstName": "Levin",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5108-6348"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Human Psychopharmacology, Swinburne University of Technology, Melbourne, Victoria, Australia."
+                },
+                {
+                  "affiliation": "Department of Medicine - St. Vincent's, The University of Melbourne, Parkville, Victoria, Australia."
+                },
+                {
+                  "affiliation": "Department of Biomedical Engineering, The University of Melbourne, Parkville, Victoria, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lehnertz K",
+            "lastName": "Lehnertz",
+            "firstName": "Klaus",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5529-8559"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Epileptology, University of Bonn, Bonn, Germany. Klaus.Lehnertz@ukbonn.de."
+                },
+                {
+                  "affiliation": "Interdisciplinary Center for Complex Systems, University of Bonn, Bonn, Germany. Klaus.Lehnertz@ukbonn.de."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Richardson MP",
+            "lastName": "Richardson",
+            "firstName": "Mark P",
+            "initials": "MP",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8925-3140"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schelter B",
+            "lastName": "Schelter",
+            "firstName": "Björn",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Complex Systems and Mathematical Biology, University of Aberdeen, Aberdeen, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zaveri HP",
+            "lastName": "Zaveri",
+            "firstName": "Hitten P",
+            "initials": "HP",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7830-0052"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Yale University, New Haven, CT, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7830-0052"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8925-3140"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5108-6348"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5529-8559"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "14",
+        "journalIssueId": 2731785,
+        "dateOfPublication": "2018 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "Nat Rev Neurol",
+          "title": "Nature reviews. Neurology",
+          "essn": "1759-4766",
+          "issn": "1759-4758",
+          "isoabbreviation": "Nat Rev Neurol",
+          "nlmid": "101500072"
+        },
+        "printPublicationDate": "2018-10-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "618-630",
+      "abstractText": "Epilepsy is a common disorder characterized by recurrent seizures. An overwhelming majority of people with epilepsy regard the unpredictability of seizures as a major issue. More than 30 years of international effort have been devoted to the prediction of seizures, aiming to remove the burden of unpredictability and to couple novel, time-specific treatment to seizure prediction technology. A highly influential review published in 2007 concluded that insufficient evidence indicated that seizures could be predicted. Since then, several advances have been made, including successful prospective seizure prediction using intracranial EEG in a small number of people in a trial of a real-time seizure prediction device. In this Review, we examine advances in the field, including EEG databases, seizure prediction competitions, the prospective trial mentioned and advances in our understanding of the mechanisms of seizures. We argue that these advances, together with statistical evaluations, set the stage for a resurgence in efforts towards the development of seizure prediction methodologies. We propose new avenues of investigation involving a synergy between mechanisms, models, data, devices and algorithms and refine the existing guidelines for the development of seizure prediction technology to instigate development of a solution that removes the burden of the unpredictability of seizures.",
+      "affiliation": "Centre for Human Psychopharmacology, Swinburne University of Technology, Melbourne, Victoria, Australia.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Seizures",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Monitoring, Ambulatory",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TD",
+                  "qualifierName": "trends"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Databases, Factual"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://aura.abdn.ac.uk/bitstream/2164/11941/1/natureneurolfinalpaper_combined.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41582-018-0055-2"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 276,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2019-08-28",
+      "dateOfCreation": "2018-08-23",
+      "dateOfRevision": "2026-10-10",
+      "firstPublicationDate": "2018-10-01",
+      "firstIndexDate": "2018-08-22",
+      "hasEvaluations": "N"
+    }
+  ]
+}

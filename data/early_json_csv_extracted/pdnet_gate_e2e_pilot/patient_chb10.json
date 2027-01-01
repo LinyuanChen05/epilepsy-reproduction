@@ -1,0 +1,66 @@
+{
+  "patient": "chb10",
+  "folds": 1,
+  "stage1_sn": 0.0,
+  "base": {
+    "early_sn": 0.0,
+    "rescue_sn": 1.0,
+    "combined_sn": 1.0,
+    "early_false": 0,
+    "fallback_false": 16,
+    "pred_hours": 28.805,
+    "det_hours": 49.89888888888889,
+    "early_fpr": 0.0,
+    "fallback_fpr": 0.32064842236522745,
+    "early_latency": NaN,
+    "rescue_latency": 1.0
+  },
+  "gate": {
+    "early_sn": 0.0,
+    "rescue_sn": 1.0,
+    "combined_sn": 1.0,
+    "early_false": 0,
+    "fallback_false": 2,
+    "pred_hours": 28.805,
+    "det_hours": 49.89888888888889,
+    "early_fpr": 0.0,
+    "fallback_fpr": 0.04008105279565343,
+    "early_latency": NaN,
+    "rescue_latency": 1.0
+  },
+  "folds_detail": [
+    {
+      "heldout": 0,
+      "onset": 63933.0,
+      "end": 63968.0,
+      "apt": 1101.0,
+      "sop": 1101.0,
+      "stage1_success": false,
+      "gate_loss": 0.07830794644596567,
+      "base": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 1.0,
+        "early_false": 0,
+        "fallback_false": 16,
+        "det_success": true,
+        "pred_hours": 28.805,
+        "det_hours": 49.89888888888889
+      },
+      "gate": {
+        "early_success": false,
+        "rescue_success": true,
+        "combined_success": true,
+        "early_latency": NaN,
+        "rescue_latency": 1.0,
+        "early_false": 0,
+        "fallback_false": 2,
+        "det_success": true,
+        "pred_hours": 28.805,
+        "det_hours": 49.89888888888889
+      }
+    }
+  ]
+}

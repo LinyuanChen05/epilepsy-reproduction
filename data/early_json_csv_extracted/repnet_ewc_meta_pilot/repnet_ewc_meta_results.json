@@ -1,0 +1,277 @@
+{
+  "patients": [
+    {
+      "patient": "chb01",
+      "folds": [
+        {
+          "heldout": 0,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.9999877822603307,
+          "meta_fpr": 0.0,
+          "forgetting": 7.167102426541838e-07
+        },
+        {
+          "heldout": 1,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.9975466778744064,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.996935790890942,
+          "meta_fpr": 0.0,
+          "forgetting": 2.0784597036841806e-05
+        },
+        {
+          "heldout": 2,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.9925569529934685,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.9913987112728196,
+          "meta_fpr": 0.0,
+          "forgetting": 0.28807844606711114
+        },
+        {
+          "heldout": 3,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 1.8634466308897757e-05
+        },
+        {
+          "heldout": 4,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 1.0750653639720238e-06
+        },
+        {
+          "heldout": 5,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 0.9999901429761312,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.9999334650888857,
+          "meta_fpr": 0.0,
+          "forgetting": 2.183444092599777e-05
+        },
+        {
+          "heldout": 6,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.9995699355636409,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.9994282097834771,
+          "meta_fpr": 0.0,
+          "forgetting": 0.0
+        }
+      ]
+    },
+    {
+      "patient": "chb03",
+      "folds": [
+        {
+          "heldout": 0,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.472644376899696,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.5410809270516717,
+          "meta_fpr": 0.0,
+          "forgetting": 0.268373092631959
+        },
+        {
+          "heldout": 1,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.2779814053280887,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.3247961418609997,
+          "meta_fpr": 0.0,
+          "forgetting": 0.23142435249463347
+        },
+        {
+          "heldout": 2,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.41509795407524713,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.40629230415570483,
+          "meta_fpr": 0.0,
+          "forgetting": 0.2744569282987368
+        },
+        {
+          "heldout": 3,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.8273830808919314,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.7565699152001226,
+          "meta_fpr": 0.0,
+          "forgetting": 0.07363084622720055
+        },
+        {
+          "heldout": 4,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 0.2866616310741135
+        },
+        {
+          "heldout": 5,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 0.27921188889558185
+        },
+        {
+          "heldout": 6,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 0.3807416615188703
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "folds": [
+        {
+          "heldout": 0,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.36641597278180676,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.4082984792090352,
+          "meta_fpr": 0.0,
+          "forgetting": 0.07105123464308398
+        },
+        {
+          "heldout": 1,
+          "tasks": 6,
+          "base_success": false,
+          "base_auc": 0.5843693641840297,
+          "base_fpr": 0.0,
+          "meta_success": false,
+          "meta_auc": 0.5785249031119297,
+          "meta_fpr": 0.0,
+          "forgetting": 0.11680719006021732
+        },
+        {
+          "heldout": 2,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 0.16944889860001636
+        },
+        {
+          "heldout": 3,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0,
+          "forgetting": 0.14694806144262137
+        },
+        {
+          "heldout": 4,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 0.998708159062712,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.9977089009119631,
+          "meta_fpr": 0.0,
+          "forgetting": 0.21385410780999928
+        },
+        {
+          "heldout": 5,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.9999968023739176,
+          "meta_fpr": 0.0,
+          "forgetting": 0.1672806838408323
+        },
+        {
+          "heldout": 6,
+          "tasks": 6,
+          "base_success": true,
+          "base_auc": 0.9920187252983385,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 0.9874764974482944,
+          "meta_fpr": 0.0,
+          "forgetting": 0.1600654096942979
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/repnet",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/repnet_ewc_meta_pilot",
+    "patients": "chb01,chb03,chb10",
+    "max_folds": 0,
+    "epochs_per_task": 5,
+    "ewc_lambda": 1000.0,
+    "forget_frac": 0.05,
+    "batch_size": 128,
+    "eval_batch": 256,
+    "workers": 2,
+    "lr": 0.004,
+    "fc_lr": 0.0003,
+    "pred_threshold": 0.5,
+    "meta_threshold": 0.5,
+    "gpu": 0,
+    "seed": 42,
+    "max_batches": 0
+  },
+  "overall": {
+    "folds": 21,
+    "base_sn": 0.5238095238095238,
+    "meta_sn": 0.5238095238095238,
+    "base_auc": 0.8535372737109284,
+    "meta_auc": 0.8565918490771474,
+    "forgetting": 0.14895702278948347
+  }
+}

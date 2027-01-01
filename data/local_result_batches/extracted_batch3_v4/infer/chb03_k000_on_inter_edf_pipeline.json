@@ -1,0 +1,26 @@
+{
+  "checkpoint": "/home/xchen/simulation/epilepsy_fix_20261229/repnet_r1_loso/main_v4/checkpoints/chb03_k000.pt",
+  "edf": "/home/xchen/chb-mit/chb03/chb03_10.edf",
+  "patient": "chb03",
+  "windows": 240,
+  "duration_sec_of_edf": 3600.0,
+  "win_sec": 15.0,
+  "stride_sec": 15.0,
+  "filter": "none",
+  "missing_channels_zero_filled": [],
+  "window_norm": false,
+  "k_of_n": [
+    8,
+    10
+  ],
+  "refractory_sec": 1800.0,
+  "infer_postprocess": "mmcd_causal_eval",
+  "threshold": 0.5,
+  "alert_count": 0,
+  "alerts_sec_from_edf_start": [],
+  "prob_eval_max": 0.12551471590995789,
+  "fused_vs_unfused_prob_max_abs_diff": 1.1965632438659668e-05,
+  "params_unfused": 175570,
+  "params_fused": 174226,
+  "note": "Single-EDF deterministic inference; fused-vs-unfused max prob diff verifies structural reparameterization on real EDF."
+}

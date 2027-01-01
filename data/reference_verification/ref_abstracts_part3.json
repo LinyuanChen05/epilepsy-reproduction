@@ -1,0 +1,70 @@
+[
+  {
+    "n": 11,
+    "title_en": "The seizure prediction characteristic: A general framework to assess and compare seizure prediction methods",
+    "citation": "M. Winterhalder, T. Maiwald, H. U. Voss, R. Aschenbrenner-Scheibe, J. Timmer, and A. Schulze-Bonhage, “The seizure prediction characteristic: A general framework to assess and compare seizure prediction methods,” Epilepsy & Behavior, vol. 4, no. 3, pp. 318–325, 2003. DOI: 10.1016/S1525-5050(03)00105-7.",
+    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/12791335/",
+    "extra_urls": [
+      "https://doi.org/10.1016/S1525-5050(03)00105-7",
+      "https://linkinghub.elsevier.com/retrieve/pii/S1525505003001057",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12791335&retmode=xml"
+    ],
+    "doi": "10.1016/S1525-5050(03)00105-7",
+    "english_abstract": "The unpredictability of seizures is a central problem for all patients suffering from uncontrolled epilepsy. Recently, numerous methods have been suggested that claim to predict from the EEG the onset of epileptic seizures. In parallel, new therapeutic devices are in development that could control upcoming seizures provided that their onset is known in advance. A reliable clinical application controlling seizures, consisting of a seizure prediction method and an intervention system, would improve patient quality of life. The question therefore arises as to whether the performance of the seizure prediction methods is already sufficient for clinical applications. The answer requires assessment criteria to judge and compare these methods, but recognized criteria still do not exist. Based on clinical, behavioral, and statistical considerations, we suggest the \"seizure prediction characteristic\" to evaluate seizure prediction methods. Results of this approach are exemplified by its application to the \"dynamical similarity index\" seizure prediction method using 582 hours of intracranial EEG data, including 88 seizures.",
+    "abstract_found": true,
+    "abstract_source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12791335&retmode=xml",
+    "chinese_translation": "癫痫发作的不可预测性是所有罹患难以控制癫痫（uncontrolled epilepsy）患者面临的核心问题。近年来，大量方法被提出，声称能够从脑电图（EEG）预测癫痫发作的起始。与此同时，新的治疗设备也在研发之中，只要能够提前获知发作的起始，这些设备便有可能控制即将发生的发作。一个由癫痫发作预测方法和干预系统组成、能够可靠控制癫痫发作的临床应用，将改善患者的生活质量。因此，随之而来的问题是：癫痫发作预测方法的性能是否已经足以满足临床应用的要求。回答这一问题需要用于评判和比较这些方法的评估标准，但目前尚不存在公认的标准。基于临床、行为和统计学的考量，我们提出“癫痫发作预测特征”（seizure prediction characteristic，SPC）来评估癫痫发作预测方法。我们将这一评估途径应用于“动力学相似性指数”（dynamical similarity index）癫痫发作预测方法以实例说明其结果，所用数据为582小时的颅内脑电图（EEG）数据，其中包含88次癫痫发作。",
+    "note": "英文摘要逐字取自 PubMed 官方记录（PMID: 12791335），通过 NCBI 官方 E-utilities efetch XML 接口获取，并与 Europe PMC REST 返回的 PubMed 摘要核对逐字一致。PubMed 网页直接自动抓取会触发 NCBI Cookie/PoW 验证页，但 PMID、题名、6位作者（Winterhalder M, Maiwald T, Voss HU, Aschenbrenner-Scheibe R, Timmer J, Schulze-Bonhage A）、期刊 Epilepsy & Behavior、卷期页码 4(3):318-325、出版时间 2003 Jun 及 DOI 均已在官方 XML 记录中核实匹配。DOI 已通过 doi.org 实测跳转（HTTP 200）至 Elsevier linkinghub（S1525505003001057）。PubMed XML 中 DOI 写作小写 10.1016/s1525-5050(03)00105-7，与引用中大写 S 等价（DOI 不区分大小写）。PubMed 网页题名末尾带句号且 'a general framework' 的 a 为小写（句中式大小写），引用中 Title Case 写法不影响同一文献判定。"
+  },
+  {
+    "n": 12,
+    "title_en": "RepVGG: Making VGG-style ConvNets Great Again",
+    "citation": "X. Ding, X. Zhang, N. Ma, J. Han, G. Ding, and J. Sun, “RepVGG: Making VGG-style ConvNets great again,” in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2021, pp. 13728–13737. DOI: 10.1109/CVPR46437.2021.01352.",
+    "primary_url": "https://openaccess.thecvf.com/content/CVPR2021/html/Ding_RepVGG_Making_VGG-Style_ConvNets_Great_Again_CVPR_2021_paper.html",
+    "extra_urls": [
+      "https://doi.org/10.1109/CVPR46437.2021.01352",
+      "https://arxiv.org/abs/2101.03697",
+      "https://openaccess.thecvf.com/content/CVPR2021/papers/Ding_RepVGG_Making_VGG-Style_ConvNets_Great_Again_CVPR_2021_paper.pdf"
+    ],
+    "doi": "10.1109/CVPR46437.2021.01352",
+    "english_abstract": "We present a simple but powerful architecture of convolutional neural network, which has a VGG-like inference-time body composed of nothing but a stack of 3x3 convolution and ReLU, while the training-time model has a multi-branch topology. Such decoupling of the training-time and inference-time architecture is realized by a structural re-parameterization technique so that the model is named RepVGG. On ImageNet, RepVGG reaches over 80% top-1 accuracy, which is the first time for a plain model, to the best of our knowledge. On NVIDIA 1080Ti GPU, RepVGG models run 83% faster than ResNet-50 or 101% faster than ResNet-101 with higher accuracy and show favorable accuracy-speed trade-off compared to the state-of-the-art models like EfficientNet and RegNet. The code and trained models are available at https://github.com/megvii-model/RepVGG.",
+    "abstract_found": true,
+    "abstract_source_url": "https://openaccess.thecvf.com/content/CVPR2021/html/Ding_RepVGG_Making_VGG-Style_ConvNets_Great_Again_CVPR_2021_paper.html",
+    "chinese_translation": "我们提出了一种简单而强大的卷积神经网络（CNN）架构，其推理阶段的主体具有类似 VGG 的结构，仅由一系列 3x3 卷积和 ReLU 激活函数组成，而训练阶段的模型则具有多分支拓扑结构。这种训练阶段与推理阶段架构的解耦是通过结构重参数化（structural re-parameterization）技术实现的，因此该模型被命名为 RepVGG。在 ImageNet 数据集上，RepVGG 达到了超过 80% 的 top-1 准确率，据我们所知，这是普通单路（plain）模型首次达到这一水平。在 NVIDIA 1080Ti GPU 上，RepVGG 模型的运行速度比 ResNet-50 快 83%，或比 ResNet-101 快 101%，同时准确率更高，并且与 EfficientNet 和 RegNet 等当前最先进的模型相比展现出良好的准确率-速度权衡（accuracy-speed trade-off）。代码和训练好的模型可在 https://github.com/megvii-model/RepVGG 获取。",
+    "note": "英文摘要逐字取自官方 CVF OpenAccess 页面的 abstract 区块（浏览器 UA 请求实测 HTTP 200 并解析成功；WebFetch 工具因 UA 过滤收到 403），与 arXiv:2101.03697v3（CVPR 2021 版本）原始摘要文本完全一致（arXiv 网页将末尾 URL 显示为超链接文字 'this https URL'，底层文本即 https://github.com/megvii-model/RepVGG）。页码注意：所引页码 13728–13737 与 IEEE Xplore / Crossref（DOI 10.1109/CVPR46437.2021.01352，跳转至 ieeexplore.ieee.org/document/9577516）一致，而 CVF OpenAccess 页面 meta 标签 citation_firstpage/citation_lastpage 标注为 13733–13742（CVF 自排页码差异）。作者6人 Xiaohan Ding, Xiangyu Zhang, Ningning Ma, Jungong Han, Guiguang Ding, Jian Sun 均核对一致。CVF 页面标题显示为 'VGG-Style'（Style 大写），Crossref 与 arXiv 为 'VGG-style'；官方标题末词 'Again' 大写。CVF PDF 链接亦实测 HTTP 200。"
+  },
+  {
+    "n": 13,
+    "title_en": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning",
+    "citation": "Y. Gal and Z. Ghahramani, “Dropout as a Bayesian approximation: Representing model uncertainty in deep learning,” in Proc. 33rd Int. Conf. Machine Learning (ICML), PMLR vol. 48, 2016, pp. 1050–1059.",
+    "primary_url": "https://proceedings.mlr.press/v48/gal16.html",
+    "extra_urls": [
+      "https://proceedings.mlr.press/v48/gal16.pdf",
+      "https://arxiv.org/abs/1506.02142"
+    ],
+    "doi": null,
+    "english_abstract": "Deep learning tools have gained tremendous attention in applied machine learning. However such tools for regression and classification do not capture model uncertainty. In comparison, Bayesian models offer a mathematically grounded framework to reason about model uncertainty, but usually come with a prohibitive computational cost. In this paper we develop a new theoretical framework casting dropout training in deep neural networks (NNs) as approximate Bayesian inference in deep Gaussian processes. A direct result of this theory gives us tools to model uncertainty with dropout NNs – extracting information from existing models that has been thrown away so far. This mitigates the problem of representing uncertainty in deep learning without sacrificing either computational complexity or test accuracy. We perform an extensive study of the properties of dropout’s uncertainty. Various network architectures and non-linearities are assessed on tasks of regression and classification, using MNIST as an example. We show a considerable improvement in predictive log-likelihood and RMSE compared to existing state-of-the-art methods, and finish by using dropout’s uncertainty in deep reinforcement learning.",
+    "abstract_found": true,
+    "abstract_source_url": "https://proceedings.mlr.press/v48/gal16.html",
+    "chinese_translation": "深度学习工具在应用机器学习中受到了极大的关注。然而，这些用于回归和分类的工具并不能捕捉模型的不确定性。相比之下，贝叶斯模型（Bayesian models）为推理模型不确定性提供了一个具有数学依据的框架，但通常伴随着高昂得令人望而却步的计算代价。在本文中，我们建立了一个新的理论框架，将深度神经网络（NNs）中的 dropout（随机失活）训练视为深度高斯过程（deep Gaussian processes）中的近似贝叶斯推断（approximate Bayesian inference）。该理论的一个直接结果为我们提供了利用 dropout 神经网络对不确定性进行建模的工具——从现有模型中提取那些迄今被丢弃的信息。这在不牺牲计算复杂度或测试准确率的前提下，缓解了深度学习中表征不确定性的问题。我们对 dropout 不确定性的性质进行了广泛的研究，以 MNIST 数据集为例，在回归和分类任务上评估了多种网络架构和非线性激活函数。我们展示了与现有最先进方法相比，在预测对数似然（predictive log-likelihood）和均方根误差（RMSE）上的显著改进，最后将 dropout 的不确定性应用于深度强化学习（deep reinforcement learning）。",
+    "note": "英文摘要逐字取自 PMLR 官方页面 Abstract 区块（保留官方 HTML 中的 en-dash '–' 与弯撇号 '’'，仅规范化首尾空白），官方页面标题、作者 Yarin Gal 与 Zoubin Ghahramani、会议 Proceedings of The 33rd International Conference on Machine Learning、PMLR 48:1050-1059, 2016 均核对一致。PMLR 该会议卷论文不分配 Crossref DOI，官方 BibTeX 也只有 URL 无 DOI，故 doi 设为 null（arXiv 版本 arXiv:1506.02142 的 DataCite DOI 为 10.48550/arXiv.1506.02142，未作为主引用 DOI）。arXiv 版摘要正文与 PMLR 版内容一致（仅排版符号差异：'--' 代替 '–'、直撇号代替弯撇号）。官方标题中 'Approximation' 首字母大写（引用中写作小写 approximation）。PMLR 官网页面、PMLR PDF 与 arXiv abs 页均实测 HTTP 200。"
+  },
+  {
+    "n": 14,
+    "title_en": "Gaussian Focal Loss: Learning Distribution Polarized Angle Prediction for Rotated Object Detection in Aerial Images",
+    "citation": "J. Wang, F. Li, and H. Bi, “Gaussian Focal Loss: Learning Distribution Polarized Angle Prediction for Rotated Object Detection in Aerial Images,” IEEE Transactions on Geoscience and Remote Sensing, vol. 60, 2022.",
+    "primary_url": "https://doi.org/10.1109/TGRS.2022.3175520",
+    "extra_urls": [
+      "https://ieeexplore.ieee.org/document/9776580",
+      "https://github.com/WangJian981002/GF-CSL",
+      "https://www.semanticscholar.org/paper/c6bd9911eb6082cf87afb725a1dcfd654d0a54b8",
+      "https://it.xju.edu.cn/info/1327/3155.htm"
+    ],
+    "doi": "10.1109/TGRS.2022.3175520",
+    "english_abstract": "With the increasing availability of aerial data, object detection in aerial images has aroused more and more attention in remote sensing community. The difficulty lies in accurately predicting the angular information for each target when using the oriented bounding boxes (OBBs) to represent the arbitrary-oriented objects, as the periodicity of the angle could cause inconsistency between target angle values. To resolve the problem, recent works propose to perform angular prediction from a regression problem to a classification task with a circular smooth label (CSL). However, we find that current loss functions applying to binary soft labels need to approximate the soft label values at each position. When summed over all the negative angle categories, these relatively insignificant loss values can overwhelm the target angle category, thus preventing the network from predicting precise angle information. In this article, we propose a novel loss function that acts as a more effective alternative to the classification-based rotated detectors. By constructing the classification loss with adaptive Gaussian attenuation on the negative locations, our training objective can not only avoid discontinuous angle boundaries but also enable the network to obtain more accurate angle predictions with higher responses at peaks. Moreover, an aspect ratio-aware factor was proposed based on our loss function to enhance the robustness of the model for determining the orientation for square-like objects. Extensive experiments on aerial image datasets DOTA, HRSC2016, and UCAS-AOD demonstrated the effectiveness and superior performances of our approaches.",
+    "abstract_found": true,
+    "abstract_source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TGRS.2022.3175520?fields=title,abstract,url,externalIds",
+    "chinese_translation": "随着航空数据的日益普及，航空图像中的目标检测在遥感领域受到了越来越多的关注。当使用有向边界框（oriented bounding boxes，OBBs）来表示任意方向（arbitrary-oriented）的目标时，其难点在于准确预测每个目标的角度信息，因为角度的周期性可能导致目标角度值之间的不一致。为解决这一问题，近期研究提出结合圆形平滑标签（circular smooth label，CSL），将角度预测从回归问题转化为分类任务。然而，我们发现当前应用于二元软标签（binary soft labels）的损失函数需要在每个位置上逼近软标签值。当在所有负角度类别上求和时，这些相对微不足道的损失值可能会淹没目标角度类别，从而阻碍网络预测精确的角度信息。在本文中，我们提出了一种新的损失函数，可作为基于分类的旋转目标检测器（classification-based rotated detectors）的一种更有效的替代方案。通过在负位置（negative locations）上构建具有自适应高斯衰减（adaptive Gaussian attenuation）的分类损失，我们的训练目标不仅能够避免不连续的角度边界，还能使网络获得更准确的角度预测，并在峰值处获得更高的响应。此外，基于我们的损失函数，我们提出了一个高宽比感知因子（aspect ratio-aware factor），以增强模型在判定类方形物体方向时的鲁棒性。在 DOTA、HRSC2016 和 UCAS-AOD 航空图像数据集上的大量实验证明了所提方法的有效性和优越性能。",
+    "note": "作者核验结果：实际作者全名为 Jian Wang, Fan Li, Haixia Bi，姓名首字母缩写为 J. Wang, F. Li, H. Bi，与引用中的作者缩写完全一致（作者缩写无误）。经 Crossref、Semantic Scholar、OpenAlex、Unpaywall 及作者教师官方主页（毕海霞 https://gr.xjtu.edu.cn/zh/web/haixia.bi/publication 与 Fan Li https://it.xju.edu.cn/info/1327/3155.htm，实测 HTTP 200 且包含 4707013 与 3175520）交叉核实：DOI 为 10.1109/TGRS.2022.3175520（Crossref 元数据中小写为 10.1109/tgrs.2022.3175520），期刊 IEEE Transactions on Geoscience and Remote Sensing，卷 60（2022年），文章编号（Article Sequence Number）为 4707013，页码 1–13（共13页），IEEE Xplore 文档号为 9776580（Crossref resource.primary.URL 与 doi.org 跳转目标均为 https://ieeexplore.ieee.org/document/9776580/）。英文摘要逐字取自 Semantic Scholar API 按精确 DOI 查询返回的 abstract 字段，对应 IEEE 正式发表版措辞（如 'In this article'、含缩写 (OBBs) 与 (CSL)、'higher responses at peaks'）。因 IEEE Xplore 网页对自动抓取返回 202 JS 挑战页无法直接读取正文，另用 OpenAlex abstract_inverted_index 重建摘要及作者官方开源仓库 README（https://github.com/WangJian981002/GF-CSL，实测 HTTP 200，标题完全一致）交叉核对：三者句意与主体文本完全一致，仅预印本/手稿版本有细微措辞差异（写 'In this paper'、不含括号缩写 OBBs/CSL、写 'arbitrary oriented' 与 'higher response at peaks'）。本 JSON 英文原文与中文翻译均对应上述 IEEE 正式版措辞。"
+  }
+]

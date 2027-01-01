@@ -1,0 +1,41 @@
+{
+  "patients": [
+    {
+      "patient": "chb03",
+      "folds": [
+        {
+          "heldout": 0,
+          "success": false,
+          "far": 1.5126685995209883,
+          "auc": 0.4717961539000237,
+          "false_alarms": 40,
+          "sop": 3600.0,
+          "threshold": 3709.713623046875,
+          "best_epoch": 2
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/pdnet",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/pdnet_anomaly_smoke",
+    "patients": "chb03",
+    "max_folds": 1,
+    "epochs": 2,
+    "patience": 5,
+    "batch_size": 32,
+    "eval_batch": 128,
+    "workers": 2,
+    "lr": 0.001,
+    "val_frac": 0.2,
+    "normal_quantile": 0.999,
+    "gpu": 0,
+    "seed": 42
+  },
+  "overall": {
+    "folds": 1,
+    "sn": 0.0,
+    "far": 1.5126685995209883,
+    "auc": 0.4717961539000237
+  }
+}

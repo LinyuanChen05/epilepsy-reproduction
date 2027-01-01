@@ -1,0 +1,27 @@
+{
+  "folds": 1,
+  "hits": 1,
+  "events": 1,
+  "sensitivity": 1.0,
+  "inter_hours": 3.4811111111111113,
+  "false_alarms": 0,
+  "far_h": 0.0,
+  "median_lead_sec": 258.0,
+  "known_events": 7,
+  "requested_folds": 1,
+  "complete": false,
+  "patient_mean_sensitivity": 1.0,
+  "by_patient": {
+    "chb01": {
+      "folds": 1,
+      "hits": 1,
+      "events": 1,
+      "sensitivity": 1.0,
+      "inter_hours": 3.4811111111111113,
+      "false_alarms": 0,
+      "far_h": 0.0,
+      "median_lead_sec": 258.0
+    }
+  },
+  "problems": []
+}

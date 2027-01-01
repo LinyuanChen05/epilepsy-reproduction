@@ -1,0 +1,6094 @@
+{
+  "tag": "hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate",
+  "segments": [
+    {
+      "patient": "chb01",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1348.333333333334,
+          2996.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2996.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1348.333333333334
+        ],
+        [
+          3036.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3164.5,
+          5067.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5067.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2996.0
+        ],
+        [
+          3036.0,
+          3164.5
+        ],
+        [
+          5094.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3473.6666666666642,
+          5332.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5332.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3473.6666666666642
+        ],
+        [
+          5372.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2637.1666666666642,
+          4615.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4615.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1732.0
+        ],
+        [
+          1772.0,
+          2637.1666666666642
+        ],
+        [
+          4666.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3459.6666666666642,
+          5320.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5320.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3459.6666666666642
+        ],
+        [
+          5410.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 2655.0,
+      "target_intervals_rel": [
+        [
+          1341.3333333333285,
+          2655.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2990.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1341.3333333333285
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          327.0
+        ]
+      ],
+      "target_onsets_rel": [
+        327.0
+      ],
+      "fa_intervals_rel": [
+        [
+          420.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 5924.0,
+      "target_intervals_rel": [
+        [
+          3625.3333333333285,
+          5462.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5462.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3625.3333333333285
+        ],
+        [
+          5563.0,
+          5924.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb01",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          2972.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2972.0
+      ],
+      "fa_intervals_rel": [
+        [
+          3053.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          709.5,
+          3600.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3730.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          709.5
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          168.0,
+          3369.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3369.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          168.0
+        ],
+        [
+          3378.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb02",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          362.0
+        ]
+      ],
+      "target_onsets_rel": [
+        362.0
+      ],
+      "fa_intervals_rel": [
+        [
+          414.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 10800.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          10800.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2276.4,
+          4331.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4331.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          362.0
+        ],
+        [
+          414.0,
+          2276.4
+        ],
+        [
+          4396.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2151.6000000000004,
+          4032.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4032.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          731.0
+        ],
+        [
+          796.0,
+          2151.6000000000004
+        ],
+        [
+          4101.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          393.60000000000036,
+          2162.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2162.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          393.60000000000036
+        ],
+        [
+          2214.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 10800.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          10800.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3777.600000000006,
+          5582.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5582.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3777.600000000006
+        ],
+        [
+          5629.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          909.6000000000058,
+          2592.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2592.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          909.6000000000058
+        ],
+        [
+          2656.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb03",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3661.199999999997,
+          5325.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5325.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2592.0
+        ],
+        [
+          2656.0,
+          3661.199999999997
+        ],
+        [
+          5378.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2305.666666666668,
+          4017.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4017.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2305.666666666668
+        ],
+        [
+          4132.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3197.6666666666642,
+          4686.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4686.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3197.6666666666642
+        ],
+        [
+          4796.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1149.0,
+          2317.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2317.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1149.0
+        ],
+        [
+          2413.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1417.6666666666642,
+          2451.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2451.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1417.6666666666642
+        ],
+        [
+          2571.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          997.75,
+          2348.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2348.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          997.75
+        ],
+        [
+          2465.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb05",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          234.0,
+          2670.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2670.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          234.0
+        ],
+        [
+          2841.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          466.5,
+          2856.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2856.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          466.5
+        ],
+        [
+          3046.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 45.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          45.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          631.5,
+          2988.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2988.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          631.5
+        ],
+        [
+          3122.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 60.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          60.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          2417.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2417.0
+      ],
+      "fa_intervals_rel": [
+        [
+          2577.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3100.25,
+          5683.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5683.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3100.25
+        ],
+        [
+          5947.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 45.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          45.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 30.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb08",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 15.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 14385.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14385.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 14414.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14414.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 28785.0,
+      "target_intervals_rel": [
+        [
+          23830.0,
+          26631.0
+        ]
+      ],
+      "target_onsets_rel": [
+        26631.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          23830.0
+        ],
+        [
+          26695.0,
+          28785.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 14414.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14414.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [
+        [
+          1145.0,
+          2951.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2951.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1145.0
+        ],
+        [
+          3030.0,
+          9196.0
+        ],
+        [
+          9267.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 14415.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14415.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [
+        [
+          6892.5,
+          9196.0
+        ]
+      ],
+      "target_onsets_rel": [
+        9196.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2951.0
+        ],
+        [
+          3030.0,
+          6892.5
+        ],
+        [
+          9267.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 960.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          960.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 960.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          960.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb09",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 20100.0,
+      "target_intervals_rel": [
+        [
+          17395.5,
+          19699.0
+        ]
+      ],
+      "target_onsets_rel": [
+        19699.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          17395.5
+        ],
+        [
+          19761.0,
+          20100.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          4201.0,
+          6313.0
+        ]
+      ],
+      "target_onsets_rel": [
+        6313.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4201.0
+        ],
+        [
+          6348.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          4776.0,
+          6888.0
+        ]
+      ],
+      "target_onsets_rel": [
+        6888.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4776.0
+        ],
+        [
+          6958.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7215.0,
+      "target_intervals_rel": [
+        [
+          330.0,
+          2382.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2382.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          330.0
+        ],
+        [
+          2447.0,
+          7215.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          1288.5,
+          3021.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3021.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1288.5
+        ],
+        [
+          3079.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 7215.0,
+      "target_intervals_rel": [
+        [
+          1689.0,
+          3801.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3801.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1689.0
+        ],
+        [
+          3877.0,
+          7215.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2506.0,
+          4618.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4618.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2506.0
+        ],
+        [
+          4707.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb10",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [
+        [
+          6031.5,
+          8583.0
+        ]
+      ],
+      "target_onsets_rel": [
+        8583.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4618.0
+        ],
+        [
+          4707.0,
+          6031.5
+        ],
+        [
+          8637.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          2071.0,
+          3600.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3898.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2071.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1391.0,
+          2695.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2695.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1391.0
+        ],
+        [
+          2727.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 10800.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          10800.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb11",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 6450.0,
+      "target_intervals_rel": [
+        [
+          2704.0,
+          5054.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5054.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2695.0
+        ],
+        [
+          5806.0,
+          6450.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3467.333333333334,
+          5586.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5586.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3467.333333333334
+        ],
+        [
+          5600.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2751.0,
+          4972.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4972.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1986.0
+        ],
+        [
+          2000.0,
+          2751.0
+        ],
+        [
+          6439.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3379.833333333334,
+          5511.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5511.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1372.0
+        ],
+        [
+          2839.0,
+          3379.833333333334
+        ],
+        [
+          5525.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3294.666666666668,
+          5438.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5438.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3294.666666666668
+        ],
+        [
+          5479.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1291.6666666666642,
+          3239.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3239.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1291.6666666666642
+        ],
+        [
+          3259.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2637.5,
+          4639.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4639.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2637.5
+        ],
+        [
+          4661.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          848.0,
+          2833.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2833.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          848.0
+        ],
+        [
+          2849.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb14",
+      "fold_key": "r006",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          392.5,
+          2290.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2290.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          392.5
+        ],
+        [
+          2299.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2642.5,
+          4720.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4720.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2290.0
+        ],
+        [
+          2299.0,
+          2642.5
+        ],
+        [
+          4729.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3740.0,
+          5454.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5454.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3740.0
+        ],
+        [
+          5468.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2647.5,
+          4814.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4814.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2647.5
+        ],
+        [
+          4820.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1881.0,
+          3600.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3827.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1214.0
+        ],
+        [
+          1220.0,
+          1881.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb16",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2352.5,
+          4227.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4227.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          227.0
+        ],
+        [
+          5516.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          2282.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2282.0
+      ],
+      "fa_intervals_rel": [
+        [
+          2372.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          526.0,
+          3025.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3025.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          526.0
+        ],
+        [
+          3140.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3615.0,
+      "target_intervals_rel": [
+        [
+          632.5,
+          3136.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3136.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          632.5
+        ],
+        [
+          3224.0,
+          3615.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb17",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 10800.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          10800.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          2188.0,
+          3477.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3477.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2188.0
+        ],
+        [
+          3527.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2264.800000000003,
+          4141.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4141.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2264.800000000003
+        ],
+        [
+          4171.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 2265.0,
+      "target_intervals_rel": [
+        [
+          520.0,
+          2087.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2087.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          520.0
+        ],
+        [
+          2155.0,
+          2265.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 2265.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2087.0
+        ],
+        [
+          2155.0,
+          2265.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          305.1999999999971,
+          1908.0
+        ]
+      ],
+      "target_onsets_rel": [
+        1908.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          305.1999999999971
+        ],
+        [
+          1963.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          650.8000000000029,
+          2196.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2196.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          650.8000000000029
+        ],
+        [
+          2264.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb18",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2171.199999999997,
+          4063.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4063.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2171.199999999997
+        ],
+        [
+          4109.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          987.5,
+          3600.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3899.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          987.5
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 10800.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          10800.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          2964.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2964.0
+      ],
+      "fa_intervals_rel": [
+        [
+          3041.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb19",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3330.0,
+      "target_intervals_rel": [
+        [
+          140.0,
+          3159.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3159.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          140.0
+        ],
+        [
+          3240.0,
+          3330.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          2360.0,
+          3600.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3694.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2360.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3255.199999999997,
+          5040.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5040.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          94.0
+        ],
+        [
+          123.0,
+          3255.199999999997
+        ],
+        [
+          6137.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          3892.4000000000015,
+          5571.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5571.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1440.0
+        ],
+        [
+          2537.0,
+          3892.4000000000015
+        ],
+        [
+          5609.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          1995.199999999997,
+          3990.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3990.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1971.0
+        ],
+        [
+          5338.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 3465.0,
+      "target_intervals_rel": [
+        [
+          598.4000000000015,
+          2226.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2226.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          598.4000000000015
+        ],
+        [
+          2261.0,
+          3465.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 10800.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          10800.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb20",
+      "fold_key": "r005",
+      "task_type": "prediction",
+      "L": 5760.0,
+      "target_intervals_rel": [
+        [
+          3198.800000000003,
+          4993.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4993.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3198.800000000003
+        ],
+        [
+          5032.0,
+          5760.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          2582.0,
+          4888.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4888.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2582.0
+        ],
+        [
+          4944.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 2985.0,
+      "target_intervals_rel": [
+        [
+          297.3333333333285,
+          2627.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2627.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          297.3333333333285
+        ],
+        [
+          2677.0,
+          2985.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 2985.0,
+      "target_intervals_rel": [
+        [
+          2517.0,
+          2985.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4993.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2517.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          2003.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2003.0
+      ],
+      "fa_intervals_rel": [
+        [
+          2084.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          198.66666666667152,
+          2553.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2553.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          198.66666666667152
+        ],
+        [
+          2565.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb21",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1323.5,
+          3367.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3367.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1323.5
+        ],
+        [
+          3425.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [
+        [
+          1041.5,
+          3139.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3139.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1041.5
+        ],
+        [
+          3213.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 3600.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          3600.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb22",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 7200.0,
+      "target_intervals_rel": [
+        [
+          1835.0,
+          4863.0
+        ]
+      ],
+      "target_onsets_rel": [
+        4863.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1835.0
+        ],
+        [
+          4935.0,
+          7200.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 7485.0,
+      "target_intervals_rel": [
+        [
+          1375.0,
+          3962.0
+        ]
+      ],
+      "target_onsets_rel": [
+        3962.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          1375.0
+        ],
+        [
+          4075.0,
+          7485.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r000",
+      "task_type": "prediction",
+      "L": 12585.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          12585.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 2550.0,
+      "target_intervals_rel": [
+        [
+          446.0,
+          2550.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2885.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          446.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 10335.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          325.0
+        ]
+      ],
+      "target_onsets_rel": [
+        325.0
+      ],
+      "fa_intervals_rel": [
+        [
+          345.0,
+          5104.0
+        ],
+        [
+          5151.0,
+          10335.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r001",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 10335.0,
+      "target_intervals_rel": [
+        [
+          2517.0,
+          5104.0
+        ]
+      ],
+      "target_onsets_rel": [
+        5104.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          325.0
+        ],
+        [
+          345.0,
+          2517.0
+        ],
+        [
+          5151.0,
+          10335.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r002",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 14415.0,
+      "target_intervals_rel": [
+        [
+          0.0,
+          2589.0
+        ]
+      ],
+      "target_onsets_rel": [
+        2589.0
+      ],
+      "fa_intervals_rel": [
+        [
+          2660.0,
+          6885.0
+        ],
+        [
+          9664.0,
+          14415.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r003",
+      "task_type": "prediction",
+      "L": 14400.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          14400.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 14415.0,
+      "target_intervals_rel": [
+        [
+          4298.0,
+          6885.0
+        ]
+      ],
+      "target_onsets_rel": [
+        6885.0
+      ],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          2589.0
+        ],
+        [
+          2660.0,
+          4298.0
+        ],
+        [
+          9664.0,
+          14415.0
+        ]
+      ]
+    },
+    {
+      "patient": "chb23",
+      "fold_key": "r004",
+      "task_type": "prediction",
+      "L": 4995.0,
+      "target_intervals_rel": [],
+      "target_onsets_rel": [],
+      "fa_intervals_rel": [
+        [
+          0.0,
+          4995.0
+        ]
+      ]
+    }
+  ]
+}

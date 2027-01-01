@@ -1,0 +1,116 @@
+{
+  "ref3_official": "J. Guttag, “CHB-MIT Scalp EEG Database (version 1.0.0),” PhysioNet, 2010. DOI: 10.13026/C2K01R.",
+  "ref3_source": "https://physionet.org/content/chbmit/1.0.0/",
+  "existing_in_text_plan": {
+    "1": "RepNet-MMCD 原论文（Li et al., TNSRE 2023）：引言、2.3 模型结构、文献达成度表",
+    "2": "PDNet 原论文（Qiu et al., TIM 2025，Crossref 已核实作者/卷/DOI）：引言、2.3 模型与损失、PD 原生 two-stage 节",
+    "3": "CHB-MIT 数据集官方引用（Guttag 2010）：2.1 数据集首句",
+    "4": "Fisher et al. 2005 ILAE 定义：引言第 1 段",
+    "5": "Moshé et al. 2015 Lancet：引言第 1 段",
+    "6": "Yadollahpour & Jalilifar 2015 预测综述：引言第 1 段",
+    "7": "Shiao et al. 2017 SVM：引言相关研究句",
+    "8": "Ozcan & Erturk 2019 3D CNN：引言相关研究句",
+    "9": "Wang, Li, Bi GFL 2022：2.3 PDNet GFL 损失处"
+  },
+  "candidates": [
+    {
+      "id": "N1",
+      "cite": "T.-Y. Lin, P. Goyal, R. B. Girshick, K. He, and P. Dollár, “Focal loss for dense object detection,” in Proc. IEEE Int. Conf. Computer Vision (ICCV), 2017, pp. 2999–3007. DOI: 10.1109/ICCV.2017.324.",
+      "url": "https://doi.org/10.1109/ICCV.2017.324",
+      "where": "2.3 PDNet 焦点损失 α/γ 设定处（与 [9] GFL 呼应）",
+      "why": "焦点损失原始论文；DOI 对应 IEEE 官方页码 2999–3007（CVF PDF 版页码 2980–2988）",
+      "recommended": true,
+      "verified_via": "Crossref API (10.1109/ICCV.2017.324) + OpenAlex"
+    },
+    {
+      "id": "N2",
+      "cite": "Y. Gal and Z. Ghahramani, “Dropout as a Bayesian approximation: Representing model uncertainty in deep learning,” in Proc. 33rd Int. Conf. Machine Learning (ICML), PMLR vol. 48, 2016, pp. 1050–1059.",
+      "url": "https://proceedings.mlr.press/v48/gal16.html",
+      "where": "2.3 MCD/MMCD 与模型不确定性原理处（也支撑 uncertainty 置信门控背景）",
+      "why": "Monte Carlo Dropout 不确定性估计奠基论文（PMLR 官方条目，无 DOI）",
+      "recommended": true,
+      "verified_via": "PMLR official page WebFetch (v48/gal16.html)"
+    },
+    {
+      "id": "N3",
+      "cite": "X. Ding, X. Zhang, N. Ma, J. Han, G. Ding, and J. Sun, “RepVGG: Making VGG-style ConvNets great again,” in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2021, pp. 13728–13737. DOI: 10.1109/CVPR46437.2021.01352.",
+      "url": "https://doi.org/10.1109/CVPR46437.2021.01352",
+      "where": "2.3 RepNet 多分支重参数化主干与推理前结构融合处",
+      "why": "结构重参数化代表文献；页码 13728–13737 取自 Crossref/OpenAlex 登记（部分 BibTeX 写 CVF 版 13733–13742）",
+      "recommended": true,
+      "verified_via": "OpenAlex (10.1109/CVPR46437.2021.01352)"
+    },
+    {
+      "id": "N4",
+      "cite": "M. Winterhalder, T. Maiwald, H. U. Voss, R. Aschenbrenner-Scheibe, J. Timmer, and A. Schulze-Bonhage, “The seizure prediction characteristic: A general framework to assess and compare seizure prediction methods,” Epilepsy & Behavior, vol. 4, no. 3, pp. 318–325, 2003. DOI: 10.1016/S1525-5050(03)00105-7.",
+      "url": "https://doi.org/10.1016/S1525-5050(03)00105-7",
+      "where": "1 引言评估标准讨论 + 2.4 随机预测器对照评估框架处",
+      "why": "癫痫预测随机对照与 SOP/SPH 评估经典文献；注意期刊实为 Epilepsy & Behavior（常被误写为 Epilepsia，已用 Europe PMC 纠正）",
+      "recommended": true,
+      "verified_via": "Europe PMC official API (PMID 12791335)"
+    },
+    {
+      "id": "N5",
+      "cite": "J. Theiler, S. Eubank, A. Longtin, B. Galdrikian, and J. D. Farmer, “Testing for nonlinearity in time series: The method of surrogate data,” Physica D: Nonlinear Phenomena, vol. 58, no. 1–4, pp. 77–94, 1992. DOI: 10.1016/0167-2789(92)90102-S.",
+      "url": "https://doi.org/10.1016/0167-2789(92)90102-S",
+      "where": "2.4 循环时间平移随机检验原理处 + 4 讨论",
+      "why": "替代数据（surrogate）检验经典方法学出处，支撑“保持报警流形状、只随机平移相位”的零假设检验思想",
+      "recommended": true,
+      "verified_via": "Crossref API (10.1016/0167-2789(92)90102-s)"
+    },
+    {
+      "id": "N6",
+      "cite": "Q. McNemar, “Note on the sampling error of the difference between correlated proportions or percentages,” Psychometrika, vol. 12, no. 2, pp. 153–157, 1947. DOI: 10.1007/BF02295996.",
+      "url": "https://doi.org/10.1007/BF02295996",
+      "where": "3.3 宽度消融配对 McNemar 精确检验首次出现处",
+      "why": "McNemar 配对比例检验原始文献（正文用了 24 组 McNemar 精确 p，补上统计出处）",
+      "recommended": true,
+      "verified_via": "Crossref API (10.1007/bf02295996)"
+    },
+    {
+      "id": "N7",
+      "cite": "C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, “On calibration of modern neural networks,” in Proc. 34th Int. Conf. Machine Learning (ICML), PMLR vol. 70, 2017, pp. 1321–1330.",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "where": "4 讨论概率跨发作标定漂移与局限性 + 5 结论展望（温度缩放/Platt 标定）处",
+      "why": "温度缩放与 Platt 标定的标准引用（正文展望里已写到这两种方法）",
+      "recommended": true,
+      "verified_via": "PMLR official page WebFetch (v70/guo17a.html)"
+    },
+    {
+      "id": "N8",
+      "cite": "L. Kuhlmann, K. Lehnertz, M. P. Richardson, B. Schelter, and H. P. Zaveri, “Seizure prediction—ready for a new era,” Nature Reviews Neurology, vol. 14, no. 10, pp. 618–630, 2018. DOI: 10.1038/s41582-018-0055-2.",
+      "url": "https://doi.org/10.1038/s41582-018-0055-2",
+      "where": "1 引言研究背景与严格评估必要性处",
+      "why": "Nature Reviews Neurology 权威综述（强调无泄漏评估与标准化检验，契合本报告主线）",
+      "recommended": true,
+      "verified_via": "Crossref API + Europe PMC (PMID 30131521)"
+    },
+    {
+      "id": "N9",
+      "cite": "F. Mormann, R. G. Andrzejak, C. E. Elger, and K. Lehnertz, “Seizure prediction: The long and winding road,” Brain, vol. 130, pt. 2, pp. 314–333, 2007. DOI: 10.1093/brain/awl241.",
+      "url": "https://doi.org/10.1093/brain/awl241",
+      "where": "1 引言癫痫预测与检测区分、SOP/SPH 概念处（可选，与 N8 互补）",
+      "why": "癫痫预测经典综述（Brain）；与 N8 作用相近，可选可不选",
+      "recommended": false,
+      "verified_via": "Europe PMC official API (PMID 17008335) + Semantic Scholar"
+    },
+    {
+      "id": "N10",
+      "cite": "A. L. Goldberger, L. A. Amaral, L. Glass, et al., “PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,” Circulation, vol. 101, no. 23, pp. e215–e220, 2000. DOI: 10.1161/01.cir.101.23.e215.",
+      "url": "https://doi.org/10.1161/01.cir.101.23.e215",
+      "where": "2.1 数据集介绍 PhysioNet 平台处（与 [3] 一起引，可选）",
+      "why": "PhysioNet 平台经典引用；只引 [3] 数据集 DOI 也已足够，故列为可选",
+      "recommended": false,
+      "verified_via": "Europe PMC official API (PMID 10851218)"
+    },
+    {
+      "id": "N11",
+      "cite": "A. Shoeb and J. Guttag, “Application of machine learning to epileptic seizure detection,” in Proc. 27th Int. Conf. Machine Learning (ICML), Haifa, Israel, 2010, pp. 975–982.",
+      "url": "https://physionet.org/files/chbmit/1.0.0/shoeb-icml-2010.pdf",
+      "where": "1 引言癫痫自动检测发展 + 2.1 CHB-MIT 基准出处（PhysioNet 官网亦推荐引用）",
+      "why": "CHB-MIT 基准代表性 ICML 论文；标题与作者已从 PhysioNet 官方 PDF 首页核实，975–982 共 8 页与 PDF 页数一致",
+      "recommended": true,
+      "verified_via": "PhysioNet official PDF (shoeb-icml-2010.pdf) + Semantic Scholar"
+    }
+  ]
+}

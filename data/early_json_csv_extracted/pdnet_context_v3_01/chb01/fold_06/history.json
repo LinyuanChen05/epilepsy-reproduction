@@ -1,0 +1,124 @@
+{
+  "threshold": 0.5,
+  "validation": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.4811111111111113,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.30398148148148146,
+    "details": [
+      {
+        "file": "chb01_03.npy",
+        "onset_sec": 2996.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_03.npy",
+        "seconds": [
+          30
+        ]
+      },
+      {
+        "file": "chb01_07.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_32.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_40.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_13.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_17.npy",
+        "seconds": [
+          30
+        ]
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 1,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 3.417222222222222,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.14345427186089282,
+    "details": [
+      {
+        "file": "chb01_26.npy",
+        "onset_sec": 1862.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb01_26.npy",
+        "seconds": [
+          30,
+          126,
+          560,
+          634
+        ]
+      },
+      {
+        "file": "chb01_31.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_39.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_06.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb01_14.npy",
+        "seconds": [
+          1908,
+          2232
+        ]
+      },
+      {
+        "file": "chb01_29.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 1.0
+  },
+  "curve": {
+    "best_epoch": 4,
+    "val_auc": [
+      0.9998982470646955,
+      0.9999860759141163,
+      0.9999989289164705,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

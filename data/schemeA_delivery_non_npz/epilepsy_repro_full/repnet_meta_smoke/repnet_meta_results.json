@@ -1,0 +1,49 @@
+{
+  "patients": [
+    {
+      "patient": "chb01",
+      "folds": [
+        {
+          "heldout": 0,
+          "base_success": true,
+          "base_auc": 1.0,
+          "base_fpr": 0.0,
+          "meta_success": true,
+          "meta_auc": 1.0,
+          "meta_fpr": 0.0
+        }
+      ]
+    }
+  ],
+  "args": {
+    "root": "/home/xchen/simulation/epilepsy_repro_full/repnet",
+    "out": "/home/xchen/simulation/epilepsy_repro_full/repnet_meta_smoke",
+    "patients": "chb01",
+    "max_folds": 1,
+    "epochs": 2,
+    "patience": 10,
+    "batch_size": 128,
+    "eval_batch": 256,
+    "workers": 2,
+    "lr": 0.004,
+    "fc_lr": 0.0003,
+    "weight_decay": 0.01,
+    "widths": [
+      16,
+      32,
+      64
+    ],
+    "pred_threshold": 0.5,
+    "meta_threshold": 0.5,
+    "gpu": 0,
+    "seed": 42,
+    "max_batches": 0
+  },
+  "overall": {
+    "folds": 1,
+    "base_sn": 1.0,
+    "meta_sn": 1.0,
+    "base_auc": 1.0,
+    "meta_auc": 1.0
+  }
+}

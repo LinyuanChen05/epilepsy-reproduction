@@ -1,0 +1,38 @@
+{
+  "base": {
+    "patients": 18,
+    "folds": 93,
+    "predicted": 78,
+    "sensitivity": 0.8387096774193549,
+    "mean_patient_sensitivity": 0.8194885361552029,
+    "false_alarms": 48,
+    "interictal_hours": 308.5791666666666,
+    "fpr": 0.15555165476174404,
+    "auc_mean": 0.9061321796742904,
+    "auc_std": 0.08881116857470832
+  },
+  "mcd": {
+    "patients": 18,
+    "folds": 93,
+    "predicted": 78,
+    "sensitivity": 0.8387096774193549,
+    "mean_patient_sensitivity": 0.8194885361552029,
+    "false_alarms": 47,
+    "interictal_hours": 308.5791666666666,
+    "fpr": 0.15231099528754105,
+    "auc_mean": 0.906079850213279,
+    "auc_std": 0.08887294051045841
+  },
+  "mmcd": {
+    "patients": 18,
+    "folds": 93,
+    "predicted": 80,
+    "sensitivity": 0.8602150537634409,
+    "mean_patient_sensitivity": 0.8472663139329807,
+    "false_alarms": 44,
+    "interictal_hours": 308.5791666666666,
+    "fpr": 0.14258901686493206,
+    "auc_mean": 0.9156278360771,
+    "auc_std": 0.08343443316860746
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*~
+~$*
+.~lock*
+.DS_Store
+Thumbs.db
+# Guard: never commit the multi-GB Scheme A probability Release archives into git history
+epilepsy_results_and_probs.tar.gz
+epilepsy_results1.part-*
+epilepsy_results2.part-*

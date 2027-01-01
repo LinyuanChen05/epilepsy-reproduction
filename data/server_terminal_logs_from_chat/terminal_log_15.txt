@@ -1,0 +1,185 @@
+(seizure-env) [xchen@prime-kepler epilepsy]$ cd ~/code/epilepsy
+source ~/seizure-env/bin/activate
+ls -d ~/simulation/epilepsy_fix_20261229/offline_gap_mmcd_pair_20270101_p1_v4 2>/dev/null || echo "NO_P1_V4_OUTDIR_CREATED (confirmed clean)"
+bash -o pipefail -c '
+echo "fabda815e7fcb7c073402f54223b4a33a1228dabd428580f4f1aa82337626f3f  probe_edf_meta_order_20270101.py" | sha256sum -c - || { echo "HASH_CHECK_FAILED"; exit 10; }
+python -B probe_edf_meta_order_20270101.py --self-test || { echo "SELFTEST_FAILED"; exit 11; }
+python -B -u probe_edf_meta_order_20270101.py 2>&1 | tee ~/probe_edf_meta_order.log
+rc=${PIPESTATUS[0]}
+echo "PROBE_EXIT_STATUS=$rc"
+exit $rc
+'
+echo "OUTER_BLOCK_EXIT=$?"
+NO_P1_V4_OUTDIR_CREATED (confirmed clean)
+probe_edf_meta_order_20270101.py: OK
+SELFTEST OK in 0.000s
+[META-PROBE] read-only start (no torch import, no files written)
+[META-PROBE] clean cache root = /home/xchen/simulation/epilepsy_fix_20261229/p07_data/cache/pdnet
+[META-PROBE] 20 patients found: ['chb01', 'chb02', 'chb03', 'chb04', 'chb05', 'chb06', 'chb07', 'chb08', 'chb09', 'chb10', 'chb11', 'chb14', 'chb16', 'chb17', 'chb18', 'chb19', 'chb20', 'chb21', 'chb22', 'chb23']
+  {"p": "chb01", "n_files_leg": 42, "n_files_clean": 42, "n_shared_edf": 42, "n_a_folds": 7, "n_b_folds": 7, "n_exact_pairs": 7, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 7, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 15459, "min_common_win_near_target_4s": 18, "n_global_merged_seiz": 7}
+  [PATIENT ERROR chb01] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb02", "n_files_leg": 36, "n_files_clean": 36, "n_shared_edf": 36, "n_a_folds": 3, "n_b_folds": 3, "n_exact_pairs": 3, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 3, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 1, "n_bad_epoch_boundaries_in_legacy_order": 1, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 14427, "min_common_win_near_target_4s": 9, "n_global_merged_seiz": 3}
+    [BAD BOUNDARIES chb02] count=1 first6=[{"prev_file": "chb02_16+.edf", "next_file": "chb02_16.edf", "abs0_prev": 3299741423.0, "abs0_next": 3299736706.0, "last_ge_prev": 3299745023.0, "first_ge_next": 3299736708.0, "step_diff_s": -8315.0}]
+  [PATIENT ERROR chb02] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb03", "n_files_leg": 38, "n_files_clean": 38, "n_shared_edf": 38, "n_a_folds": 7, "n_b_folds": 7, "n_exact_pairs": 7, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 7, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 1, "n_bad_epoch_boundaries_in_legacy_order": 1, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 13530, "min_common_win_near_target_4s": 28, "n_global_merged_seiz": 7}
+    [BAD BOUNDARIES chb03] count=1 first6=[{"prev_file": "chb03_24.edf", "next_file": "chb03_25.edf", "abs0_prev": 3334754345.0, "abs0_next": 3334750737.0, "last_ge_prev": 3334757945.0, "first_ge_next": 3334750739.0, "step_diff_s": -7206.0}]
+  [PATIENT ERROR chb03] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb04", "n_files_leg": 42, "n_files_clean": 42, "n_shared_edf": 42, "n_a_folds": 4, "n_b_folds": 4, "n_exact_pairs": 4, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 4, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 48445, "min_common_win_near_target_4s": 29, "n_global_merged_seiz": 4}
+  [PATIENT ERROR chb04] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb05", "n_files_leg": 39, "n_files_clean": 39, "n_shared_edf": 39, "n_a_folds": 5, "n_b_folds": 5, "n_exact_pairs": 5, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 5, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 14968, "min_common_win_near_target_4s": 52, "n_global_merged_seiz": 5}
+  [PATIENT ERROR chb05] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb06", "n_files_leg": 18, "n_files_clean": 18, "n_shared_edf": 18, "n_a_folds": 10, "n_b_folds": 10, "n_exact_pairs": 10, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 10, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 19870, "min_common_win_near_target_4s": 10, "n_global_merged_seiz": 10}
+  [PATIENT ERROR chb06] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb07", "n_files_leg": 19, "n_files_clean": 19, "n_shared_edf": 19, "n_a_folds": 3, "n_b_folds": 3, "n_exact_pairs": 3, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 3, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 21605, "min_common_win_near_target_4s": 48, "n_global_merged_seiz": 3}
+  [PATIENT ERROR chb07] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb08", "n_files_leg": 20, "n_files_clean": 20, "n_shared_edf": 20, "n_a_folds": 5, "n_b_folds": 5, "n_exact_pairs": 5, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 5, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 7565, "min_common_win_near_target_4s": 72, "n_global_merged_seiz": 5}
+  [PATIENT ERROR chb08] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb09", "n_files_leg": 19, "n_files_clean": 19, "n_shared_edf": 19, "n_a_folds": 4, "n_b_folds": 4, "n_exact_pairs": 4, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 4, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 24993, "min_common_win_near_target_4s": 35, "n_global_merged_seiz": 4}
+  [PATIENT ERROR chb09] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb10", "n_files_leg": 25, "n_files_clean": 25, "n_shared_edf": 25, "n_a_folds": 7, "n_b_folds": 7, "n_exact_pairs": 7, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 7, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 18000, "min_common_win_near_target_4s": 22, "n_global_merged_seiz": 7}
+  [PATIENT ERROR chb10] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb11", "n_files_leg": 35, "n_files_clean": 35, "n_shared_edf": 35, "n_a_folds": 3, "n_b_folds": 3, "n_exact_pairs": 3, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 3, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 12229, "min_common_win_near_target_4s": 16, "n_global_merged_seiz": 3}
+  [PATIENT ERROR chb11] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb14", "n_files_leg": 26, "n_files_clean": 26, "n_shared_edf": 26, "n_a_folds": 7, "n_b_folds": 6, "n_exact_pairs": 5, "n_a_unmatched": 2, "n_b_unmatched": 1, "n_target_contained_allseiz": 7, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 9377, "min_common_win_near_target_4s": 11, "n_global_merged_seiz": 6}
+  [PATIENT ERROR chb14] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb16", "n_files_leg": 19, "n_files_clean": 19, "n_shared_edf": 19, "n_a_folds": 6, "n_b_folds": 5, "n_exact_pairs": 4, "n_a_unmatched": 2, "n_b_unmatched": 1, "n_target_contained_allseiz": 6, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 10143, "min_common_win_near_target_4s": 8, "n_global_merged_seiz": 5}
+  [PATIENT ERROR chb16] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb17", "n_files_leg": 21, "n_files_clean": 21, "n_shared_edf": 21, "n_a_folds": 3, "n_b_folds": 3, "n_exact_pairs": 3, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 3, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 7212, "min_common_win_near_target_4s": 49, "n_global_merged_seiz": 3}
+  [PATIENT ERROR chb17] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb18", "n_files_leg": 36, "n_files_clean": 36, "n_shared_edf": 36, "n_a_folds": 6, "n_b_folds": 5, "n_exact_pairs": 4, "n_a_unmatched": 2, "n_b_unmatched": 1, "n_target_contained_allseiz": 6, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 12600, "min_common_win_near_target_4s": 27, "n_global_merged_seiz": 5}
+  [PATIENT ERROR chb18] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb19", "n_files_leg": 30, "n_files_clean": 30, "n_shared_edf": 30, "n_a_folds": 3, "n_b_folds": 3, "n_exact_pairs": 3, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 3, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 10667, "min_common_win_near_target_4s": 43, "n_global_merged_seiz": 3}
+  [PATIENT ERROR chb19] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb20", "n_files_leg": 29, "n_files_clean": 29, "n_shared_edf": 29, "n_a_folds": 6, "n_b_folds": 6, "n_exact_pairs": 6, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 6, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 6854, "min_common_win_near_target_4s": 19, "n_global_merged_seiz": 6}
+  [PATIENT ERROR chb20] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb21", "n_files_leg": 33, "n_files_clean": 33, "n_shared_edf": 33, "n_a_folds": 4, "n_b_folds": 4, "n_exact_pairs": 4, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 4, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 14400, "min_common_win_near_target_4s": 10, "n_global_merged_seiz": 4}
+  [PATIENT ERROR chb21] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb22", "n_files_leg": 31, "n_files_clean": 31, "n_shared_edf": 31, "n_a_folds": 3, "n_b_folds": 3, "n_exact_pairs": 3, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 3, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 10800, "min_common_win_near_target_4s": 33, "n_global_merged_seiz": 3}
+  [PATIENT ERROR chb22] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+  {"p": "chb23", "n_files_leg": 9, "n_files_clean": 9, "n_shared_edf": 9, "n_a_folds": 5, "n_b_folds": 5, "n_exact_pairs": 5, "n_a_unmatched": 0, "n_b_unmatched": 0, "n_target_contained_allseiz": 5, "max_local_recon_err_s": 0.0, "min_ict_mid_frac": 1.0, "n_inv_abs0_adj_in_legacy_order": 0, "n_bad_epoch_boundaries_in_legacy_order": 0, "n_exact_dup_t_ep": 0, "n_near_dup_1ms_t_ep": 0, "min_pos_diff_t_ep_s": 2.0, "min_common_win_per_exact_pair": 9654, "min_common_win_near_target_4s": 14, "n_global_merged_seiz": 5}
+  [PATIENT ERROR chb23] TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 294, in main
+    run_patient(p, schemeA_base, run_b, cr)
+  File "/home/xchen/code/epilepsy/probe_edf_meta_order_20270101.py", line 261, in run_patient
+    print(f"    [FOLD SAMPLE {p} k={kk}] host_file={Path(str(files_A[fi_h])['file']).name if fi_h is not None else None} on_ep={on_e} end_ep={end_e} contained={tc} host_unique={hu}", flush=True)
+TypeError: string indices must be integers
+
+[META-PROBE] DONE patients_ok=0/20 in 0.81s. Wrote no files.
+PROBE_EXIT_STATUS=0
+OUTER_BLOCK_EXIT=0
+(seizure-env) [xchen@prime-kepler epilepsy]$

@@ -1,0 +1,112 @@
+{
+  "complete": true,
+  "folds": 21,
+  "mean_fold_auc": 0.5954276285360396,
+  "fixed050": {
+    "fixed": {
+      "hits": 0,
+      "events": 21,
+      "sensitivity": 0.0,
+      "macro_sn": 0,
+      "median_lead_sec": null,
+      "matched_lead_fraction": 0.0,
+      "all_warning_fraction": 0.0
+    },
+    "adaptive": {
+      "hits": 0,
+      "events": 21,
+      "sensitivity": 0.0,
+      "macro_sn": 0,
+      "median_lead_sec": null,
+      "matched_lead_fraction": 0.0,
+      "all_warning_fraction": 0.0
+    },
+    "max60": {
+      "hits": 0,
+      "events": 21,
+      "sensitivity": 0.0,
+      "macro_sn": 0,
+      "median_lead_sec": null,
+      "matched_lead_fraction": 0.0,
+      "all_warning_fraction": 0.0
+    },
+    "folds": 21,
+    "gained": 0,
+    "lost": 0,
+    "inter_hours": 77.81444444444445,
+    "false_alarms": 0,
+    "far_h": 0.0,
+    "median_apt_sec": null,
+    "no_apt_folds": 21,
+    "fallback_events": 21,
+    "incomplete_context": 1,
+    "old_fallback_hits": 0,
+    "two_stage": {
+      "hits": 0,
+      "events": 21,
+      "sn": 0.0,
+      "fa": 0,
+      "far_h": 0.0,
+      "mean_latency_sec": null,
+      "detector_fraction": 0.0
+    }
+  },
+  "validation": {
+    "fixed": {
+      "hits": 1,
+      "events": 21,
+      "sensitivity": 0.047619047619047616,
+      "macro_sn": 0.047619047619047616,
+      "median_lead_sec": 154.0,
+      "matched_lead_fraction": 0.0003327039323876476,
+      "all_warning_fraction": 0.015364872513902271
+    },
+    "adaptive": {
+      "hits": 1,
+      "events": 21,
+      "sensitivity": 0.047619047619047616,
+      "macro_sn": 0.047619047619047616,
+      "median_lead_sec": 1110.0,
+      "matched_lead_fraction": 0.002398060811365512,
+      "all_warning_fraction": 0.026286851281342224
+    },
+    "max60": {
+      "hits": 2,
+      "events": 21,
+      "sensitivity": 0.09523809523809523,
+      "macro_sn": 0.09523809523809523,
+      "median_lead_sec": 1767.0,
+      "matched_lead_fraction": 0.0076349071237529,
+      "all_warning_fraction": 0.033058672554518075
+    },
+    "folds": 21,
+    "gained": 0,
+    "lost": 0,
+    "inter_hours": 77.81444444444445,
+    "false_alarms": 1,
+    "far_h": 0.012851084488741022,
+    "median_apt_sec": 1000.25,
+    "no_apt_folds": 17,
+    "fallback_events": 17,
+    "incomplete_context": 2,
+    "old_fallback_hits": 1,
+    "two_stage": {
+      "hits": 0,
+      "events": 21,
+      "sn": 0.0,
+      "fa": 33,
+      "far_h": 0.2573746057055704,
+      "mean_latency_sec": null,
+      "detector_fraction": 0.008918193720105256
+    }
+  },
+  "detection": {
+    "hits": 13,
+    "events": 21,
+    "sn": 0.6190476190476191,
+    "fa": 3341,
+    "far_h": 26.05722902007002,
+    "mean_latency_sec": 3.0,
+    "detector_fraction": 1.0
+  }
+}

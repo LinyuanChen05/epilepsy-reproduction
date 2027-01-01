@@ -1,0 +1,57 @@
+# 精确循环时间平移随机检验（监测时间拼接圆环，d=0 已与主汇总逐项核验一致）
+
+- 重复次数 B=5000，fold 独立相位与 patient 共享相位两种尺度；每个 fold 严格 1 个二值命中目标。
+- 除总体优于随机 p 外，另给出 `p_exact_fa`：仅在随机平移产生**完全相同误报次数**的样本子集上的单侧 p（≥30 个匹配样本才报告，否则记 None 并列出样本数）。
+
+- `repnet_orig_repnet_saved_mmcd` [fold]: 观测 50/93 (Sn=53.76%)，随机期望 12.24 (13.16%)，单侧 p=<=0.0002；FA=2（随机均值 41.35），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_orig_repnet_saved_mmcd` [patient]: 观测 50/93 (Sn=53.76%)，随机期望 12.28 (13.20%)，单侧 p=<=0.0002；FA=2（随机均值 41.30），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_orig_repnet_block_mmcd_seg_reset` [fold]: 观测 49/93 (Sn=52.69%)，随机期望 12.27 (13.19%)，单侧 p=<=0.0002；FA=2（随机均值 41.24），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_orig_repnet_block_mmcd_seg_reset` [patient]: 观测 49/93 (Sn=52.69%)，随机期望 12.30 (13.22%)，单侧 p=<=0.0002；FA=2（随机均值 41.22），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_orig_repnet_causal_mmcd_seg_reset` [fold]: 观测 50/93 (Sn=53.76%)，随机期望 12.13 (13.04%)，单侧 p=<=0.0002；FA=0（随机均值 40.38），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_orig_repnet_causal_mmcd_seg_reset` [patient]: 观测 50/93 (Sn=53.76%)，随机期望 12.20 (13.12%)，单侧 p=<=0.0002；FA=0（随机均值 40.30），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_strict_v2_repnet_saved_mmcd` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 22.88 (24.60%)，单侧 p=<=0.0002；FA=41（随机均值 62.83），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_strict_v2_repnet_saved_mmcd` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 22.99 (24.72%)，单侧 p=<=0.0002；FA=41（随机均值 62.76），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_strict_v2_repnet_block_mmcd_seg_reset` [fold]: 观测 46/93 (Sn=49.46%)，随机期望 23.46 (25.22%)，单侧 p=<=0.0002；FA=44（随机均值 66.10），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_strict_v2_repnet_block_mmcd_seg_reset` [patient]: 观测 46/93 (Sn=49.46%)，随机期望 23.49 (25.25%)，单侧 p=<=0.0002；FA=44（随机均值 66.02），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_strict_v2_repnet_causal_mmcd_seg_reset` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 22.94 (24.66%)，单侧 p=<=0.0002；FA=41（随机均值 62.82），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_strict_v2_repnet_causal_mmcd_seg_reset` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 22.94 (24.66%)，单侧 p=<=0.0002；FA=41（随机均值 62.78），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w32_saved_mmcd` [fold]: 观测 47/93 (Sn=50.54%)，随机期望 11.93 (12.83%)，单侧 p=<=0.0002；FA=0（随机均值 35.81），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w32_saved_mmcd` [patient]: 观测 47/93 (Sn=50.54%)，随机期望 11.94 (12.84%)，单侧 p=<=0.0002；FA=0（随机均值 35.81），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w32_block_mmcd_seg_reset` [fold]: 观测 47/93 (Sn=50.54%)，随机期望 11.91 (12.81%)，单侧 p=<=0.0002；FA=0（随机均值 35.83），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w32_block_mmcd_seg_reset` [patient]: 观测 47/93 (Sn=50.54%)，随机期望 11.80 (12.69%)，单侧 p=<=0.0002；FA=0（随机均值 35.94），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w32_causal_mmcd_seg_reset` [fold]: 观测 47/93 (Sn=50.54%)，随机期望 11.92 (12.82%)，单侧 p=<=0.0002；FA=0（随机均值 35.83），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w32_causal_mmcd_seg_reset` [patient]: 观测 47/93 (Sn=50.54%)，随机期望 11.82 (12.71%)，单侧 p=<=0.0002；FA=0（随机均值 35.93），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w8_saved_mmcd` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 12.14 (13.06%)，单侧 p=<=0.0002；FA=4（随机均值 38.66），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w8_saved_mmcd` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 12.21 (13.13%)，单侧 p=<=0.0002；FA=4（随机均值 38.60），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w8_block_mmcd_seg_reset` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 12.18 (13.09%)，单侧 p=<=0.0002；FA=4（随机均值 39.59），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w8_block_mmcd_seg_reset` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 12.18 (13.09%)，单侧 p=<=0.0002；FA=4（随机均值 39.59），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w8_causal_mmcd_seg_reset` [fold]: 观测 47/93 (Sn=50.54%)，随机期望 12.37 (13.30%)，单侧 p=<=0.0002；FA=4（随机均值 41.29），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_w8_causal_mmcd_seg_reset` [patient]: 观测 47/93 (Sn=50.54%)，随机期望 12.30 (13.22%)，单侧 p=<=0.0002；FA=4（随机均值 41.38），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w32_saved_mmcd` [fold]: 观测 44/93 (Sn=47.31%)，随机期望 21.59 (23.21%)，单侧 p=<=0.0002；FA=37（随机均值 58.30），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w32_saved_mmcd` [patient]: 观测 44/93 (Sn=47.31%)，随机期望 21.61 (23.24%)，单侧 p=<=0.0002；FA=37（随机均值 58.26），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w32_block_mmcd_seg_reset` [fold]: 观测 43/93 (Sn=46.24%)，随机期望 21.61 (23.23%)，单侧 p=<=0.0002；FA=43（随机均值 64.11），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w32_block_mmcd_seg_reset` [patient]: 观测 43/93 (Sn=46.24%)，随机期望 21.70 (23.34%)，单侧 p=<=0.0002；FA=43（随机均值 63.98），同误报次数子集 p=None(n=1)（n=1）
+- `repnet_repnet_patient_runs_strict_w32_causal_mmcd_seg_reset` [fold]: 观测 44/93 (Sn=47.31%)，随机期望 21.57 (23.20%)，单侧 p=<=0.0002；FA=37（随机均值 58.31），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w32_causal_mmcd_seg_reset` [patient]: 观测 44/93 (Sn=47.31%)，随机期望 21.59 (23.22%)，单侧 p=<=0.0002；FA=37（随机均值 58.28），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w8_saved_mmcd` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 23.13 (24.87%)，单侧 p=<=0.0002；FA=46（随机均值 66.80），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w8_saved_mmcd` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 23.23 (24.98%)，单侧 p=<=0.0002；FA=46（随机均值 66.65），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w8_block_mmcd_seg_reset` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 22.87 (24.59%)，单侧 p=<=0.0002；FA=49（随机均值 69.93），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w8_block_mmcd_seg_reset` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 22.89 (24.61%)，单侧 p=<=0.0002；FA=49（随机均值 69.89），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w8_causal_mmcd_seg_reset` [fold]: 观测 45/93 (Sn=48.39%)，随机期望 23.26 (25.01%)，单侧 p=<=0.0002；FA=46（随机均值 66.66），同误报次数子集 p=None(n=0)（n=0）
+- `repnet_repnet_patient_runs_strict_w8_causal_mmcd_seg_reset` [patient]: 观测 45/93 (Sn=48.39%)，随机期望 23.24 (24.98%)，单侧 p=<=0.0002；FA=46（随机均值 66.72），同误报次数子集 p=None(n=0)（n=0）
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyA_immediate` [fold]: 观测 37/84 (Sn=44.05%)，随机期望 24.25 (28.86%)，单侧 p=0.0012；FA=149（随机均值 163.51），同误报次数子集 p=None(n=2)（n=2）
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyA_immediate` [patient]: 观测 37/84 (Sn=44.05%)，随机期望 24.22 (28.84%)，单侧 p=0.005999；FA=149（随机均值 163.52），同误报次数子集 p=None(n=13)（n=13）
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyB_confirmed` [fold]: 观测 34/84 (Sn=40.48%)，随机期望 21.34 (25.40%)，单侧 p=<=0.0002；FA=420（随机均值 500.41），同误报次数子集 p=None(n=0)（n=0）
+- `hetero_causal_mmcd_seg_reset_confidence_c_0.15_policyB_confirmed` [patient]: 观测 34/84 (Sn=40.48%)，随机期望 21.37 (25.44%)，单侧 p=0.0009998；FA=420（随机均值 500.37），同误报次数子集 p=None(n=2)（n=2）
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate` [fold]: 观测 43/84 (Sn=51.19%)，随机期望 27.82 (33.12%)，单侧 p=<=0.0002；FA=169（随机均值 184.33），同误报次数子集 p=None(n=1)（n=1）
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyA_immediate` [patient]: 观测 43/84 (Sn=51.19%)，随机期望 27.91 (33.23%)，单侧 p=0.002；FA=169（随机均值 184.23），同误报次数子集 p=None(n=10)（n=10）
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyB_confirmed` [fold]: 观测 43/84 (Sn=51.19%)，随机期望 25.87 (30.80%)，单侧 p=<=0.0002；FA=627（随机均值 730.12），同误报次数子集 p=None(n=0)（n=0）
+- `hetero_causal_mmcd_seg_reset_fixed_gate_policyB_confirmed` [patient]: 观测 43/84 (Sn=51.19%)，随机期望 25.70 (30.60%)，单侧 p=<=0.0002；FA=627（随机均值 730.89），同误报次数子集 p=None(n=1)（n=1）
+- `hetero_saved_mmcd_confidence_c_0.15_policyA_immediate` [fold]: 观测 37/84 (Sn=44.05%)，随机期望 24.07 (28.65%)，单侧 p=0.0012；FA=149（随机均值 163.66），同误报次数子集 p=None(n=2)（n=2）
+- `hetero_saved_mmcd_confidence_c_0.15_policyA_immediate` [patient]: 观测 37/84 (Sn=44.05%)，随机期望 24.18 (28.79%)，单侧 p=0.006799；FA=149（随机均值 163.57），同误报次数子集 p=None(n=7)（n=7）
+- `hetero_saved_mmcd_confidence_c_0.15_policyB_confirmed` [fold]: 观测 34/84 (Sn=40.48%)，随机期望 21.37 (25.45%)，单侧 p=<=0.0002；FA=420（随机均值 500.32），同误报次数子集 p=None(n=0)（n=0）
+- `hetero_saved_mmcd_confidence_c_0.15_policyB_confirmed` [patient]: 观测 34/84 (Sn=40.48%)，随机期望 21.33 (25.39%)，单侧 p=0.0009998；FA=420（随机均值 500.75），同误报次数子集 p=None(n=0)（n=0）
+- `hetero_saved_mmcd_fixed_gate_policyA_immediate` [fold]: 观测 43/84 (Sn=51.19%)，随机期望 27.85 (33.16%)，单侧 p=<=0.0002；FA=169（随机均值 184.31），同误报次数子集 p=None(n=1)（n=1）
+- `hetero_saved_mmcd_fixed_gate_policyA_immediate` [patient]: 观测 43/84 (Sn=51.19%)，随机期望 27.77 (33.06%)，单侧 p=0.0016；FA=169（随机均值 184.42），同误报次数子集 p=None(n=12)（n=12）
+- `hetero_saved_mmcd_fixed_gate_policyB_confirmed` [fold]: 观测 43/84 (Sn=51.19%)，随机期望 25.86 (30.79%)，单侧 p=<=0.0002；FA=627（随机均值 730.00），同误报次数子集 p=None(n=0)（n=0）
+- `hetero_saved_mmcd_fixed_gate_policyB_confirmed` [patient]: 观测 43/84 (Sn=51.19%)，随机期望 25.75 (30.65%)，单侧 p=0.0003999；FA=627（随机均值 730.79），同误报次数子集 p=None(n=0)（n=0）

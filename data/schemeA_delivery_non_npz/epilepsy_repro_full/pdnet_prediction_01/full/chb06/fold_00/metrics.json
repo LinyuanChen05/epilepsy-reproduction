@@ -1,0 +1,240 @@
+{
+  "patient": "chb06",
+  "fold": 0,
+  "seed": 403042,
+  "best_epoch": 12,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 0.15311028219380238,
+      "val_auc": 0.7245876459378006
+    },
+    {
+      "epoch": 2,
+      "loss": 0.13160556551043978,
+      "val_auc": 0.8574466769554946
+    },
+    {
+      "epoch": 3,
+      "loss": 0.1242824543958216,
+      "val_auc": 0.82500962664533
+    },
+    {
+      "epoch": 4,
+      "loss": 0.12376021644068533,
+      "val_auc": 0.8235578244577398
+    },
+    {
+      "epoch": 5,
+      "loss": 0.12100570511453952,
+      "val_auc": 0.8521898245899723
+    },
+    {
+      "epoch": 6,
+      "loss": 0.11865987890456833,
+      "val_auc": 0.8588289958842648
+    },
+    {
+      "epoch": 7,
+      "loss": 0.1184046376709607,
+      "val_auc": 0.8430921090893285
+    },
+    {
+      "epoch": 8,
+      "loss": 0.11691237792402805,
+      "val_auc": 0.8653665440863625
+    },
+    {
+      "epoch": 9,
+      "loss": 0.11798769784146604,
+      "val_auc": 0.8503422433113946
+    },
+    {
+      "epoch": 10,
+      "loss": 0.11699451272580885,
+      "val_auc": 0.8461714112202913
+    },
+    {
+      "epoch": 11,
+      "loss": 0.11483064594578932,
+      "val_auc": 0.8409390463468641
+    },
+    {
+      "epoch": 12,
+      "loss": 0.11256705964168626,
+      "val_auc": 0.8660929043206343
+    },
+    {
+      "epoch": 13,
+      "loss": 0.11277812481889757,
+      "val_auc": 0.8376739453696295
+    },
+    {
+      "epoch": 14,
+      "loss": 0.11206840542676011,
+      "val_auc": 0.8284951150514207
+    },
+    {
+      "epoch": 15,
+      "loss": 0.1108729030279291,
+      "val_auc": 0.8337522735105942
+    },
+    {
+      "epoch": 16,
+      "loss": 0.10887193949833593,
+      "val_auc": 0.81060516551402
+    },
+    {
+      "epoch": 17,
+      "loss": 0.10765147892122975,
+      "val_auc": 0.8190790621535402
+    },
+    {
+      "epoch": 18,
+      "loss": 0.1071838789216437,
+      "val_auc": 0.8148411955528265
+    }
+  ],
+  "threshold": 0.6,
+  "validation": {
+    "hits": 0,
+    "events": 2,
+    "sensitivity": 0.0,
+    "false_alarms": 0,
+    "inter_hours": 6.0905555555555555,
+    "far_h": 0.0,
+    "active_inter": 0.0,
+    "active_all": 0.0016167379933428436,
+    "details": [
+      {
+        "file": "chb06_04.npy",
+        "onset_sec": 327.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      },
+      {
+        "file": "chb06_04.npy",
+        "onset_sec": 6211.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb06_04.npy",
+        "seconds": [
+          4916,
+          4930,
+          4998,
+          6354,
+          6364,
+          6374
+        ]
+      },
+      {
+        "file": "chb06_07.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb06_03.npy",
+        "seconds": []
+      }
+    ]
+  },
+  "test": {
+    "hits": 0,
+    "events": 3,
+    "sensitivity": 0.0,
+    "false_alarms": 2,
+    "inter_hours": 6.246111111111111,
+    "far_h": 0.32019923507960507,
+    "active_inter": 0.0003557769278662279,
+    "active_all": 0.0001850737981770231,
+    "details": [
+      {
+        "file": "chb06_01.npy",
+        "onset_sec": 1724.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      },
+      {
+        "file": "chb06_01.npy",
+        "onset_sec": 7461.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      },
+      {
+        "file": "chb06_01.npy",
+        "onset_sec": 13525.0,
+        "lead_sec": null,
+        "full_history": true,
+        "hit": false
+      }
+    ],
+    "alarms": [
+      {
+        "file": "chb06_01.npy",
+        "seconds": []
+      },
+      {
+        "file": "chb06_06.npy",
+        "seconds": [
+          7510,
+          11766
+        ]
+      },
+      {
+        "file": "chb06_02.npy",
+        "seconds": []
+      }
+    ],
+    "auc": 0.7387063210695752
+  },
+  "protocol": {
+    "sop_sec": 300,
+    "sph_sec": 0,
+    "n": 15,
+    "k": 9,
+    "target_far": 0.05,
+    "max_active": 0.05,
+    "weighting": "balanced",
+    "noise": 0.05,
+    "mse": 1.0,
+    "scope": "unlabeled",
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6
+  },
+  "files": {
+    "train": [
+      "chb06_09.npy",
+      "chb06_17.npy",
+      "chb06_10.npy",
+      "chb06_08.npy",
+      "chb06_12.npy",
+      "chb06_13.npy",
+      "chb06_05.npy",
+      "chb06_18.npy",
+      "chb06_15.npy",
+      "chb06_24.npy",
+      "chb06_14.npy",
+      "chb06_16.npy"
+    ],
+    "validation": [
+      "chb06_04.npy",
+      "chb06_07.npy",
+      "chb06_03.npy"
+    ],
+    "test": [
+      "chb06_01.npy",
+      "chb06_06.npy",
+      "chb06_02.npy"
+    ]
+  }
+}
